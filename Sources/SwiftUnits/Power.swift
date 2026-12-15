@@ -7,11 +7,83 @@
 public final class Power {
 	@available(*, unavailable) private init() {}
 
+	public final class BtuPerHour {
+		@available(*, unavailable) private init() {}
+
+		public static func toMechanicalHorsePower(_ value : Double) -> Double {
+			return value / 2544.4335776440241;
+		}
+		public static func toMetricHorsePower(_ value : Double) -> Double {
+			return value / 2509.6259059885599;
+		}
+		public static func toWatts(_ value : Double) -> Double {
+			return value / 3.4121416331279419;
+		}
+		public static func toKilowatts(_ value : Double) -> Double {
+			return value / 3412.1416331279419;
+		}
+		public static func toMegawatts(_ value : Double) -> Double {
+			return value / 3412141.6331279419;
+		}
+	}
+
+	public final class Kilowatts {
+		@available(*, unavailable) private init() {}
+
+		public static func toMechanicalHorsePower(_ value : Double) -> Double {
+			return value / 0.74569987158227022;
+		}
+		public static func toMetricHorsePower(_ value : Double) -> Double {
+			return value / 0.73549875;
+		}
+		public static func toWatts(_ value : Double) -> Double {
+			return value * 1000.0;
+		}
+		public static func toMegawatts(_ value : Double) -> Double {
+			return value / 1000.0;
+		}
+		public static func toBtuPerHour(_ value : Double) -> Double {
+			return value * 3412.1416331279419;
+		}
+	}
+
 	public final class MechanicalHorsePower {
 		@available(*, unavailable) private init() {}
 
 		public static func toMetricHorsePower(_ value : Double) -> Double {
 			return value * 1.013869665424;
+		}
+		public static func toWatts(_ value : Double) -> Double {
+			return value * 745.69987158227022;
+		}
+		public static func toKilowatts(_ value : Double) -> Double {
+			return value * 0.74569987158227022;
+		}
+		public static func toMegawatts(_ value : Double) -> Double {
+			return value * 0.00074569987158227022;
+		}
+		public static func toBtuPerHour(_ value : Double) -> Double {
+			return value * 2544.4335776440241;
+		}
+	}
+
+	public final class Megawatts {
+		@available(*, unavailable) private init() {}
+
+		public static func toMechanicalHorsePower(_ value : Double) -> Double {
+			return value / 0.00074569987158227022;
+		}
+		public static func toMetricHorsePower(_ value : Double) -> Double {
+			return value / 0.00073549875;
+		}
+		public static func toWatts(_ value : Double) -> Double {
+			return value * 1.0e+6;
+		}
+		public static func toKilowatts(_ value : Double) -> Double {
+			return value * 1000.0;
+		}
+		public static func toBtuPerHour(_ value : Double) -> Double {
+			return value * 3412141.6331279419;
 		}
 	}
 
@@ -20,6 +92,38 @@ public final class Power {
 
 		public static func toMechanicalHorsePower(_ value : Double) -> Double {
 			return value / 1.013869665424;
+		}
+		public static func toWatts(_ value : Double) -> Double {
+			return value * 735.49875;
+		}
+		public static func toKilowatts(_ value : Double) -> Double {
+			return value * 0.73549875;
+		}
+		public static func toMegawatts(_ value : Double) -> Double {
+			return value * 0.00073549875;
+		}
+		public static func toBtuPerHour(_ value : Double) -> Double {
+			return value * 2509.6259059885599;
+		}
+	}
+
+	public final class Watts {
+		@available(*, unavailable) private init() {}
+
+		public static func toMechanicalHorsePower(_ value : Double) -> Double {
+			return value / 745.69987158227022;
+		}
+		public static func toMetricHorsePower(_ value : Double) -> Double {
+			return value / 735.49875;
+		}
+		public static func toKilowatts(_ value : Double) -> Double {
+			return value / 1000.0;
+		}
+		public static func toMegawatts(_ value : Double) -> Double {
+			return value / 1.0e+6;
+		}
+		public static func toBtuPerHour(_ value : Double) -> Double {
+			return value * 3.4121416331279419;
 		}
 	}
 }

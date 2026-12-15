@@ -7,6 +7,162 @@
 import XCTest
 @testable import SwiftUnits
 
+final class BtuPerHourTests: XCTestCase {
+	func testConvertKnownBtuPerHourToMechanicalHorsePower_1() throws {
+		let result = Power.BtuPerHour.toMechanicalHorsePower(19990.0)
+		XCTAssertEqual(7.856365430655, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBtuPerHourToMechanicalHorsePower_2() throws {
+		let result = Power.BtuPerHour.toMechanicalHorsePower(12000.0)
+		XCTAssertEqual(4.716177347066, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBtuPerHourToMechanicalHorsePower_3() throws {
+		let result = Power.BtuPerHour.toMechanicalHorsePower(4219.5)
+		XCTAssertEqual(1.658325859662, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBtuPerHourToMetricHorsePower_1() throws {
+		let result = Power.BtuPerHour.toMetricHorsePower(6400.0)
+		XCTAssertEqual(2.55018087944, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBtuPerHourToMetricHorsePower_2() throws {
+		let result = Power.BtuPerHour.toMetricHorsePower(4219.5)
+		XCTAssertEqual(1.6813262845, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBtuPerHourToMetricHorsePower_3() throws {
+		let result = Power.BtuPerHour.toMetricHorsePower(8125.0)
+		XCTAssertEqual(3.237534319602, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBtuPerHourToWatts_1() throws {
+		let result = Power.BtuPerHour.toWatts(7.0)
+		XCTAssertEqual(2.051497491206, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBtuPerHourToWatts_2() throws {
+		let result = Power.BtuPerHour.toWatts(123.4)
+		XCTAssertEqual(36.16497005925, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBtuPerHourToWatts_3() throws {
+		let result = Power.BtuPerHour.toWatts(90.9)
+		XCTAssertEqual(26.64016027866, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBtuPerHourToKilowatts_1() throws {
+		let result = Power.BtuPerHour.toKilowatts(4219.5)
+		XCTAssertEqual(1.236613380592, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBtuPerHourToKilowatts_2() throws {
+		let result = Power.BtuPerHour.toKilowatts(7130.0)
+		XCTAssertEqual(2.089596730328, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBtuPerHourToKilowatts_3() throws {
+		let result = Power.BtuPerHour.toKilowatts(6700.0)
+		XCTAssertEqual(1.963576170154, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBtuPerHourToMegawatts_1() throws {
+		let result = Power.BtuPerHour.toMegawatts(3.66e+6)
+		XCTAssertEqual(1.07264011683, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBtuPerHourToMegawatts_2() throws {
+		let result = Power.BtuPerHour.toMegawatts(9.876e+6)
+		XCTAssertEqual(2.894369889021, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBtuPerHourToMegawatts_3() throws {
+		let result = Power.BtuPerHour.toMegawatts(7.13e+6)
+		XCTAssertEqual(2.089596730328, result, accuracy: 0.01)
+	}
+
+}
+
+final class KilowattsTests: XCTestCase {
+	func testConvertKnownKilowattsToMechanicalHorsePower_1() throws {
+		let result = Power.Kilowatts.toMechanicalHorsePower(2.5)
+		XCTAssertEqual(3.352555223988, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilowattsToMechanicalHorsePower_2() throws {
+		let result = Power.Kilowatts.toMechanicalHorsePower(7.0)
+		XCTAssertEqual(9.387154627165, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilowattsToMechanicalHorsePower_3() throws {
+		let result = Power.Kilowatts.toMechanicalHorsePower(90.9)
+		XCTAssertEqual(121.8989079442, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilowattsToMetricHorsePower_1() throws {
+		let result = Power.Kilowatts.toMetricHorsePower(90.9)
+		XCTAssertEqual(123.5896050129, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilowattsToMetricHorsePower_2() throws {
+		let result = Power.Kilowatts.toMetricHorsePower(12.0)
+		XCTAssertEqual(16.31545940765, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilowattsToMetricHorsePower_3() throws {
+		let result = Power.Kilowatts.toMetricHorsePower(71.3)
+		XCTAssertEqual(96.94102131377, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilowattsToWatts_1() throws {
+		let result = Power.Kilowatts.toWatts(19.99)
+		XCTAssertEqual(19990.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilowattsToWatts_2() throws {
+		let result = Power.Kilowatts.toWatts(3.3)
+		XCTAssertEqual(3300.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilowattsToWatts_3() throws {
+		let result = Power.Kilowatts.toWatts(2.5)
+		XCTAssertEqual(2500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilowattsToMegawatts_1() throws {
+		let result = Power.Kilowatts.toMegawatts(3300.0)
+		XCTAssertEqual(3.3, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilowattsToMegawatts_2() throws {
+		let result = Power.Kilowatts.toMegawatts(1500.0)
+		XCTAssertEqual(1.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilowattsToMegawatts_3() throws {
+		let result = Power.Kilowatts.toMegawatts(5080.0)
+		XCTAssertEqual(5.08, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilowattsToBtuPerHour_1() throws {
+		let result = Power.Kilowatts.toBtuPerHour(64.0)
+		XCTAssertEqual(218377.0645202, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilowattsToBtuPerHour_2() throws {
+		let result = Power.Kilowatts.toBtuPerHour(36.6)
+		XCTAssertEqual(124884.3837725, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilowattsToBtuPerHour_3() throws {
+		let result = Power.Kilowatts.toBtuPerHour(2.5)
+		XCTAssertEqual(8530.35408282, result, accuracy: 0.01)
+	}
+
+}
+
 final class MechanicalHorsePowerTests: XCTestCase {
 	func testConvertKnownMechanicalHorsePowerToMetricHorsePower_1() throws {
 		let result = Power.MechanicalHorsePower.toMetricHorsePower(65.0971)
@@ -21,6 +177,144 @@ final class MechanicalHorsePowerTests: XCTestCase {
 	func testConvertKnownMechanicalHorsePowerToMetricHorsePower_3() throws {
 		let result = Power.MechanicalHorsePower.toMetricHorsePower(86.7962)
 		XCTAssertEqual(88.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMechanicalHorsePowerToWatts_1() throws {
+		let result = Power.MechanicalHorsePower.toWatts(2.5)
+		XCTAssertEqual(1864.249678956, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMechanicalHorsePowerToWatts_2() throws {
+		let result = Power.MechanicalHorsePower.toWatts(150.0)
+		XCTAssertEqual(111854.9807373, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMechanicalHorsePowerToWatts_3() throws {
+		let result = Power.MechanicalHorsePower.toWatts(12.0)
+		XCTAssertEqual(8948.398458987, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMechanicalHorsePowerToKilowatts_1() throws {
+		let result = Power.MechanicalHorsePower.toKilowatts(6.7)
+		XCTAssertEqual(4.996189139601, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMechanicalHorsePowerToKilowatts_2() throws {
+		let result = Power.MechanicalHorsePower.toKilowatts(333.0)
+		XCTAssertEqual(248.3180572369, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMechanicalHorsePowerToKilowatts_3() throws {
+		let result = Power.MechanicalHorsePower.toKilowatts(55.55)
+		XCTAssertEqual(41.4236278664, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMechanicalHorsePowerToMegawatts_1() throws {
+		let result = Power.MechanicalHorsePower.toMegawatts(4500.0)
+		XCTAssertEqual(3.35564942212, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMechanicalHorsePowerToMegawatts_2() throws {
+		let result = Power.MechanicalHorsePower.toMegawatts(6400.0)
+		XCTAssertEqual(4.772479178127, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMechanicalHorsePowerToMegawatts_3() throws {
+		let result = Power.MechanicalHorsePower.toMegawatts(1500.0)
+		XCTAssertEqual(1.118549807373, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMechanicalHorsePowerToBtuPerHour_1() throws {
+		let result = Power.MechanicalHorsePower.toBtuPerHour(81.25)
+		XCTAssertEqual(206735.2281836, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMechanicalHorsePowerToBtuPerHour_2() throws {
+		let result = Power.MechanicalHorsePower.toBtuPerHour(150.0)
+		XCTAssertEqual(381665.0366466, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMechanicalHorsePowerToBtuPerHour_3() throws {
+		let result = Power.MechanicalHorsePower.toBtuPerHour(333.0)
+		XCTAssertEqual(847296.3813555, result, accuracy: 0.01)
+	}
+
+}
+
+final class MegawattsTests: XCTestCase {
+	func testConvertKnownMegawattsToMechanicalHorsePower_1() throws {
+		let result = Power.Megawatts.toMechanicalHorsePower(7.89)
+		XCTAssertEqual(10580.6642869, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegawattsToMechanicalHorsePower_2() throws {
+		let result = Power.Megawatts.toMechanicalHorsePower(8.1)
+		XCTAssertEqual(10862.27892572, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegawattsToMechanicalHorsePower_3() throws {
+		let result = Power.Megawatts.toMechanicalHorsePower(90.9)
+		XCTAssertEqual(121898.9079442, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegawattsToMetricHorsePower_1() throws {
+		let result = Power.Megawatts.toMetricHorsePower(12.0)
+		XCTAssertEqual(16315.45940765, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegawattsToMetricHorsePower_2() throws {
+		let result = Power.Megawatts.toMetricHorsePower(333.0)
+		XCTAssertEqual(452753.9985622, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegawattsToMetricHorsePower_3() throws {
+		let result = Power.Megawatts.toMetricHorsePower(123.4)
+		XCTAssertEqual(167777.3075753, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegawattsToWatts_1() throws {
+		let result = Power.Megawatts.toWatts(0.45)
+		XCTAssertEqual(450000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegawattsToWatts_2() throws {
+		let result = Power.Megawatts.toWatts(0.17)
+		XCTAssertEqual(170000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegawattsToWatts_3() throws {
+		let result = Power.Megawatts.toWatts(0.8125)
+		XCTAssertEqual(812500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegawattsToKilowatts_1() throws {
+		let result = Power.Megawatts.toKilowatts(71.3)
+		XCTAssertEqual(71300.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegawattsToKilowatts_2() throws {
+		let result = Power.Megawatts.toKilowatts(90.9)
+		XCTAssertEqual(90900.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegawattsToKilowatts_3() throws {
+		let result = Power.Megawatts.toKilowatts(7.89)
+		XCTAssertEqual(7890.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegawattsToBtuPerHour_1() throws {
+		let result = Power.Megawatts.toBtuPerHour(0.05555)
+		XCTAssertEqual(189544.4677203, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegawattsToBtuPerHour_2() throws {
+		let result = Power.Megawatts.toBtuPerHour(0.1999)
+		XCTAssertEqual(682087.1124623, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegawattsToBtuPerHour_3() throws {
+		let result = Power.Megawatts.toBtuPerHour(0.081)
+		XCTAssertEqual(276383.4722834, result, accuracy: 0.01)
 	}
 
 }
@@ -39,6 +333,144 @@ final class MetricHorsePowerTests: XCTestCase {
 	func testConvertKnownMetricHorsePowerToMechanicalHorsePower_3() throws {
 		let result = Power.MetricHorsePower.toMechanicalHorsePower(425.825)
 		XCTAssertEqual(419.9997, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMetricHorsePowerToWatts_1() throws {
+		let result = Power.MetricHorsePower.toWatts(2.5)
+		XCTAssertEqual(1838.746875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMetricHorsePowerToWatts_2() throws {
+		let result = Power.MetricHorsePower.toWatts(5.08)
+		XCTAssertEqual(3736.33365, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMetricHorsePowerToWatts_3() throws {
+		let result = Power.MetricHorsePower.toWatts(42.195)
+		XCTAssertEqual(31034.36975625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMetricHorsePowerToKilowatts_1() throws {
+		let result = Power.MetricHorsePower.toKilowatts(17.0)
+		XCTAssertEqual(12.50347875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMetricHorsePowerToKilowatts_2() throws {
+		let result = Power.MetricHorsePower.toKilowatts(4.5)
+		XCTAssertEqual(3.309744375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMetricHorsePowerToKilowatts_3() throws {
+		let result = Power.MetricHorsePower.toKilowatts(55.55)
+		XCTAssertEqual(40.8569555625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMetricHorsePowerToMegawatts_1() throws {
+		let result = Power.MetricHorsePower.toMegawatts(5080.0)
+		XCTAssertEqual(3.73633365, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMetricHorsePowerToMegawatts_2() throws {
+		let result = Power.MetricHorsePower.toMegawatts(1999.0)
+		XCTAssertEqual(1.47026200125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMetricHorsePowerToMegawatts_3() throws {
+		let result = Power.MetricHorsePower.toMegawatts(6400.0)
+		XCTAssertEqual(4.707192, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMetricHorsePowerToBtuPerHour_1() throws {
+		let result = Power.MetricHorsePower.toBtuPerHour(123.4)
+		XCTAssertEqual(309687.836799, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMetricHorsePowerToBtuPerHour_2() throws {
+		let result = Power.MetricHorsePower.toBtuPerHour(3.3)
+		XCTAssertEqual(8281.765489762, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMetricHorsePowerToBtuPerHour_3() throws {
+		let result = Power.MetricHorsePower.toBtuPerHour(64.0)
+		XCTAssertEqual(160616.0579833, result, accuracy: 0.01)
+	}
+
+}
+
+final class WattsTests: XCTestCase {
+	func testConvertKnownWattsToMechanicalHorsePower_1() throws {
+		let result = Power.Watts.toMechanicalHorsePower(812.5)
+		XCTAssertEqual(1.089580447796, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownWattsToMechanicalHorsePower_2() throws {
+		let result = Power.Watts.toMechanicalHorsePower(6400.0)
+		XCTAssertEqual(8.582541373408, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownWattsToMechanicalHorsePower_3() throws {
+		let result = Power.Watts.toMechanicalHorsePower(987.6)
+		XCTAssertEqual(1.324393415684, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownWattsToMetricHorsePower_1() throws {
+		let result = Power.Watts.toMetricHorsePower(1200.0)
+		XCTAssertEqual(1.631545940765, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownWattsToMetricHorsePower_2() throws {
+		let result = Power.Watts.toMetricHorsePower(5080.0)
+		XCTAssertEqual(6.906877815904, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownWattsToMetricHorsePower_3() throws {
+		let result = Power.Watts.toMetricHorsePower(3660.0)
+		XCTAssertEqual(4.976215119332, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownWattsToKilowatts_1() throws {
+		let result = Power.Watts.toKilowatts(7000.0)
+		XCTAssertEqual(7.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownWattsToKilowatts_2() throws {
+		let result = Power.Watts.toKilowatts(3660.0)
+		XCTAssertEqual(3.66, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownWattsToKilowatts_3() throws {
+		let result = Power.Watts.toKilowatts(1100.0)
+		XCTAssertEqual(1.1, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownWattsToMegawatts_1() throws {
+		let result = Power.Watts.toMegawatts(1.2e+6)
+		XCTAssertEqual(1.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownWattsToMegawatts_2() throws {
+		let result = Power.Watts.toMegawatts(6.4e+6)
+		XCTAssertEqual(6.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownWattsToMegawatts_3() throws {
+		let result = Power.Watts.toMegawatts(9.09e+6)
+		XCTAssertEqual(9.09, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownWattsToBtuPerHour_1() throws {
+		let result = Power.Watts.toBtuPerHour(150.0)
+		XCTAssertEqual(511.8212449692, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownWattsToBtuPerHour_2() throws {
+		let result = Power.Watts.toBtuPerHour(3.3)
+		XCTAssertEqual(11.26006738932, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownWattsToBtuPerHour_3() throws {
+		let result = Power.Watts.toBtuPerHour(6.7)
+		XCTAssertEqual(22.86134894196, result, accuracy: 0.01)
 	}
 
 }

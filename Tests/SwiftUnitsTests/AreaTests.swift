@@ -343,7 +343,7 @@ final class SquareInchesTests: XCTestCase {
 	}
 
 	func testConvertKnownSquareInchesToSquareKilometres_3() throws {
-		let result = Area.SquareInches.toSquareKilometres(9e12)
+		let result = Area.SquareInches.toSquareKilometres(9.0e12)
 		XCTAssertEqual(5806.44, result, accuracy: 0.01)
 	}
 
@@ -373,7 +373,7 @@ final class SquareInchesTests: XCTestCase {
 	}
 
 	func testConvertKnownSquareInchesToSquareMiles_3() throws {
-		let result = Area.SquareInches.toSquareMiles(250e7)
+		let result = Area.SquareInches.toSquareMiles(250.0e7)
 		XCTAssertEqual(0.6227441715131, result, accuracy: 0.01)
 	}
 
@@ -388,7 +388,7 @@ final class SquareInchesTests: XCTestCase {
 	}
 
 	func testConvertKnownSquareInchesToSquareYards_3() throws {
-		let result = Area.SquareInches.toSquareYards(3e6)
+		let result = Area.SquareInches.toSquareYards(3.0e6)
 		XCTAssertEqual(2314.814815, result, accuracy: 0.01)
 	}
 
@@ -428,7 +428,7 @@ final class SquareInchesTests: XCTestCase {
 	}
 
 	func testConvertKnownSquareInchesToAcres_2() throws {
-		let result = Area.SquareInches.toAcres(5e6)
+		let result = Area.SquareInches.toAcres(5.0e6)
 		XCTAssertEqual(0.7971125395, result, accuracy: 0.01)
 	}
 

@@ -115,7 +115,7 @@ public final class Area {
 		@available(*, unavailable) private init() {}
 
 		public static func toSquareMetres(_ value : Double) -> Double {
-			return value * 1e+6;
+			return value * 1.0e+6;
 		}
 		public static func toSquareMiles(_ value : Double) -> Double {
 			return value / 2.58999;
@@ -141,7 +141,7 @@ public final class Area {
 		@available(*, unavailable) private init() {}
 
 		public static func toSquareKilometres(_ value : Double) -> Double {
-			return value / 1e+6;
+			return value / 1.0e+6;
 		}
 		public static func toSquareMiles(_ value : Double) -> Double {
 			return value / 2589988.10;

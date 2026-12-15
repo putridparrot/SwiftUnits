@@ -234,18 +234,18 @@ final class CubicFeetTests: XCTestCase {
 	}
 
 	func testConvertKnownCubicFeetToUSCups_1() throws {
-		let result = Volume.CubicFeet.toUSCups(77.0)
-		XCTAssertEqual(9084.99, result, accuracy: 0.01)
+		let result = Volume.CubicFeet.toUSCups(12.0)
+		XCTAssertEqual(1436.25974026, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownCubicFeetToUSCups_2() throws {
-		let result = Volume.CubicFeet.toUSCups(8.0)
-		XCTAssertEqual(943.895, result, accuracy: 0.01)
+		let result = Volume.CubicFeet.toUSCups(1.1)
+		XCTAssertEqual(131.6571428571, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownCubicFeetToUSCups_3() throws {
-		let result = Volume.CubicFeet.toUSCups(4.79714)
-		XCTAssertEqual(566.0, result, accuracy: 0.01)
+		let result = Volume.CubicFeet.toUSCups(64.0)
+		XCTAssertEqual(7660.051948052, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownCubicFeetToCubicMetres_1() throws {
@@ -522,18 +522,18 @@ final class CubicInchesTests: XCTestCase {
 	}
 
 	func testConvertKnownCubicInchesToUSCups_1() throws {
-		let result = Volume.CubicInches.toUSCups(7.0)
-		XCTAssertEqual(0.477956, result, accuracy: 0.01)
+		let result = Volume.CubicInches.toUSCups(25.0)
+		XCTAssertEqual(1.731601731602, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownCubicInchesToUSCups_2() throws {
-		let result = Volume.CubicInches.toUSCups(77.0)
-		XCTAssertEqual(5.25752, result, accuracy: 0.01)
+		let result = Volume.CubicInches.toUSCups(110.0)
+		XCTAssertEqual(7.619047619048, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownCubicInchesToUSCups_3() throws {
-		let result = Volume.CubicInches.toUSCups(123.0)
-		XCTAssertEqual(8.39837, result, accuracy: 0.01)
+		let result = Volume.CubicInches.toUSCups(333.0)
+		XCTAssertEqual(23.06493506494, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownCubicInchesToCubicMetres_1() throws {
@@ -810,18 +810,18 @@ final class CubicMetresTests: XCTestCase {
 	}
 
 	func testConvertKnownCubicMetresToUSCups_1() throws {
-		let result = Volume.CubicMetres.toUSCups(7.0)
-		XCTAssertEqual(29166.7, result, accuracy: 0.01)
+		let result = Volume.CubicMetres.toUSCups(5.08)
+		XCTAssertEqual(21471.90441567, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownCubicMetresToUSCups_2() throws {
-		let result = Volume.CubicMetres.toUSCups(11.0)
-		XCTAssertEqual(45833.37, result, accuracy: 0.01)
+		let result = Volume.CubicMetres.toUSCups(98.76)
+		XCTAssertEqual(417434.1102543, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownCubicMetresToUSCups_3() throws {
-		let result = Volume.CubicMetres.toUSCups(66.0)
-		XCTAssertEqual(275000.22, result, accuracy: 0.01)
+		let result = Volume.CubicMetres.toUSCups(71.3)
+		XCTAssertEqual(301367.4773302, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownCubicMetresToCubicFeet_1() throws {
@@ -2538,18 +2538,18 @@ final class OilBarrelsTests: XCTestCase {
 	}
 
 	func testConvertKnownOilBarrelsToUSCups_1() throws {
-		let result = Volume.OilBarrels.toUSCups(55.0)
-		XCTAssertEqual(36434.5849, result, accuracy: 0.01)
+		let result = Volume.OilBarrels.toUSCups(6.7)
+		XCTAssertEqual(4502.4, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownOilBarrelsToUSCups_2() throws {
-		let result = Volume.OilBarrels.toUSCups(0.686847)
-		XCTAssertEqual(455.0, result, accuracy: 0.01)
+		let result = Volume.OilBarrels.toUSCups(64.0)
+		XCTAssertEqual(43008.0, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownOilBarrelsToUSCups_3() throws {
-		let result = Volume.OilBarrels.toUSCups(9.2)
-		XCTAssertEqual(6094.51, result, accuracy: 0.01)
+		let result = Volume.OilBarrels.toUSCups(333.0)
+		XCTAssertEqual(223776.0, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownOilBarrelsToCubicMetres_1() throws {
@@ -3978,63 +3978,63 @@ final class USCupsTests: XCTestCase {
 	}
 
 	func testConvertKnownUSCupsToCubicMetres_1() throws {
-		let result = Volume.USCups.toCubicMetres(4555.0)
-		XCTAssertEqual(1.0932, result, accuracy: 0.01)
+		let result = Volume.USCups.toCubicMetres(9876.0)
+		XCTAssertEqual(2.336545423674, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownUSCupsToCubicMetres_2() throws {
-		let result = Volume.USCups.toCubicMetres(100900.0)
-		XCTAssertEqual(24.216, result, accuracy: 0.01)
+		let result = Volume.USCups.toCubicMetres(33300.0)
+		XCTAssertEqual(7.87838827545, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownUSCupsToCubicMetres_3() throws {
-		let result = Volume.USCups.toCubicMetres(7800.0)
-		XCTAssertEqual(1.872, result, accuracy: 0.01)
+		let result = Volume.USCups.toCubicMetres(25000.0)
+		XCTAssertEqual(5.9147059125, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownUSCupsToCubicFeet_1() throws {
-		let result = Volume.USCups.toCubicFeet(88.0)
-		XCTAssertEqual(0.745846, result, accuracy: 0.01)
+		let result = Volume.USCups.toCubicFeet(670.0)
+		XCTAssertEqual(5.597873263889, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownUSCupsToCubicFeet_2() throws {
-		let result = Volume.USCups.toCubicFeet(471.947)
-		XCTAssertEqual(4.0, result, accuracy: 0.01)
+		let result = Volume.USCups.toCubicFeet(700.0)
+		XCTAssertEqual(5.848524305556, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownUSCupsToCubicFeet_3() throws {
-		let result = Volume.USCups.toCubicFeet(123.0)
-		XCTAssertEqual(1.04249, result, accuracy: 0.01)
+		let result = Volume.USCups.toCubicFeet(333.0)
+		XCTAssertEqual(2.7822265625, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownUSCupsToCubicInches_1() throws {
-		let result = Volume.USCups.toCubicInches(6.0)
-		XCTAssertEqual(87.8742, result, accuracy: 0.01)
+		let result = Volume.USCups.toCubicInches(1.1)
+		XCTAssertEqual(15.88125, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownUSCupsToCubicInches_2() throws {
-		let result = Volume.USCups.toCubicInches(2.3)
-		XCTAssertEqual(33.6851, result, accuracy: 0.01)
+		let result = Volume.USCups.toCubicInches(333.0)
+		XCTAssertEqual(4807.6875, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownUSCupsToCubicInches_3() throws {
-		let result = Volume.USCups.toCubicInches(0.9)
-		XCTAssertEqual(13.1811, result, accuracy: 0.01)
+		let result = Volume.USCups.toCubicInches(64.0)
+		XCTAssertEqual(924.0, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownUSCupsToOilBarrels_1() throws {
-		let result = Volume.USCups.toOilBarrels(43721.5)
-		XCTAssertEqual(66.0, result, accuracy: 0.01)
+		let result = Volume.USCups.toOilBarrels(3660.0)
+		XCTAssertEqual(5.446428571429, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownUSCupsToOilBarrels_2() throws {
-		let result = Volume.USCups.toOilBarrels(1111.0)
-		XCTAssertEqual(1.677115, result, accuracy: 0.01)
+		let result = Volume.USCups.toOilBarrels(1999.0)
+		XCTAssertEqual(2.974702380952, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownUSCupsToOilBarrels_3() throws {
-		let result = Volume.USCups.toOilBarrels(3312.24)
-		XCTAssertEqual(5.0, result, accuracy: 0.01)
+		let result = Volume.USCups.toOilBarrels(3330.0)
+		XCTAssertEqual(4.955357142857, result, accuracy: 0.01)
 	}
 
 }

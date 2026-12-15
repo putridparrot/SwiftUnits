@@ -25,6 +25,9 @@ public final class Angle {
 		public static func toSecondsOfArc(_ value : Double) -> Double {
 			return value * 3600.0;
 		}
+		public static func toTurns(_ value : Double) -> Double {
+			return value / 360.0;
+		}
 	}
 
 	public final class Gradians {
@@ -44,6 +47,9 @@ public final class Angle {
 		}
 		public static func toSecondsOfArc(_ value : Double) -> Double {
 			return value * 3240.0;
+		}
+		public static func toTurns(_ value : Double) -> Double {
+			return value / 400.0;
 		}
 	}
 
@@ -65,6 +71,9 @@ public final class Angle {
 		public static func toSecondsOfArc(_ value : Double) -> Double {
 			return value * (3600.0 * 180.0)/(1000.0 * Double.pi);
 		}
+		public static func toTurns(_ value : Double) -> Double {
+			return value / (2000.0 * Double.pi);
+		}
 	}
 
 	public final class MinuteOfArc {
@@ -84,6 +93,9 @@ public final class Angle {
 		}
 		public static func toSecondsOfArc(_ value : Double) -> Double {
 			return value * 60.0;
+		}
+		public static func toTurns(_ value : Double) -> Double {
+			return value / 21600.0;
 		}
 	}
 
@@ -105,6 +117,9 @@ public final class Angle {
 		public static func toSecondsOfArc(_ value : Double) -> Double {
 			return value * (3600.0 * 180.0)/Double.pi;
 		}
+		public static func toTurns(_ value : Double) -> Double {
+			return value / (2.0 * Double.pi);
+		}
 	}
 
 	public final class SecondsOfArc {
@@ -124,6 +139,32 @@ public final class Angle {
 		}
 		public static func toMinuteOfArc(_ value : Double) -> Double {
 			return value / 60.0;
+		}
+		public static func toTurns(_ value : Double) -> Double {
+			return value / 1.296e+6;
+		}
+	}
+
+	public final class Turns {
+		@available(*, unavailable) private init() {}
+
+		public static func toDegrees(_ value : Double) -> Double {
+			return value * 360.0;
+		}
+		public static func toRadians(_ value : Double) -> Double {
+			return value * 2.0 * Double.pi;
+		}
+		public static func toGradians(_ value : Double) -> Double {
+			return value * 400.0;
+		}
+		public static func toMilliradians(_ value : Double) -> Double {
+			return value * 2000.0 * Double.pi;
+		}
+		public static func toMinuteOfArc(_ value : Double) -> Double {
+			return value * 21600.0;
+		}
+		public static func toSecondsOfArc(_ value : Double) -> Double {
+			return value * 1.296e+6;
 		}
 	}
 }

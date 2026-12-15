@@ -7,6 +7,159 @@
 import XCTest
 @testable import SwiftUnits
 
+final class AtomicMassUnitsTests: XCTestCase {
+	func testConvertKnownAtomicMassUnitsToMilligrams_1() throws {
+		let result = Mass.AtomicMassUnits.toMilligrams(8.125e+20)
+		XCTAssertEqual(1.349187993498, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtomicMassUnitsToMilligrams_2() throws {
+		let result = Mass.AtomicMassUnits.toMilligrams(7.13e+20)
+		XCTAssertEqual(1.18396435614, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtomicMassUnitsToMilligrams_3() throws {
+		let result = Mass.AtomicMassUnits.toMilligrams(2.5e+21)
+		XCTAssertEqual(4.1513476723, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtomicMassUnitsToGrams_1() throws {
+		let result = Mass.AtomicMassUnits.toGrams(9.09e+23)
+		XCTAssertEqual(1.509430013648, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtomicMassUnitsToGrams_2() throws {
+		let result = Mass.AtomicMassUnits.toGrams(2.5e+24)
+		XCTAssertEqual(4.1513476723, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtomicMassUnitsToGrams_3() throws {
+		let result = Mass.AtomicMassUnits.toGrams(4.5e+24)
+		XCTAssertEqual(7.47242581014, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtomicMassUnitsToKilograms_1() throws {
+		let result = Mass.AtomicMassUnits.toKilograms(7.0e+26)
+		XCTAssertEqual(1.162377348244, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtomicMassUnitsToKilograms_2() throws {
+		let result = Mass.AtomicMassUnits.toKilograms(5.08e+27)
+		XCTAssertEqual(8.435538470114, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtomicMassUnitsToKilograms_3() throws {
+		let result = Mass.AtomicMassUnits.toKilograms(1.1e+27)
+		XCTAssertEqual(1.826592975812, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtomicMassUnitsToTonnes_1() throws {
+		let result = Mass.AtomicMassUnits.toTonnes(3.3e+30)
+		XCTAssertEqual(5.479778927436, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtomicMassUnitsToTonnes_2() throws {
+		let result = Mass.AtomicMassUnits.toTonnes(7.0e+29)
+		XCTAssertEqual(1.162377348244, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtomicMassUnitsToTonnes_3() throws {
+		let result = Mass.AtomicMassUnits.toTonnes(3.66e+30)
+		XCTAssertEqual(6.077572992247, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtomicMassUnitsToOunces_1() throws {
+		let result = Mass.AtomicMassUnits.toOunces(4.2195e+25)
+		XCTAssertEqual(2.471521150608, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtomicMassUnitsToOunces_2() throws {
+		let result = Mass.AtomicMassUnits.toOunces(5.555e+25)
+		XCTAssertEqual(3.253774141871, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtomicMassUnitsToOunces_3() throws {
+		let result = Mass.AtomicMassUnits.toOunces(5.08e+25)
+		XCTAssertEqual(2.97554863019, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtomicMassUnitsToPounds_1() throws {
+		let result = Mass.AtomicMassUnits.toPounds(8.1e+26)
+		XCTAssertEqual(2.965298216602, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtomicMassUnitsToPounds_2() throws {
+		let result = Mass.AtomicMassUnits.toPounds(3.66e+26)
+		XCTAssertEqual(1.339875490465, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtomicMassUnitsToPounds_3() throws {
+		let result = Mass.AtomicMassUnits.toPounds(4.5e+26)
+		XCTAssertEqual(1.647387898112, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtomicMassUnitsToStones_1() throws {
+		let result = Mass.AtomicMassUnits.toStones(1.999e+28)
+		XCTAssertEqual(5.227187949724, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtomicMassUnitsToStones_2() throws {
+		let result = Mass.AtomicMassUnits.toStones(5.08e+27)
+		XCTAssertEqual(1.328369924192, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtomicMassUnitsToStones_3() throws {
+		let result = Mass.AtomicMassUnits.toStones(2.5e+28)
+		XCTAssertEqual(6.537253563937, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtomicMassUnitsToCarats_1() throws {
+		let result = Mass.AtomicMassUnits.toCarats(2.5e+23)
+		XCTAssertEqual(2.07567383615, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtomicMassUnitsToCarats_2() throws {
+		let result = Mass.AtomicMassUnits.toCarats(9.876e+23)
+		XCTAssertEqual(8.199741922327, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtomicMassUnitsToCarats_3() throws {
+		let result = Mass.AtomicMassUnits.toCarats(1.2e+24)
+		XCTAssertEqual(9.96323441352, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtomicMassUnitsToUSTons_1() throws {
+		let result = Mass.AtomicMassUnits.toUSTons(7.13e+29)
+		XCTAssertEqual(1.305097301504, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtomicMassUnitsToUSTons_2() throws {
+		let result = Mass.AtomicMassUnits.toUSTons(2.5e+30)
+		XCTAssertEqual(4.576077494756, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtomicMassUnitsToUSTons_3() throws {
+		let result = Mass.AtomicMassUnits.toUSTons(3.33e+30)
+		XCTAssertEqual(6.095335223015, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtomicMassUnitsToImperialTons_1() throws {
+		let result = Mass.AtomicMassUnits.toImperialTons(9.876e+29)
+		XCTAssertEqual(1.614047904936, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtomicMassUnitsToImperialTons_2() throws {
+		let result = Mass.AtomicMassUnits.toImperialTons(9.09e+29)
+		XCTAssertEqual(1.485590872405, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtomicMassUnitsToImperialTons_3() throws {
+		let result = Mass.AtomicMassUnits.toImperialTons(5.555e+30)
+		XCTAssertEqual(9.078610886918, result, accuracy: 0.01)
+	}
+
+}
+
 final class CaratsTests: XCTestCase {
 	func testConvertKnownCaratsToMilligrams_1() throws {
 		let result = Mass.Carats.toMilligrams(2.1)
@@ -111,6 +264,51 @@ final class CaratsTests: XCTestCase {
 	func testConvertKnownCaratsToStones_3() throws {
 		let result = Mass.Carats.toStones(80000.8)
 		XCTAssertEqual(2.519593906, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCaratsToUSTons_1() throws {
+		let result = Mass.Carats.toUSTons(9.876e+6)
+		XCTAssertEqual(2.177285301338, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCaratsToUSTons_2() throws {
+		let result = Mass.Carats.toUSTons(3.3e+7)
+		XCTAssertEqual(7.275254652101, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCaratsToUSTons_3() throws {
+		let result = Mass.Carats.toUSTons(5.08e+6)
+		XCTAssertEqual(1.119948291899, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCaratsToImperialTons_1() throws {
+		let result = Mass.Carats.toImperialTons(1.2e+7)
+		XCTAssertEqual(2.362095666267, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCaratsToImperialTons_2() throws {
+		let result = Mass.Carats.toImperialTons(5.08e+7)
+		XCTAssertEqual(9.999538320528, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCaratsToImperialTons_3() throws {
+		let result = Mass.Carats.toImperialTons(8.1e+6)
+		XCTAssertEqual(1.59441457473, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCaratsToAtomicMassUnits_1() throws {
+		let result = Mass.Carats.toAtomicMassUnits(4.2195e-18)
+		XCTAssertEqual(508208.458202, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCaratsToAtomicMassUnits_2() throws {
+		let result = Mass.Carats.toAtomicMassUnits(1.5e-18)
+		XCTAssertEqual(180664.22261, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCaratsToAtomicMassUnits_3() throws {
+		let result = Mass.Carats.toAtomicMassUnits(8.1e-18)
+		XCTAssertEqual(975586.8020941, result, accuracy: 0.01)
 	}
 
 }
@@ -221,6 +419,204 @@ final class GramsTests: XCTestCase {
 		XCTAssertEqual(25000.0, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownGramsToUSTons_1() throws {
+		let result = Mass.Grams.toUSTons(7.89e+6)
+		XCTAssertEqual(8.697236243193, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGramsToUSTons_2() throws {
+		let result = Mass.Grams.toUSTons(1.5e+6)
+		XCTAssertEqual(1.653466966387, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGramsToUSTons_3() throws {
+		let result = Mass.Grams.toUSTons(4219500.0)
+		XCTAssertEqual(4.651202576445, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGramsToImperialTons_1() throws {
+		let result = Mass.Grams.toImperialTons(7.13e+6)
+		XCTAssertEqual(7.017392541867, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGramsToImperialTons_2() throws {
+		let result = Mass.Grams.toImperialTons(1.234e+6)
+		XCTAssertEqual(1.214510855072, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGramsToImperialTons_3() throws {
+		let result = Mass.Grams.toImperialTons(1.999e+6)
+		XCTAssertEqual(1.967428848695, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGramsToAtomicMassUnits_1() throws {
+		let result = Mass.Grams.toAtomicMassUnits(6.4e-19)
+		XCTAssertEqual(385417.0082347, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGramsToAtomicMassUnits_2() throws {
+		let result = Mass.Grams.toAtomicMassUnits(3.33e-19)
+		XCTAssertEqual(200537.2870971, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGramsToAtomicMassUnits_3() throws {
+		let result = Mass.Grams.toAtomicMassUnits(5.555e-19)
+		XCTAssertEqual(334529.9188662, result, accuracy: 0.01)
+	}
+
+}
+
+final class ImperialTonsTests: XCTestCase {
+	func testConvertKnownImperialTonsToMilligrams_1() throws {
+		let result = Mass.ImperialTons.toMilligrams(0.00017)
+		XCTAssertEqual(172727.974496, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownImperialTonsToMilligrams_2() throws {
+		let result = Mass.ImperialTons.toMilligrams(0.00025)
+		XCTAssertEqual(254011.7272, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownImperialTonsToMilligrams_3() throws {
+		let result = Mass.ImperialTons.toMilligrams(0.000333)
+		XCTAssertEqual(338343.6206304, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownImperialTonsToGrams_1() throws {
+		let result = Mass.ImperialTons.toGrams(0.64)
+		XCTAssertEqual(650270.021632, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownImperialTonsToGrams_2() throws {
+		let result = Mass.ImperialTons.toGrams(0.713)
+		XCTAssertEqual(724441.4459744, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownImperialTonsToGrams_3() throws {
+		let result = Mass.ImperialTons.toGrams(0.333)
+		XCTAssertEqual(338343.6206304, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownImperialTonsToKilograms_1() throws {
+		let result = Mass.ImperialTons.toKilograms(42.195)
+		XCTAssertEqual(42872.09931682, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownImperialTonsToKilograms_2() throws {
+		let result = Mass.ImperialTons.toKilograms(12.0)
+		XCTAssertEqual(12192.5629056, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownImperialTonsToKilograms_3() throws {
+		let result = Mass.ImperialTons.toKilograms(25.0)
+		XCTAssertEqual(25401.17272, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownImperialTonsToTonnes_1() throws {
+		let result = Mass.ImperialTons.toTonnes(90.9)
+		XCTAssertEqual(92.35866400992, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownImperialTonsToTonnes_2() throws {
+		let result = Mass.ImperialTons.toTonnes(36.6)
+		XCTAssertEqual(37.18731686208, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownImperialTonsToTonnes_3() throws {
+		let result = Mass.ImperialTons.toTonnes(2.5)
+		XCTAssertEqual(2.540117272, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownImperialTonsToOunces_1() throws {
+		let result = Mass.ImperialTons.toOunces(5.555)
+		XCTAssertEqual(199091.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownImperialTonsToOunces_2() throws {
+		let result = Mass.ImperialTons.toOunces(9.09)
+		XCTAssertEqual(325785.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownImperialTonsToOunces_3() throws {
+		let result = Mass.ImperialTons.toOunces(2.5)
+		XCTAssertEqual(89600.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownImperialTonsToPounds_1() throws {
+		let result = Mass.ImperialTons.toPounds(6.7)
+		XCTAssertEqual(15008.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownImperialTonsToPounds_2() throws {
+		let result = Mass.ImperialTons.toPounds(36.6)
+		XCTAssertEqual(81984.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownImperialTonsToPounds_3() throws {
+		let result = Mass.ImperialTons.toPounds(123.4)
+		XCTAssertEqual(276416.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownImperialTonsToStones_1() throws {
+		let result = Mass.ImperialTons.toStones(333.0)
+		XCTAssertEqual(53280.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownImperialTonsToStones_2() throws {
+		let result = Mass.ImperialTons.toStones(98.76)
+		XCTAssertEqual(15801.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownImperialTonsToStones_3() throws {
+		let result = Mass.ImperialTons.toStones(2.5)
+		XCTAssertEqual(400.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownImperialTonsToCarats_1() throws {
+		let result = Mass.ImperialTons.toCarats(0.045)
+		XCTAssertEqual(228610.55448, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownImperialTonsToCarats_2() throws {
+		let result = Mass.ImperialTons.toCarats(0.033)
+		XCTAssertEqual(167647.739952, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownImperialTonsToCarats_3() throws {
+		let result = Mass.ImperialTons.toCarats(0.0713)
+		XCTAssertEqual(362220.7229872, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownImperialTonsToUSTons_1() throws {
+		let result = Mass.ImperialTons.toUSTons(123.4)
+		XCTAssertEqual(138.208, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownImperialTonsToUSTons_2() throws {
+		let result = Mass.ImperialTons.toUSTons(2.5)
+		XCTAssertEqual(2.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownImperialTonsToUSTons_3() throws {
+		let result = Mass.ImperialTons.toUSTons(1.1)
+		XCTAssertEqual(1.232, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownImperialTonsToAtomicMassUnits_1() throws {
+		let result = Mass.ImperialTons.toAtomicMassUnits(8.1e-25)
+		XCTAssertEqual(495620.9772669, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownImperialTonsToAtomicMassUnits_2() throws {
+		let result = Mass.ImperialTons.toAtomicMassUnits(6.7e-25)
+		XCTAssertEqual(409958.0923072, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownImperialTonsToAtomicMassUnits_3() throws {
+		let result = Mass.ImperialTons.toAtomicMassUnits(3.33e-25)
+		XCTAssertEqual(203755.2906542, result, accuracy: 0.01)
+	}
+
 }
 
 final class KilogramsTests: XCTestCase {
@@ -327,6 +723,51 @@ final class KilogramsTests: XCTestCase {
 	func testConvertKnownKilogramsToCarats_3() throws {
 		let result = Mass.Kilograms.toCarats(2.0)
 		XCTAssertEqual(10000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilogramsToUSTons_1() throws {
+		let result = Mass.Kilograms.toUSTons(1700.0)
+		XCTAssertEqual(1.873929228571, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilogramsToUSTons_2() throws {
+		let result = Mass.Kilograms.toUSTons(6700.0)
+		XCTAssertEqual(7.385485783193, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilogramsToUSTons_3() throws {
+		let result = Mass.Kilograms.toUSTons(8125.0)
+		XCTAssertEqual(8.956279401261, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilogramsToImperialTons_1() throws {
+		let result = Mass.Kilograms.toImperialTons(4219.5)
+		XCTAssertEqual(4.152859443255, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilogramsToImperialTons_2() throws {
+		let result = Mass.Kilograms.toImperialTons(1700.0)
+		XCTAssertEqual(1.673151096939, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilogramsToImperialTons_3() throws {
+		let result = Mass.Kilograms.toImperialTons(1999.0)
+		XCTAssertEqual(1.967428848695, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilogramsToAtomicMassUnits_1() throws {
+		let result = Mass.Kilograms.toAtomicMassUnits(6.7e-22)
+		XCTAssertEqual(403483.4304957, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilogramsToAtomicMassUnits_2() throws {
+		let result = Mass.Kilograms.toAtomicMassUnits(1.5e-21)
+		XCTAssertEqual(903321.1130501, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilogramsToAtomicMassUnits_3() throws {
+		let result = Mass.Kilograms.toAtomicMassUnits(9.876e-22)
+		XCTAssertEqual(594746.6208322, result, accuracy: 0.01)
 	}
 
 }
@@ -437,6 +878,51 @@ final class MilligramsTests: XCTestCase {
 		XCTAssertEqual(45.45, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownMilligramsToUSTons_1() throws {
+		let result = Mass.Milligrams.toUSTons(1.2e+9)
+		XCTAssertEqual(1.322773573109, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMilligramsToUSTons_2() throws {
+		let result = Mass.Milligrams.toUSTons(7.0e+9)
+		XCTAssertEqual(7.716179176471, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMilligramsToUSTons_3() throws {
+		let result = Mass.Milligrams.toUSTons(5.555e+9)
+		XCTAssertEqual(6.123339332185, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMilligramsToImperialTons_1() throws {
+		let result = Mass.Milligrams.toImperialTons(6.7e+9)
+		XCTAssertEqual(6.594183734994, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMilligramsToImperialTons_2() throws {
+		let result = Mass.Milligrams.toImperialTons(5.08e+9)
+		XCTAssertEqual(4.999769160264, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMilligramsToImperialTons_3() throws {
+		let result = Mass.Milligrams.toImperialTons(1.5e+9)
+		XCTAssertEqual(1.476309791417, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMilligramsToAtomicMassUnits_1() throws {
+		let result = Mass.Milligrams.toAtomicMassUnits(1.999e-16)
+		XCTAssertEqual(120382.5936658, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMilligramsToAtomicMassUnits_2() throws {
+		let result = Mass.Milligrams.toAtomicMassUnits(3.33e-16)
+		XCTAssertEqual(200537.2870971, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMilligramsToAtomicMassUnits_3() throws {
+		let result = Mass.Milligrams.toAtomicMassUnits(9.09e-16)
+		XCTAssertEqual(547412.5945084, result, accuracy: 0.01)
+	}
+
 }
 
 final class OuncesTests: XCTestCase {
@@ -543,6 +1029,51 @@ final class OuncesTests: XCTestCase {
 	func testConvertKnownOuncesToCarats_3() throws {
 		let result = Mass.Ounces.toCarats(1.4)
 		XCTAssertEqual(198.447, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownOuncesToUSTons_1() throws {
+		let result = Mass.Ounces.toUSTons(67000.0)
+		XCTAssertEqual(2.09375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownOuncesToUSTons_2() throws {
+		let result = Mass.Ounces.toUSTons(78900.0)
+		XCTAssertEqual(2.465625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownOuncesToUSTons_3() throws {
+		let result = Mass.Ounces.toUSTons(123400.0)
+		XCTAssertEqual(3.85625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownOuncesToImperialTons_1() throws {
+		let result = Mass.Ounces.toImperialTons(98760.0)
+		XCTAssertEqual(2.755580357143, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownOuncesToImperialTons_2() throws {
+		let result = Mass.Ounces.toImperialTons(67000.0)
+		XCTAssertEqual(1.869419642857, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownOuncesToImperialTons_3() throws {
+		let result = Mass.Ounces.toImperialTons(81250.0)
+		XCTAssertEqual(2.267020089286, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownOuncesToAtomicMassUnits_1() throws {
+		let result = Mass.Ounces.toAtomicMassUnits(8.125e-21)
+		XCTAssertEqual(138713.9150785, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownOuncesToAtomicMassUnits_2() throws {
+		let result = Mass.Ounces.toAtomicMassUnits(7.89e-21)
+		XCTAssertEqual(134701.8818423, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownOuncesToAtomicMassUnits_3() throws {
+		let result = Mass.Ounces.toAtomicMassUnits(4.5e-20)
+		XCTAssertEqual(768261.6835114, result, accuracy: 0.01)
 	}
 
 }
@@ -653,6 +1184,51 @@ final class PoundsTests: XCTestCase {
 		XCTAssertEqual(2041.17, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownPoundsToUSTons_1() throws {
+		let result = Mass.Pounds.toUSTons(7130.0)
+		XCTAssertEqual(3.565, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPoundsToUSTons_2() throws {
+		let result = Mass.Pounds.toUSTons(4219.5)
+		XCTAssertEqual(2.10975, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPoundsToUSTons_3() throws {
+		let result = Mass.Pounds.toUSTons(3300.0)
+		XCTAssertEqual(1.65, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPoundsToImperialTons_1() throws {
+		let result = Mass.Pounds.toImperialTons(2500.0)
+		XCTAssertEqual(1.116071428571, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPoundsToImperialTons_2() throws {
+		let result = Mass.Pounds.toImperialTons(19990.0)
+		XCTAssertEqual(8.924107142857, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPoundsToImperialTons_3() throws {
+		let result = Mass.Pounds.toImperialTons(9876.0)
+		XCTAssertEqual(4.408928571429, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPoundsToAtomicMassUnits_1() throws {
+		let result = Mass.Pounds.toAtomicMassUnits(2.5e-21)
+		XCTAssertEqual(682899.2742324, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPoundsToAtomicMassUnits_2() throws {
+		let result = Mass.Pounds.toAtomicMassUnits(4.2195e-22)
+		XCTAssertEqual(115259.7395049, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPoundsToAtomicMassUnits_3() throws {
+		let result = Mass.Pounds.toAtomicMassUnits(1.5e-21)
+		XCTAssertEqual(409739.5645394, result, accuracy: 0.01)
+	}
+
 }
 
 final class StonesTests: XCTestCase {
@@ -761,6 +1337,51 @@ final class StonesTests: XCTestCase {
 		XCTAssertEqual(66677.25, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownStonesToUSTons_1() throws {
+		let result = Mass.Stones.toUSTons(1200.0)
+		XCTAssertEqual(8.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownStonesToUSTons_2() throws {
+		let result = Mass.Stones.toUSTons(330.0)
+		XCTAssertEqual(2.31, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownStonesToUSTons_3() throws {
+		let result = Mass.Stones.toUSTons(150.0)
+		XCTAssertEqual(1.05, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownStonesToImperialTons_1() throws {
+		let result = Mass.Stones.toImperialTons(1500.0)
+		XCTAssertEqual(9.375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownStonesToImperialTons_2() throws {
+		let result = Mass.Stones.toImperialTons(250.0)
+		XCTAssertEqual(1.5625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownStonesToImperialTons_3() throws {
+		let result = Mass.Stones.toImperialTons(713.0)
+		XCTAssertEqual(4.45625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownStonesToAtomicMassUnits_1() throws {
+		let result = Mass.Stones.toAtomicMassUnits(1.7e-22)
+		XCTAssertEqual(650120.1090692, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownStonesToAtomicMassUnits_2() throws {
+		let result = Mass.Stones.toAtomicMassUnits(6.7e-23)
+		XCTAssertEqual(256223.807692, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownStonesToAtomicMassUnits_3() throws {
+		let result = Mass.Stones.toAtomicMassUnits(5.555e-23)
+		XCTAssertEqual(212436.3062282, result, accuracy: 0.01)
+	}
+
 }
 
 final class TonnesTests: XCTestCase {
@@ -867,6 +1488,204 @@ final class TonnesTests: XCTestCase {
 	func testConvertKnownTonnesToCarats_3() throws {
 		let result = Mass.Tonnes.toCarats(0.0012)
 		XCTAssertEqual(6000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTonnesToUSTons_1() throws {
+		let result = Mass.Tonnes.toUSTons(71.3)
+		XCTAssertEqual(78.59479646891, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTonnesToUSTons_2() throws {
+		let result = Mass.Tonnes.toUSTons(19.99)
+		XCTAssertEqual(22.03520310538, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTonnesToUSTons_3() throws {
+		let result = Mass.Tonnes.toUSTons(123.4)
+		XCTAssertEqual(136.0252157681, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTonnesToImperialTons_1() throws {
+		let result = Mass.Tonnes.toImperialTons(42.195)
+		XCTAssertEqual(41.52859443255, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTonnesToImperialTons_2() throws {
+		let result = Mass.Tonnes.toImperialTons(55.55)
+		XCTAssertEqual(54.67267260879, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTonnesToImperialTons_3() throws {
+		let result = Mass.Tonnes.toImperialTons(12.0)
+		XCTAssertEqual(11.81047833133, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTonnesToAtomicMassUnits_1() throws {
+		let result = Mass.Tonnes.toAtomicMassUnits(5.08e-25)
+		XCTAssertEqual(305924.7502863, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTonnesToAtomicMassUnits_2() throws {
+		let result = Mass.Tonnes.toAtomicMassUnits(3.3e-25)
+		XCTAssertEqual(198730.644871, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTonnesToAtomicMassUnits_3() throws {
+		let result = Mass.Tonnes.toAtomicMassUnits(7.0e-25)
+		XCTAssertEqual(421549.8527567, result, accuracy: 0.01)
+	}
+
+}
+
+final class USTonsTests: XCTestCase {
+	func testConvertKnownUSTonsToMilligrams_1() throws {
+		let result = Mass.USTons.toMilligrams(0.0008125)
+		XCTAssertEqual(737087.60125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownUSTonsToMilligrams_2() throws {
+		let result = Mass.USTons.toMilligrams(0.0007)
+		XCTAssertEqual(635029.318, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownUSTonsToMilligrams_3() throws {
+		let result = Mass.USTons.toMilligrams(0.00012)
+		XCTAssertEqual(108862.1688, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownUSTonsToGrams_1() throws {
+		let result = Mass.USTons.toGrams(0.7)
+		XCTAssertEqual(635029.318, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownUSTonsToGrams_2() throws {
+		let result = Mass.USTons.toGrams(0.42195)
+		XCTAssertEqual(382786.601043, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownUSTonsToGrams_3() throws {
+		let result = Mass.USTons.toGrams(0.366)
+		XCTAssertEqual(332029.61484, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownUSTonsToKilograms_1() throws {
+		let result = Mass.USTons.toKilograms(2.5)
+		XCTAssertEqual(2267.96185, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownUSTonsToKilograms_2() throws {
+		let result = Mass.USTons.toKilograms(25.0)
+		XCTAssertEqual(22679.6185, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownUSTonsToKilograms_3() throws {
+		let result = Mass.USTons.toKilograms(7.89)
+		XCTAssertEqual(7157.6875986, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownUSTonsToTonnes_1() throws {
+		let result = Mass.USTons.toTonnes(6.7)
+		XCTAssertEqual(6.078137758, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownUSTonsToTonnes_2() throws {
+		let result = Mass.USTons.toTonnes(36.6)
+		XCTAssertEqual(33.202961484, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownUSTonsToTonnes_3() throws {
+		let result = Mass.USTons.toTonnes(19.99)
+		XCTAssertEqual(18.1346229526, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownUSTonsToOunces_1() throws {
+		let result = Mass.USTons.toOunces(12.0)
+		XCTAssertEqual(384000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownUSTonsToOunces_2() throws {
+		let result = Mass.USTons.toOunces(15.0)
+		XCTAssertEqual(480000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownUSTonsToOunces_3() throws {
+		let result = Mass.USTons.toOunces(8.1)
+		XCTAssertEqual(259200.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownUSTonsToPounds_1() throws {
+		let result = Mass.USTons.toPounds(6.7)
+		XCTAssertEqual(13400.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownUSTonsToPounds_2() throws {
+		let result = Mass.USTons.toPounds(36.6)
+		XCTAssertEqual(73200.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownUSTonsToPounds_3() throws {
+		let result = Mass.USTons.toPounds(71.3)
+		XCTAssertEqual(142600.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownUSTonsToStones_1() throws {
+		let result = Mass.USTons.toStones(8.1)
+		XCTAssertEqual(1157.142857143, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownUSTonsToStones_2() throws {
+		let result = Mass.USTons.toStones(0.7)
+		XCTAssertEqual(100.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownUSTonsToStones_3() throws {
+		let result = Mass.USTons.toStones(19.99)
+		XCTAssertEqual(2855.714285714, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownUSTonsToCarats_1() throws {
+		let result = Mass.USTons.toCarats(0.15)
+		XCTAssertEqual(680388.555, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownUSTonsToCarats_2() throws {
+		let result = Mass.USTons.toCarats(0.1999)
+		XCTAssertEqual(906731.14763, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownUSTonsToCarats_3() throws {
+		let result = Mass.USTons.toCarats(0.0508)
+		XCTAssertEqual(230424.92396, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownUSTonsToImperialTons_1() throws {
+		let result = Mass.USTons.toImperialTons(6.7)
+		XCTAssertEqual(5.982142857143, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownUSTonsToImperialTons_2() throws {
+		let result = Mass.USTons.toImperialTons(812.5)
+		XCTAssertEqual(725.4464285714, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownUSTonsToImperialTons_3() throws {
+		let result = Mass.USTons.toImperialTons(55.55)
+		XCTAssertEqual(49.59821428571, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownUSTonsToAtomicMassUnits_1() throws {
+		let result = Mass.USTons.toAtomicMassUnits(1.1e-24)
+		XCTAssertEqual(600951.3613245, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownUSTonsToAtomicMassUnits_2() throws {
+		let result = Mass.USTons.toAtomicMassUnits(4.5e-25)
+		XCTAssertEqual(245843.7387237, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownUSTonsToAtomicMassUnits_3() throws {
+		let result = Mass.USTons.toAtomicMassUnits(2.5e-25)
+		XCTAssertEqual(136579.8548465, result, accuracy: 0.01)
 	}
 
 }

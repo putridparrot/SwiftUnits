@@ -67,7 +67,7 @@ public final class Energy {
 			return value * 3.08596;
 		}
 		public static func toElectronvolts(_ value : Double) -> Double {
-			return value * 2.6131936951817e+19;
+			return value * 2.6114473967543831e+19;
 		}
 	}
 
@@ -78,7 +78,7 @@ public final class Energy {
 			return value / 6241509744511500156928.00;
 		}
 		public static func toKilocalories(_ value : Double) -> Double {
-			return value / 26131952998320305078272.00;
+			return value / 2.6114473967543831e+22;
 		}
 		public static func toJoules(_ value : Double) -> Double {
 			return value / 6241509343300000000.0;
@@ -87,10 +87,10 @@ public final class Energy {
 			return value / 6585141385224143241216.0;
 		}
 		public static func toCalories(_ value : Double) -> Double {
-			return value / 2.6131936951817e+19;
+			return value / 2.6114473967543831e+19;
 		}
 		public static func toUSTherms(_ value : Double) -> Double {
-			return value / 6.5835660010911e+26;
+			return value / 6.5835687377775102e+26;
 		}
 		public static func toWattHours(_ value : Double) -> Double {
 			return value / 2.2469422907138e+22;
@@ -122,7 +122,7 @@ public final class Energy {
 			return value / 3.08596;
 		}
 		public static func toUSTherms(_ value : Double) -> Double {
-			return value / 77816937.099186;
+			return value / 77798350.530625661;
 		}
 		public static func toWattHours(_ value : Double) -> Double {
 			return value / 2655.22;
@@ -195,7 +195,7 @@ public final class Energy {
 			return value * 3085.96;
 		}
 		public static func toElectronvolts(_ value : Double) -> Double {
-			return value * 26131952998320305078272.00;
+			return value * 2.6114473967543831e+22;
 		}
 	}
 
@@ -215,7 +215,7 @@ public final class Energy {
 			return value * 239.0057;
 		}
 		public static func toUSTherms(_ value : Double) -> Double {
-			return value / 105480.04;
+			return value / 105480.4;
 		}
 		public static func toWattHours(_ value : Double) -> Double {
 			return value / 3.6;
@@ -267,7 +267,7 @@ public final class Energy {
 		@available(*, unavailable) private init() {}
 
 		public static func toKilojoules(_ value : Double) -> Double {
-			return value * 105480.04;
+			return value * 105480.4;
 		}
 		public static func toKilocalories(_ value : Double) -> Double {
 			return value * 25210.44007218;
@@ -288,10 +288,10 @@ public final class Energy {
 			return value * 29.3001;
 		}
 		public static func toFootPounds(_ value : Double) -> Double {
-			return value * 77816937.099186;
+			return value * 77798350.530625661;
 		}
 		public static func toElectronvolts(_ value : Double) -> Double {
-			return value * 6.5835660010911e+26;
+			return value * 6.5835687377775102e+26;
 		}
 	}
 

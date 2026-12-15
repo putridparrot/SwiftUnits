@@ -11,10 +11,10 @@ public final class Frequency {
 		@available(*, unavailable) private init() {}
 
 		public static func toHertz(_ value : Double) -> Double {
-			return value * 1e+9;
+			return value * 1.0e+9;
 		}
 		public static func toKilohertz(_ value : Double) -> Double {
-			return value * 1e+6;
+			return value * 1.0e+6;
 		}
 		public static func toMegahertz(_ value : Double) -> Double {
 			return value * 1000.0;
@@ -28,10 +28,10 @@ public final class Frequency {
 			return value / 1000.0;
 		}
 		public static func toMegahertz(_ value : Double) -> Double {
-			return value / 1e+6;
+			return value / 1.0e+6;
 		}
 		public static func toGigahertz(_ value : Double) -> Double {
-			return value / 1e+9;
+			return value / 1.0e+9;
 		}
 	}
 
@@ -45,7 +45,7 @@ public final class Frequency {
 			return value / 1000.0;
 		}
 		public static func toGigahertz(_ value : Double) -> Double {
-			return value / 1e+6;
+			return value / 1.0e+6;
 		}
 	}
 
@@ -53,7 +53,7 @@ public final class Frequency {
 		@available(*, unavailable) private init() {}
 
 		public static func toHertz(_ value : Double) -> Double {
-			return value * 1e+6;
+			return value * 1.0e+6;
 		}
 		public static func toKilohertz(_ value : Double) -> Double {
 			return value * 1000.0;

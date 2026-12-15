@@ -88,6 +88,21 @@ final class DegreesTests: XCTestCase {
 		XCTAssertEqual(20160.0, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownDegreesToTurns_1() throws {
+		let result = Angle.Degrees.toTurns(1100.0)
+		XCTAssertEqual(3.055555555556, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDegreesToTurns_2() throws {
+		let result = Angle.Degrees.toTurns(2500.0)
+		XCTAssertEqual(6.944444444444, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDegreesToTurns_3() throws {
+		let result = Angle.Degrees.toTurns(987.6)
+		XCTAssertEqual(2.743333333333, result, accuracy: 0.01)
+	}
+
 }
 
 final class GradiansTests: XCTestCase {
@@ -164,6 +179,21 @@ final class GradiansTests: XCTestCase {
 	func testConvertKnownGradiansToSecondsOfArc_3() throws {
 		let result = Angle.Gradians.toSecondsOfArc(5.1)
 		XCTAssertEqual(16524.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGradiansToTurns_1() throws {
+		let result = Angle.Gradians.toTurns(2500.0)
+		XCTAssertEqual(6.25, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGradiansToTurns_2() throws {
+		let result = Angle.Gradians.toTurns(3660.0)
+		XCTAssertEqual(9.15, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGradiansToTurns_3() throws {
+		let result = Angle.Gradians.toTurns(789.0)
+		XCTAssertEqual(1.9725, result, accuracy: 0.01)
 	}
 
 }
@@ -249,6 +279,21 @@ final class MilliradiansTests: XCTestCase {
 		XCTAssertEqual(167590.16, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownMilliradiansToTurns_1() throws {
+		let result = Angle.Milliradians.toTurns(17000.0)
+		XCTAssertEqual(2.705634032562, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMilliradiansToTurns_2() throws {
+		let result = Angle.Milliradians.toTurns(7130.0)
+		XCTAssertEqual(1.134774744245, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMilliradiansToTurns_3() throws {
+		let result = Angle.Milliradians.toTurns(8125.0)
+		XCTAssertEqual(1.293133912622, result, accuracy: 0.01)
+	}
+
 }
 
 final class MinuteOfArcTests: XCTestCase {
@@ -325,6 +370,21 @@ final class MinuteOfArcTests: XCTestCase {
 	func testConvertKnownMinuteOfArcToSecondsOfArc_3() throws {
 		let result = Angle.MinuteOfArc.toSecondsOfArc(901.6)
 		XCTAssertEqual(54096.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMinuteOfArcToTurns_1() throws {
+		let result = Angle.MinuteOfArc.toTurns(81250.0)
+		XCTAssertEqual(3.761574074074, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMinuteOfArcToTurns_2() throws {
+		let result = Angle.MinuteOfArc.toTurns(55550.0)
+		XCTAssertEqual(2.571759259259, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMinuteOfArcToTurns_3() throws {
+		let result = Angle.MinuteOfArc.toTurns(78900.0)
+		XCTAssertEqual(3.652777777778, result, accuracy: 0.01)
 	}
 
 }
@@ -410,6 +470,21 @@ final class RadiansTests: XCTestCase {
 		XCTAssertEqual(185638.32562238674, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownRadiansToTurns_1() throws {
+		let result = Angle.Radians.toTurns(7.0)
+		XCTAssertEqual(1.114084601643, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownRadiansToTurns_2() throws {
+		let result = Angle.Radians.toTurns(8.1)
+		XCTAssertEqual(1.289155039044, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownRadiansToTurns_3() throws {
+		let result = Angle.Radians.toTurns(812.5)
+		XCTAssertEqual(129.3133912622, result, accuracy: 0.01)
+	}
+
 }
 
 final class SecondsOfArcTests: XCTestCase {
@@ -486,6 +561,114 @@ final class SecondsOfArcTests: XCTestCase {
 	func testConvertKnownSecondsOfArcToMinuteOfArc_3() throws {
 		let result = Angle.SecondsOfArc.toMinuteOfArc(8091.0)
 		XCTAssertEqual(134.85, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownSecondsOfArcToTurns_1() throws {
+		let result = Angle.SecondsOfArc.toTurns(1.2e+7)
+		XCTAssertEqual(9.259259259259, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownSecondsOfArcToTurns_2() throws {
+		let result = Angle.SecondsOfArc.toTurns(5.555e+6)
+		XCTAssertEqual(4.286265432099, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownSecondsOfArcToTurns_3() throws {
+		let result = Angle.SecondsOfArc.toTurns(1.1e+7)
+		XCTAssertEqual(8.487654320988, result, accuracy: 0.01)
+	}
+
+}
+
+final class TurnsTests: XCTestCase {
+	func testConvertKnownTurnsToDegrees_1() throws {
+		let result = Angle.Turns.toDegrees(19.99)
+		XCTAssertEqual(7196.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTurnsToDegrees_2() throws {
+		let result = Angle.Turns.toDegrees(5.08)
+		XCTAssertEqual(1828.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTurnsToDegrees_3() throws {
+		let result = Angle.Turns.toDegrees(98.76)
+		XCTAssertEqual(35553.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTurnsToRadians_1() throws {
+		let result = Angle.Turns.toRadians(90.9)
+		XCTAssertEqual(571.1415444226, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTurnsToRadians_2() throws {
+		let result = Angle.Turns.toRadians(12.0)
+		XCTAssertEqual(75.39822368616, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTurnsToRadians_3() throws {
+		let result = Angle.Turns.toRadians(3.3)
+		XCTAssertEqual(20.73451151369, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTurnsToGradians_1() throws {
+		let result = Angle.Turns.toGradians(55.55)
+		XCTAssertEqual(22220.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTurnsToGradians_2() throws {
+		let result = Angle.Turns.toGradians(8.1)
+		XCTAssertEqual(3240.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTurnsToGradians_3() throws {
+		let result = Angle.Turns.toGradians(1.1)
+		XCTAssertEqual(440.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTurnsToMilliradians_1() throws {
+		let result = Angle.Turns.toMilliradians(12.0)
+		XCTAssertEqual(75398.22368616, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTurnsToMilliradians_2() throws {
+		let result = Angle.Turns.toMilliradians(81.25)
+		XCTAssertEqual(510508.8062083, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTurnsToMilliradians_3() throws {
+		let result = Angle.Turns.toMilliradians(36.6)
+		XCTAssertEqual(229964.5822428, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTurnsToMinuteOfArc_1() throws {
+		let result = Angle.Turns.toMinuteOfArc(7.13)
+		XCTAssertEqual(154008.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTurnsToMinuteOfArc_2() throws {
+		let result = Angle.Turns.toMinuteOfArc(8.125)
+		XCTAssertEqual(175500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTurnsToMinuteOfArc_3() throws {
+		let result = Angle.Turns.toMinuteOfArc(12.0)
+		XCTAssertEqual(259200.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTurnsToSecondsOfArc_1() throws {
+		let result = Angle.Turns.toSecondsOfArc(0.1999)
+		XCTAssertEqual(259070.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTurnsToSecondsOfArc_2() throws {
+		let result = Angle.Turns.toSecondsOfArc(0.08125)
+		XCTAssertEqual(105300.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTurnsToSecondsOfArc_3() throws {
+		let result = Angle.Turns.toSecondsOfArc(0.333)
+		XCTAssertEqual(431568.0, result, accuracy: 0.01)
 	}
 
 }
