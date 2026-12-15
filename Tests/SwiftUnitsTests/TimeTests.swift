@@ -8,9 +8,204 @@ import XCTest
 @testable import SwiftUnits
 
 final class CenturiesTests: XCTestCase {
+	func testConvertKnownCenturiesToNanoseconds_1() throws {
+		let result = Time.Centuries.toNanoseconds(5.555e-14)
+		XCTAssertEqual(175182.48, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToNanoseconds_2() throws {
+		let result = Time.Centuries.toNanoseconds(3.33e-14)
+		XCTAssertEqual(105014.88, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToNanoseconds_3() throws {
+		let result = Time.Centuries.toNanoseconds(5.08e-14)
+		XCTAssertEqual(160202.88, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToMicroseconds_1() throws {
+		let result = Time.Centuries.toMicroseconds(6.7e-11)
+		XCTAssertEqual(211291.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToMicroseconds_2() throws {
+		let result = Time.Centuries.toMicroseconds(1.7e-10)
+		XCTAssertEqual(536112.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToMicroseconds_3() throws {
+		let result = Time.Centuries.toMicroseconds(6.4e-11)
+		XCTAssertEqual(201830.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToMilliseconds_1() throws {
+		let result = Time.Centuries.toMilliseconds(3.66e-8)
+		XCTAssertEqual(115421.76, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToMilliseconds_2() throws {
+		let result = Time.Centuries.toMilliseconds(1.7e-7)
+		XCTAssertEqual(536112.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToMilliseconds_3() throws {
+		let result = Time.Centuries.toMilliseconds(2.5e-7)
+		XCTAssertEqual(788400.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToSeconds_1() throws {
+		let result = Time.Centuries.toSeconds(0.00017)
+		XCTAssertEqual(536112.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToSeconds_2() throws {
+		let result = Time.Centuries.toSeconds(0.00025)
+		XCTAssertEqual(788400.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToSeconds_3() throws {
+		let result = Time.Centuries.toSeconds(0.0000713)
+		XCTAssertEqual(224851.68, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToMinutes_1() throws {
+		let result = Time.Centuries.toMinutes(0.017)
+		XCTAssertEqual(893520.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToMinutes_2() throws {
+		let result = Time.Centuries.toMinutes(0.00789)
+		XCTAssertEqual(414698.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToMinutes_3() throws {
+		let result = Time.Centuries.toMinutes(0.01234)
+		XCTAssertEqual(648590.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToHours_1() throws {
+		let result = Time.Centuries.toHours(0.9876)
+		XCTAssertEqual(865137.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToHours_2() throws {
+		let result = Time.Centuries.toHours(0.25)
+		XCTAssertEqual(219000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToHours_3() throws {
+		let result = Time.Centuries.toHours(0.7)
+		XCTAssertEqual(613200.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToDays_1() throws {
+		let result = Time.Centuries.toDays(9.876)
+		XCTAssertEqual(360474.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToDays_2() throws {
+		let result = Time.Centuries.toDays(12.0)
+		XCTAssertEqual(438000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToDays_3() throws {
+		let result = Time.Centuries.toDays(9.09)
+		XCTAssertEqual(331785.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToWeeks_1() throws {
+		let result = Time.Centuries.toWeeks(6.7)
+		XCTAssertEqual(34935.71428571, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToWeeks_2() throws {
+		let result = Time.Centuries.toWeeks(71.3)
+		XCTAssertEqual(371778.5714286, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToWeeks_3() throws {
+		let result = Time.Centuries.toWeeks(98.76)
+		XCTAssertEqual(514962.8571429, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToMonths_1() throws {
+		let result = Time.Centuries.toMonths(19.99)
+		XCTAssertEqual(23988.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToMonths_2() throws {
+		let result = Time.Centuries.toMonths(36.6)
+		XCTAssertEqual(43920.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToMonths_3() throws {
+		let result = Time.Centuries.toMonths(7.89)
+		XCTAssertEqual(9468.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToYears_1() throws {
+		let result = Time.Centuries.toYears(25.0)
+		XCTAssertEqual(2500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToYears_2() throws {
+		let result = Time.Centuries.toYears(55.55)
+		XCTAssertEqual(5555.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToYears_3() throws {
+		let result = Time.Centuries.toYears(36.6)
+		XCTAssertEqual(3660.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToDecades_1() throws {
+		let result = Time.Centuries.toDecades(6.7)
+		XCTAssertEqual(67.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToDecades_2() throws {
+		let result = Time.Centuries.toDecades(333.0)
+		XCTAssertEqual(3330.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCenturiesToDecades_3() throws {
+		let result = Time.Centuries.toDecades(2.5)
+		XCTAssertEqual(25.0, result, accuracy: 0.01)
+	}
+
 }
 
 final class DaysTests: XCTestCase {
+	func testConvertKnownDaysToNanoseconds_1() throws {
+		let result = Time.Days.toNanoseconds(6.4e-9)
+		XCTAssertEqual(552960.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDaysToNanoseconds_2() throws {
+		let result = Time.Days.toNanoseconds(4.5e-9)
+		XCTAssertEqual(388800.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDaysToNanoseconds_3() throws {
+		let result = Time.Days.toNanoseconds(4.2195e-9)
+		XCTAssertEqual(364564.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDaysToMicroseconds_1() throws {
+		let result = Time.Days.toMicroseconds(0.000001999)
+		XCTAssertEqual(172713.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDaysToMicroseconds_2() throws {
+		let result = Time.Days.toMicroseconds(0.0000015)
+		XCTAssertEqual(129600.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDaysToMicroseconds_3() throws {
+		let result = Time.Days.toMicroseconds(0.000005555)
+		XCTAssertEqual(479952.0, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownDaysToMilliseconds_1() throws {
 		let result = Time.Days.toMilliseconds(0.0009)
 		XCTAssertEqual(77760.0, result, accuracy: 0.01)
@@ -116,12 +311,237 @@ final class DaysTests: XCTestCase {
 		XCTAssertEqual(2.46575, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownDaysToDecades_1() throws {
+		let result = Time.Days.toDecades(5555.0)
+		XCTAssertEqual(1.521917808219, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDaysToDecades_2() throws {
+		let result = Time.Days.toDecades(4500.0)
+		XCTAssertEqual(1.232876712329, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDaysToDecades_3() throws {
+		let result = Time.Days.toDecades(25000.0)
+		XCTAssertEqual(6.849315068493, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDaysToCenturies_1() throws {
+		let result = Time.Days.toCenturies(78900.0)
+		XCTAssertEqual(2.161643835616, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDaysToCenturies_2() throws {
+		let result = Time.Days.toCenturies(333000.0)
+		XCTAssertEqual(9.123287671233, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDaysToCenturies_3() throws {
+		let result = Time.Days.toCenturies(250000.0)
+		XCTAssertEqual(6.849315068493, result, accuracy: 0.01)
+	}
+
 }
 
 final class DecadesTests: XCTestCase {
+	func testConvertKnownDecadesToNanoseconds_1() throws {
+		let result = Time.Decades.toNanoseconds(6.4e-13)
+		XCTAssertEqual(201830.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToNanoseconds_2() throws {
+		let result = Time.Decades.toNanoseconds(3.3e-13)
+		XCTAssertEqual(104068.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToNanoseconds_3() throws {
+		let result = Time.Decades.toNanoseconds(2.5e-12)
+		XCTAssertEqual(788400.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToMicroseconds_1() throws {
+		let result = Time.Decades.toMicroseconds(7.0e-10)
+		XCTAssertEqual(220752.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToMicroseconds_2() throws {
+		let result = Time.Decades.toMicroseconds(9.876e-10)
+		XCTAssertEqual(311449.536, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToMicroseconds_3() throws {
+		let result = Time.Decades.toMicroseconds(3.66e-10)
+		XCTAssertEqual(115421.76, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToMilliseconds_1() throws {
+		let result = Time.Decades.toMilliseconds(9.876e-7)
+		XCTAssertEqual(311449.536, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToMilliseconds_2() throws {
+		let result = Time.Decades.toMilliseconds(9.09e-7)
+		XCTAssertEqual(286662.24, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToMilliseconds_3() throws {
+		let result = Time.Decades.toMilliseconds(0.0000012)
+		XCTAssertEqual(378432.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToSeconds_1() throws {
+		let result = Time.Decades.toSeconds(0.000789)
+		XCTAssertEqual(248819.04, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToSeconds_2() throws {
+		let result = Time.Decades.toSeconds(0.000366)
+		XCTAssertEqual(115421.76, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToSeconds_3() throws {
+		let result = Time.Decades.toSeconds(0.0009876)
+		XCTAssertEqual(311449.536, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToMinutes_1() throws {
+		let result = Time.Decades.toMinutes(0.1234)
+		XCTAssertEqual(648590.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToMinutes_2() throws {
+		let result = Time.Decades.toMinutes(0.08125)
+		XCTAssertEqual(427050.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToMinutes_3() throws {
+		let result = Time.Decades.toMinutes(0.064)
+		XCTAssertEqual(336384.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToHours_1() throws {
+		let result = Time.Decades.toHours(4.5)
+		XCTAssertEqual(394200.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToHours_2() throws {
+		let result = Time.Decades.toHours(9.876)
+		XCTAssertEqual(865137.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToHours_3() throws {
+		let result = Time.Decades.toHours(0.7)
+		XCTAssertEqual(61320.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToDays_1() throws {
+		let result = Time.Decades.toDays(5.08)
+		XCTAssertEqual(18542.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToDays_2() throws {
+		let result = Time.Decades.toDays(19.99)
+		XCTAssertEqual(72963.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToDays_3() throws {
+		let result = Time.Decades.toDays(0.7)
+		XCTAssertEqual(2555.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToWeeks_1() throws {
+		let result = Time.Decades.toWeeks(5.08)
+		XCTAssertEqual(2648.857142857, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToWeeks_2() throws {
+		let result = Time.Decades.toWeeks(90.9)
+		XCTAssertEqual(47397.85714286, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToWeeks_3() throws {
+		let result = Time.Decades.toWeeks(6.7)
+		XCTAssertEqual(3493.571428571, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToMonths_1() throws {
+		let result = Time.Decades.toMonths(123.4)
+		XCTAssertEqual(14808.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToMonths_2() throws {
+		let result = Time.Decades.toMonths(12.0)
+		XCTAssertEqual(1440.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToMonths_3() throws {
+		let result = Time.Decades.toMonths(19.99)
+		XCTAssertEqual(2398.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToYears_1() throws {
+		let result = Time.Decades.toYears(2.5)
+		XCTAssertEqual(25.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToYears_2() throws {
+		let result = Time.Decades.toYears(12.0)
+		XCTAssertEqual(120.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToYears_3() throws {
+		let result = Time.Decades.toYears(7.89)
+		XCTAssertEqual(78.9, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToCenturies_1() throws {
+		let result = Time.Decades.toCenturies(333.0)
+		XCTAssertEqual(33.3, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToCenturies_2() throws {
+		let result = Time.Decades.toCenturies(12.0)
+		XCTAssertEqual(1.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDecadesToCenturies_3() throws {
+		let result = Time.Decades.toCenturies(19.99)
+		XCTAssertEqual(1.999, result, accuracy: 0.01)
+	}
+
 }
 
 final class HoursTests: XCTestCase {
+	func testConvertKnownHoursToNanoseconds_1() throws {
+		let result = Time.Hours.toNanoseconds(7.13e-8)
+		XCTAssertEqual(256680.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHoursToNanoseconds_2() throws {
+		let result = Time.Hours.toNanoseconds(9.876e-8)
+		XCTAssertEqual(355536.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHoursToNanoseconds_3() throws {
+		let result = Time.Hours.toNanoseconds(6.4e-8)
+		XCTAssertEqual(230400.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHoursToMicroseconds_1() throws {
+		let result = Time.Hours.toMicroseconds(0.00015)
+		XCTAssertEqual(540000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHoursToMicroseconds_2() throws {
+		let result = Time.Hours.toMicroseconds(0.00008125)
+		XCTAssertEqual(292500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHoursToMicroseconds_3() throws {
+		let result = Time.Hours.toMicroseconds(0.0000713)
+		XCTAssertEqual(256680.0, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownHoursToMilliseconds_1() throws {
 		let result = Time.Hours.toMilliseconds(0.006)
 		XCTAssertEqual(21600.0, result, accuracy: 0.01)
@@ -227,12 +647,237 @@ final class HoursTests: XCTestCase {
 		XCTAssertEqual(0.0923516, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownHoursToDecades_1() throws {
+		let result = Time.Hours.toDecades(810000.0)
+		XCTAssertEqual(9.246575342466, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHoursToDecades_2() throws {
+		let result = Time.Hours.toDecades(450000.0)
+		XCTAssertEqual(5.13698630137, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHoursToDecades_3() throws {
+		let result = Time.Hours.toDecades(640000.0)
+		XCTAssertEqual(7.305936073059, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHoursToCenturies_1() throws {
+		let result = Time.Hours.toCenturies(5.555e+6)
+		XCTAssertEqual(6.341324200913, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHoursToCenturies_2() throws {
+		let result = Time.Hours.toCenturies(8.1e+6)
+		XCTAssertEqual(9.246575342466, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHoursToCenturies_3() throws {
+		let result = Time.Hours.toCenturies(1.2e+6)
+		XCTAssertEqual(1.369863013699, result, accuracy: 0.01)
+	}
+
 }
 
 final class MicrosecondsTests: XCTestCase {
+	func testConvertKnownMicrosecondsToNanoseconds_1() throws {
+		let result = Time.Microseconds.toNanoseconds(8.1)
+		XCTAssertEqual(8100.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToNanoseconds_2() throws {
+		let result = Time.Microseconds.toNanoseconds(2.5)
+		XCTAssertEqual(2500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToNanoseconds_3() throws {
+		let result = Time.Microseconds.toNanoseconds(6.7)
+		XCTAssertEqual(6700.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToMilliseconds_1() throws {
+		let result = Time.Microseconds.toMilliseconds(5555.0)
+		XCTAssertEqual(5.555, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToMilliseconds_2() throws {
+		let result = Time.Microseconds.toMilliseconds(3330.0)
+		XCTAssertEqual(3.33, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToMilliseconds_3() throws {
+		let result = Time.Microseconds.toMilliseconds(9876.0)
+		XCTAssertEqual(9.876, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToSeconds_1() throws {
+		let result = Time.Microseconds.toSeconds(3.66e+6)
+		XCTAssertEqual(3.66, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToSeconds_2() throws {
+		let result = Time.Microseconds.toSeconds(6.7e+6)
+		XCTAssertEqual(6.7, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToSeconds_3() throws {
+		let result = Time.Microseconds.toSeconds(1.1e+6)
+		XCTAssertEqual(1.1, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToMinutes_1() throws {
+		let result = Time.Microseconds.toMinutes(1.7e+8)
+		XCTAssertEqual(2.833333333333, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToMinutes_2() throws {
+		let result = Time.Microseconds.toMinutes(1.5e+8)
+		XCTAssertEqual(2.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToMinutes_3() throws {
+		let result = Time.Microseconds.toMinutes(1.1e+8)
+		XCTAssertEqual(1.833333333333, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToHours_1() throws {
+		let result = Time.Microseconds.toHours(2.5e+10)
+		XCTAssertEqual(6.944444444444, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToHours_2() throws {
+		let result = Time.Microseconds.toHours(6.4e+9)
+		XCTAssertEqual(1.777777777778, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToHours_3() throws {
+		let result = Time.Microseconds.toHours(4.5e+9)
+		XCTAssertEqual(1.25, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToDays_1() throws {
+		let result = Time.Microseconds.toDays(1.5e+11)
+		XCTAssertEqual(1.736111111111, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToDays_2() throws {
+		let result = Time.Microseconds.toDays(7.0e+11)
+		XCTAssertEqual(8.101851851852, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToDays_3() throws {
+		let result = Time.Microseconds.toDays(1.234e+11)
+		XCTAssertEqual(1.428240740741, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToWeeks_1() throws {
+		let result = Time.Microseconds.toWeeks(1.999e+12)
+		XCTAssertEqual(3.305224867725, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToWeeks_2() throws {
+		let result = Time.Microseconds.toWeeks(8.125e+11)
+		XCTAssertEqual(1.343419312169, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToWeeks_3() throws {
+		let result = Time.Microseconds.toWeeks(7.13e+11)
+		XCTAssertEqual(1.178902116402, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToMonths_1() throws {
+		let result = Time.Microseconds.toMonths(2.5e+13)
+		XCTAssertEqual(9.512937595129, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToMonths_2() throws {
+		let result = Time.Microseconds.toMonths(5.555e+12)
+		XCTAssertEqual(2.113774733638, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToMonths_3() throws {
+		let result = Time.Microseconds.toMonths(3.66e+12)
+		XCTAssertEqual(1.392694063927, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToYears_1() throws {
+		let result = Time.Microseconds.toYears(3.66e+13)
+		XCTAssertEqual(1.160578386606, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToYears_2() throws {
+		let result = Time.Microseconds.toYears(3.33e+13)
+		XCTAssertEqual(1.055936073059, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToYears_3() throws {
+		let result = Time.Microseconds.toYears(4.5e+13)
+		XCTAssertEqual(1.426940639269, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToDecades_1() throws {
+		let result = Time.Microseconds.toDecades(9.09e+14)
+		XCTAssertEqual(2.882420091324, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToDecades_2() throws {
+		let result = Time.Microseconds.toDecades(5.555e+14)
+		XCTAssertEqual(1.761478944698, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToDecades_3() throws {
+		let result = Time.Microseconds.toDecades(3.33e+14)
+		XCTAssertEqual(1.055936073059, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToCenturies_1() throws {
+		let result = Time.Microseconds.toCenturies(7.0e+15)
+		XCTAssertEqual(2.219685438864, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToCenturies_2() throws {
+		let result = Time.Microseconds.toCenturies(1.234e+16)
+		XCTAssertEqual(3.912988330797, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrosecondsToCenturies_3() throws {
+		let result = Time.Microseconds.toCenturies(1.5e+16)
+		XCTAssertEqual(4.756468797565, result, accuracy: 0.01)
+	}
+
 }
 
 final class MillisecondsTests: XCTestCase {
+	func testConvertKnownMillisecondsToNanoseconds_1() throws {
+		let result = Time.Milliseconds.toNanoseconds(0.789)
+		XCTAssertEqual(789000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillisecondsToNanoseconds_2() throws {
+		let result = Time.Milliseconds.toNanoseconds(0.45)
+		XCTAssertEqual(450000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillisecondsToNanoseconds_3() throws {
+		let result = Time.Milliseconds.toNanoseconds(0.67)
+		XCTAssertEqual(670000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillisecondsToMicroseconds_1() throws {
+		let result = Time.Milliseconds.toMicroseconds(4.5)
+		XCTAssertEqual(4500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillisecondsToMicroseconds_2() throws {
+		let result = Time.Milliseconds.toMicroseconds(25.0)
+		XCTAssertEqual(25000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillisecondsToMicroseconds_3() throws {
+		let result = Time.Milliseconds.toMicroseconds(812.5)
+		XCTAssertEqual(812500.0, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownMillisecondsToSeconds_1() throws {
 		let result = Time.Milliseconds.toSeconds(8.0)
 		XCTAssertEqual(0.008, result, accuracy: 0.01)
@@ -309,38 +954,98 @@ final class MillisecondsTests: XCTestCase {
 	}
 
 	func testConvertKnownMillisecondsToMonths_1() throws {
-		let result = Time.Milliseconds.toMonths(100200300400.0)
-		XCTAssertEqual(38.102653412154631, result, accuracy: 0.01)
-	}
-
-	func testConvertKnownMillisecondsToMonths_2() throws {
 		let result = Time.Milliseconds.toMonths(90001000.0)
 		XCTAssertEqual(0.034246918329, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownMillisecondsToMonths_3() throws {
+	func testConvertKnownMillisecondsToMonths_2() throws {
 		let result = Time.Milliseconds.toMonths(8888888888.0)
 		XCTAssertEqual(3.382374104552, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownMillisecondsToMonths_3() throws {
+		let result = Time.Milliseconds.toMonths(5.555e+9)
+		XCTAssertEqual(2.113774733638, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownMillisecondsToYears_1() throws {
-		let result = Time.Milliseconds.toYears(8888888888.0)
-		XCTAssertEqual(0.28167767558793383, result, accuracy: 0.01)
+		let result = Time.Milliseconds.toYears(1.1e+11)
+		XCTAssertEqual(3.488077118214, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownMillisecondsToYears_2() throws {
-		let result = Time.Milliseconds.toYears(123456789123.0)
-		XCTAssertEqual(3.9121899074093087, result, accuracy: 0.01)
+		let result = Time.Milliseconds.toYears(3.66e+10)
+		XCTAssertEqual(1.160578386606, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownMillisecondsToYears_3() throws {
-		let result = Time.Milliseconds.toYears(900080007000.0)
-		XCTAssertEqual(28.522399977032002, result, accuracy: 0.01)
+		let result = Time.Milliseconds.toYears(2.5e+11)
+		XCTAssertEqual(7.927447995941, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillisecondsToDecades_1() throws {
+		let result = Time.Milliseconds.toDecades(2.5e+12)
+		XCTAssertEqual(7.927447995941, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillisecondsToDecades_2() throws {
+		let result = Time.Milliseconds.toDecades(7.89e+11)
+		XCTAssertEqual(2.501902587519, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillisecondsToDecades_3() throws {
+		let result = Time.Milliseconds.toDecades(1.2e+12)
+		XCTAssertEqual(3.805175038052, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillisecondsToCenturies_1() throws {
+		let result = Time.Milliseconds.toCenturies(1.999e+13)
+		XCTAssertEqual(6.338787417555, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillisecondsToCenturies_2() throws {
+		let result = Time.Milliseconds.toCenturies(1.2e+13)
+		XCTAssertEqual(3.805175038052, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillisecondsToCenturies_3() throws {
+		let result = Time.Milliseconds.toCenturies(9.09e+12)
+		XCTAssertEqual(2.882420091324, result, accuracy: 0.01)
 	}
 
 }
 
 final class MinutesTests: XCTestCase {
+	func testConvertKnownMinutesToNanoseconds_1() throws {
+		let result = Time.Minutes.toNanoseconds(0.0000064)
+		XCTAssertEqual(384000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMinutesToNanoseconds_2() throws {
+		let result = Time.Minutes.toNanoseconds(0.0000025)
+		XCTAssertEqual(150000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMinutesToNanoseconds_3() throws {
+		let result = Time.Minutes.toNanoseconds(0.000009876)
+		XCTAssertEqual(592560.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMinutesToMicroseconds_1() throws {
+		let result = Time.Minutes.toMicroseconds(0.00333)
+		XCTAssertEqual(199800.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMinutesToMicroseconds_2() throws {
+		let result = Time.Minutes.toMicroseconds(0.00789)
+		XCTAssertEqual(473400.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMinutesToMicroseconds_3() throws {
+		let result = Time.Minutes.toMicroseconds(0.008125)
+		XCTAssertEqual(487500.0, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownMinutesToMilliseconds_1() throws {
 		let result = Time.Minutes.toMilliseconds(0.007)
 		XCTAssertEqual(420.0, result, accuracy: 0.01)
@@ -446,22 +1151,82 @@ final class MinutesTests: XCTestCase {
 		XCTAssertEqual(1.16230974, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownMinutesToDecades_1() throws {
+		let result = Time.Minutes.toDecades(1.234e+7)
+		XCTAssertEqual(2.347792998478, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMinutesToDecades_2() throws {
+		let result = Time.Minutes.toDecades(1.7e+7)
+		XCTAssertEqual(3.234398782344, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMinutesToDecades_3() throws {
+		let result = Time.Minutes.toDecades(5.08e+7)
+		XCTAssertEqual(9.665144596651, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMinutesToCenturies_1() throws {
+		let result = Time.Minutes.toCenturies(1.7e+8)
+		XCTAssertEqual(3.234398782344, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMinutesToCenturies_2() throws {
+		let result = Time.Minutes.toCenturies(3.66e+8)
+		XCTAssertEqual(6.963470319635, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMinutesToCenturies_3() throws {
+		let result = Time.Minutes.toCenturies(7.89e+7)
+		XCTAssertEqual(1.501141552511, result, accuracy: 0.01)
+	}
+
 }
 
 final class MonthsTests: XCTestCase {
+	func testConvertKnownMonthsToNanoseconds_1() throws {
+		let result = Time.Months.toNanoseconds(6.4e-11)
+		XCTAssertEqual(168192.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMonthsToNanoseconds_2() throws {
+		let result = Time.Months.toNanoseconds(9.09e-11)
+		XCTAssertEqual(238885.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMonthsToNanoseconds_3() throws {
+		let result = Time.Months.toNanoseconds(4.2195e-11)
+		XCTAssertEqual(110888.46, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMonthsToMicroseconds_1() throws {
+		let result = Time.Months.toMicroseconds(1.234e-7)
+		XCTAssertEqual(324295.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMonthsToMicroseconds_2() throws {
+		let result = Time.Months.toMicroseconds(7.89e-8)
+		XCTAssertEqual(207349.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMonthsToMicroseconds_3() throws {
+		let result = Time.Months.toMicroseconds(6.4e-8)
+		XCTAssertEqual(168192.0, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownMonthsToMilliseconds_1() throws {
-		let result = Time.Months.toMilliseconds(0.00034)
-		XCTAssertEqual(894113.64, result, accuracy: 0.01)
+		let result = Time.Months.toMilliseconds(0.0000713)
+		XCTAssertEqual(187376.4, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownMonthsToMilliseconds_2() throws {
-		let result = Time.Months.toMilliseconds(0.001)
-		XCTAssertEqual(2629746.0, result, accuracy: 0.01)
+		let result = Time.Months.toMilliseconds(0.00017)
+		XCTAssertEqual(446760.0, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownMonthsToMilliseconds_3() throws {
-		let result = Time.Months.toMilliseconds(0.006)
-		XCTAssertEqual(15778476.0, result, accuracy: 0.01)
+		let result = Time.Months.toMilliseconds(0.00025)
+		XCTAssertEqual(657000.0, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownMonthsToSeconds_1() throws {
@@ -485,13 +1250,13 @@ final class MonthsTests: XCTestCase {
 	}
 
 	func testConvertKnownMonthsToMinutes_2() throws {
-		let result = Time.Months.toMinutes(1.4)
-		XCTAssertEqual(61319.99, result, accuracy: 0.01)
+		let result = Time.Months.toMinutes(5.0)
+		XCTAssertEqual(219000.0, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownMonthsToMinutes_3() throws {
-		let result = Time.Months.toMinutes(5.0)
-		XCTAssertEqual(219000.0, result, accuracy: 0.01)
+		let result = Time.Months.toMinutes(9.876)
+		XCTAssertEqual(432568.8, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownMonthsToHours_1() throws {
@@ -552,6 +1317,36 @@ final class MonthsTests: XCTestCase {
 	func testConvertKnownMonthsToYears_3() throws {
 		let result = Time.Months.toYears(23.0)
 		XCTAssertEqual(1.91667, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMonthsToDecades_1() throws {
+		let result = Time.Months.toDecades(199.9)
+		XCTAssertEqual(1.665833333333, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMonthsToDecades_2() throws {
+		let result = Time.Months.toDecades(1100.0)
+		XCTAssertEqual(9.166666666667, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMonthsToDecades_3() throws {
+		let result = Time.Months.toDecades(713.0)
+		XCTAssertEqual(5.941666666667, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMonthsToCenturies_1() throws {
+		let result = Time.Months.toCenturies(2500.0)
+		XCTAssertEqual(2.083333333333, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMonthsToCenturies_2() throws {
+		let result = Time.Months.toCenturies(1200.0)
+		XCTAssertEqual(1.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMonthsToCenturies_3() throws {
+		let result = Time.Months.toCenturies(3660.0)
+		XCTAssertEqual(3.05, result, accuracy: 0.01)
 	}
 
 }
@@ -632,9 +1427,129 @@ final class NanosecondsTests: XCTestCase {
 		XCTAssertEqual(0.018521608055278, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownNanosecondsToDays_1() throws {
+		let result = Time.Nanoseconds.toDays(1.234e+14)
+		XCTAssertEqual(1.428240740741, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanosecondsToDays_2() throws {
+		let result = Time.Nanoseconds.toDays(3.66e+14)
+		XCTAssertEqual(4.236111111111, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanosecondsToDays_3() throws {
+		let result = Time.Nanoseconds.toDays(5.08e+14)
+		XCTAssertEqual(5.87962962963, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanosecondsToWeeks_1() throws {
+		let result = Time.Nanoseconds.toWeeks(4.5e+15)
+		XCTAssertEqual(7.440476190476, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanosecondsToWeeks_2() throws {
+		let result = Time.Nanoseconds.toWeeks(2.5e+15)
+		XCTAssertEqual(4.133597883598, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanosecondsToWeeks_3() throws {
+		let result = Time.Nanoseconds.toWeeks(9.09e+14)
+		XCTAssertEqual(1.502976190476, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanosecondsToMonths_1() throws {
+		let result = Time.Nanoseconds.toMonths(3.66e+15)
+		XCTAssertEqual(1.392694063927, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanosecondsToMonths_2() throws {
+		let result = Time.Nanoseconds.toMonths(2.5e+16)
+		XCTAssertEqual(9.512937595129, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanosecondsToMonths_3() throws {
+		let result = Time.Nanoseconds.toMonths(9.876e+15)
+		XCTAssertEqual(3.75799086758, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanosecondsToYears_1() throws {
+		let result = Time.Nanoseconds.toYears(1.7e+17)
+		XCTAssertEqual(5.39066463724, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanosecondsToYears_2() throws {
+		let result = Time.Nanoseconds.toYears(5.555e+16)
+		XCTAssertEqual(1.761478944698, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanosecondsToYears_3() throws {
+		let result = Time.Nanoseconds.toYears(9.876e+16)
+		XCTAssertEqual(3.131659056317, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanosecondsToDecades_1() throws {
+		let result = Time.Nanoseconds.toDecades(1.7e+18)
+		XCTAssertEqual(5.39066463724, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanosecondsToDecades_2() throws {
+		let result = Time.Nanoseconds.toDecades(5.555e+17)
+		XCTAssertEqual(1.761478944698, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanosecondsToDecades_3() throws {
+		let result = Time.Nanoseconds.toDecades(421950000000000000.0)
+		XCTAssertEqual(1.337994672755, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanosecondsToCenturies_1() throws {
+		let result = Time.Nanoseconds.toCenturies(3.33e+18)
+		XCTAssertEqual(1.055936073059, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanosecondsToCenturies_2() throws {
+		let result = Time.Nanoseconds.toCenturies(4.5e+18)
+		XCTAssertEqual(1.426940639269, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanosecondsToCenturies_3() throws {
+		let result = Time.Nanoseconds.toCenturies(3.3e+18)
+		XCTAssertEqual(1.046423135464, result, accuracy: 0.01)
+	}
+
 }
 
 final class SecondsTests: XCTestCase {
+	func testConvertKnownSecondsToNanoseconds_1() throws {
+		let result = Time.Seconds.toNanoseconds(0.0009876)
+		XCTAssertEqual(987600.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownSecondsToNanoseconds_2() throws {
+		let result = Time.Seconds.toNanoseconds(0.000366)
+		XCTAssertEqual(366000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownSecondsToNanoseconds_3() throws {
+		let result = Time.Seconds.toNanoseconds(0.0001999)
+		XCTAssertEqual(199900.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownSecondsToMicroseconds_1() throws {
+		let result = Time.Seconds.toMicroseconds(0.45)
+		XCTAssertEqual(450000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownSecondsToMicroseconds_2() throws {
+		let result = Time.Seconds.toMicroseconds(0.67)
+		XCTAssertEqual(670000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownSecondsToMicroseconds_3() throws {
+		let result = Time.Seconds.toMicroseconds(0.333)
+		XCTAssertEqual(333000.0, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownSecondsToMilliseconds_1() throws {
 		let result = Time.Seconds.toMilliseconds(9.0)
 		XCTAssertEqual(9000.0, result, accuracy: 0.01)
@@ -740,9 +1655,69 @@ final class SecondsTests: XCTestCase {
 		XCTAssertEqual(0.0313183029, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownSecondsToDecades_1() throws {
+		let result = Time.Seconds.toDecades(1.999e+9)
+		XCTAssertEqual(6.338787417555, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownSecondsToDecades_2() throws {
+		let result = Time.Seconds.toDecades(4.5e+8)
+		XCTAssertEqual(1.426940639269, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownSecondsToDecades_3() throws {
+		let result = Time.Seconds.toDecades(1.234e+9)
+		XCTAssertEqual(3.912988330797, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownSecondsToCenturies_1() throws {
+		let result = Time.Seconds.toCenturies(3.33e+9)
+		XCTAssertEqual(1.055936073059, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownSecondsToCenturies_2() throws {
+		let result = Time.Seconds.toCenturies(1.7e+10)
+		XCTAssertEqual(5.39066463724, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownSecondsToCenturies_3() throws {
+		let result = Time.Seconds.toCenturies(7.89e+9)
+		XCTAssertEqual(2.501902587519, result, accuracy: 0.01)
+	}
+
 }
 
 final class WeeksTests: XCTestCase {
+	func testConvertKnownWeeksToNanoseconds_1() throws {
+		let result = Time.Weeks.toNanoseconds(6.4e-10)
+		XCTAssertEqual(387072.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownWeeksToNanoseconds_2() throws {
+		let result = Time.Weeks.toNanoseconds(8.1e-10)
+		XCTAssertEqual(489888.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownWeeksToNanoseconds_3() throws {
+		let result = Time.Weeks.toNanoseconds(1.2e-9)
+		XCTAssertEqual(725760.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownWeeksToMicroseconds_1() throws {
+		let result = Time.Weeks.toMicroseconds(1.7e-7)
+		XCTAssertEqual(102816.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownWeeksToMicroseconds_2() throws {
+		let result = Time.Weeks.toMicroseconds(5.08e-7)
+		XCTAssertEqual(307238.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownWeeksToMicroseconds_3() throws {
+		let result = Time.Weeks.toMicroseconds(1.999e-7)
+		XCTAssertEqual(120899.52, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownWeeksToMilliseconds_1() throws {
 		let result = Time.Weeks.toMilliseconds(0.001)
 		XCTAssertEqual(604800.0, result, accuracy: 0.01)
@@ -848,22 +1823,82 @@ final class WeeksTests: XCTestCase {
 		XCTAssertEqual(20.90411, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownWeeksToDecades_1() throws {
+		let result = Time.Weeks.toDecades(1700.0)
+		XCTAssertEqual(3.260273972603, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownWeeksToDecades_2() throws {
+		let result = Time.Weeks.toDecades(1234.0)
+		XCTAssertEqual(2.366575342466, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownWeeksToDecades_3() throws {
+		let result = Time.Weeks.toDecades(4219.5)
+		XCTAssertEqual(8.092191780822, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownWeeksToCenturies_1() throws {
+		let result = Time.Weeks.toCenturies(15000.0)
+		XCTAssertEqual(2.876712328767, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownWeeksToCenturies_2() throws {
+		let result = Time.Weeks.toCenturies(36600.0)
+		XCTAssertEqual(7.019178082192, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownWeeksToCenturies_3() throws {
+		let result = Time.Weeks.toCenturies(25000.0)
+		XCTAssertEqual(4.794520547945, result, accuracy: 0.01)
+	}
+
 }
 
 final class YearsTests: XCTestCase {
+	func testConvertKnownYearsToNanoseconds_1() throws {
+		let result = Time.Years.toNanoseconds(3.3e-12)
+		XCTAssertEqual(104068.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownYearsToNanoseconds_2() throws {
+		let result = Time.Years.toNanoseconds(4.2195e-12)
+		XCTAssertEqual(133066.152, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownYearsToNanoseconds_3() throws {
+		let result = Time.Years.toNanoseconds(2.5e-11)
+		XCTAssertEqual(788400.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownYearsToMicroseconds_1() throws {
+		let result = Time.Years.toMicroseconds(3.3e-9)
+		XCTAssertEqual(104068.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownYearsToMicroseconds_2() throws {
+		let result = Time.Years.toMicroseconds(5.555e-9)
+		XCTAssertEqual(175182.48, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownYearsToMicroseconds_3() throws {
+		let result = Time.Years.toMicroseconds(9.09e-9)
+		XCTAssertEqual(286662.24, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownYearsToMilliseconds_1() throws {
-		let result = Time.Years.toMilliseconds(0.001)
-		XCTAssertEqual(31556952.0, result, accuracy: 0.01)
+		let result = Time.Years.toMilliseconds(0.00001234)
+		XCTAssertEqual(389154.24, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownYearsToMilliseconds_2() throws {
-		let result = Time.Years.toMilliseconds(0.0009)
-		XCTAssertEqual(28401256.8, result, accuracy: 0.01)
+		let result = Time.Years.toMilliseconds(0.0000033)
+		XCTAssertEqual(104068.8, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownYearsToMilliseconds_3() throws {
-		let result = Time.Years.toMilliseconds(0.00034)
-		XCTAssertEqual(10729363.680000002, result, accuracy: 0.01)
+		let result = Time.Years.toMilliseconds(0.000025)
+		XCTAssertEqual(788400.0, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownYearsToSeconds_1() throws {
@@ -937,8 +1972,8 @@ final class YearsTests: XCTestCase {
 	}
 
 	func testConvertKnownYearsToWeeks_3() throws {
-		let result = Time.Years.toWeeks(88.0)
-		XCTAssertEqual(4588.5839, result, accuracy: 0.01)
+		let result = Time.Years.toWeeks(8.1)
+		XCTAssertEqual(422.3571428571, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownYearsToMonths_1() throws {
@@ -954,6 +1989,36 @@ final class YearsTests: XCTestCase {
 	func testConvertKnownYearsToMonths_3() throws {
 		let result = Time.Years.toMonths(0.3)
 		XCTAssertEqual(3.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownYearsToDecades_1() throws {
+		let result = Time.Years.toDecades(25.0)
+		XCTAssertEqual(2.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownYearsToDecades_2() throws {
+		let result = Time.Years.toDecades(42.195)
+		XCTAssertEqual(4.2195, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownYearsToDecades_3() throws {
+		let result = Time.Years.toDecades(90.9)
+		XCTAssertEqual(9.09, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownYearsToCenturies_1() throws {
+		let result = Time.Years.toCenturies(987.6)
+		XCTAssertEqual(9.876, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownYearsToCenturies_2() throws {
+		let result = Time.Years.toCenturies(700.0)
+		XCTAssertEqual(7.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownYearsToCenturies_3() throws {
+		let result = Time.Years.toCenturies(812.5)
+		XCTAssertEqual(8.125, result, accuracy: 0.01)
 	}
 
 }

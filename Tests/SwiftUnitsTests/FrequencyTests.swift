@@ -29,7 +29,7 @@ final class GigahertzTests: XCTestCase {
 	}
 
 	func testConvertKnownGigahertzToKilohertz_2() throws {
-		let result = Frequency.Gigahertz.toKilohertz(1e-5)
+		let result = Frequency.Gigahertz.toKilohertz(1.0e-5)
 		XCTAssertEqual(10.0, result, accuracy: 0.01)
 	}
 
@@ -93,7 +93,7 @@ final class HertzTests: XCTestCase {
 
 	func testConvertKnownHertzToGigahertz_2() throws {
 		let result = Frequency.Hertz.toGigahertz(9.0)
-		XCTAssertEqual(9e-9, result, accuracy: 0.01)
+		XCTAssertEqual(9.0e-9, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownHertzToGigahertz_3() throws {

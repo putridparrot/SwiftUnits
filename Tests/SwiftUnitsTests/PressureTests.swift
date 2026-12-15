@@ -68,6 +68,81 @@ final class AtmospheresTests: XCTestCase {
 		XCTAssertEqual(17.6351, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownAtmospheresToKilopascals_1() throws {
+		let result = Pressure.Atmospheres.toKilopascals(25.0)
+		XCTAssertEqual(2533.125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtmospheresToKilopascals_2() throws {
+		let result = Pressure.Atmospheres.toKilopascals(1.1)
+		XCTAssertEqual(111.4575, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtmospheresToKilopascals_3() throws {
+		let result = Pressure.Atmospheres.toKilopascals(12.0)
+		XCTAssertEqual(1215.9, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtmospheresToHectopascals_1() throws {
+		let result = Pressure.Atmospheres.toHectopascals(4.5)
+		XCTAssertEqual(4559.625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtmospheresToHectopascals_2() throws {
+		let result = Pressure.Atmospheres.toHectopascals(812.5)
+		XCTAssertEqual(823265.625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtmospheresToHectopascals_3() throws {
+		let result = Pressure.Atmospheres.toHectopascals(2.5)
+		XCTAssertEqual(2533.125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtmospheresToMegapascals_1() throws {
+		let result = Pressure.Atmospheres.toMegapascals(17.0)
+		XCTAssertEqual(1.722525, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtmospheresToMegapascals_2() throws {
+		let result = Pressure.Atmospheres.toMegapascals(36.6)
+		XCTAssertEqual(3.708495, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtmospheresToMegapascals_3() throws {
+		let result = Pressure.Atmospheres.toMegapascals(25.0)
+		XCTAssertEqual(2.533125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtmospheresToMillimetresOfMercury_1() throws {
+		let result = Pressure.Atmospheres.toMillimetresOfMercury(7.89)
+		XCTAssertEqual(5996.399145715, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtmospheresToMillimetresOfMercury_2() throws {
+		let result = Pressure.Atmospheres.toMillimetresOfMercury(17.0)
+		XCTAssertEqual(12919.99815934, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtmospheresToMillimetresOfMercury_3() throws {
+		let result = Pressure.Atmospheres.toMillimetresOfMercury(812.5)
+		XCTAssertEqual(617499.9120271, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtmospheresToInchesOfMercury_1() throws {
+		let result = Pressure.Atmospheres.toInchesOfMercury(6.7)
+		XCTAssertEqual(200.4724123843, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtmospheresToInchesOfMercury_2() throws {
+		let result = Pressure.Atmospheres.toInchesOfMercury(71.3)
+		XCTAssertEqual(2133.385522836, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownAtmospheresToInchesOfMercury_3() throws {
+		let result = Pressure.Atmospheres.toInchesOfMercury(1.1)
+		XCTAssertEqual(32.91338113772, result, accuracy: 0.01)
+	}
+
 }
 
 final class BarsTests: XCTestCase {
@@ -129,6 +204,771 @@ final class BarsTests: XCTestCase {
 	func testConvertKnownBarsToPsi_3() throws {
 		let result = Pressure.Bars.toPsi(6.0)
 		XCTAssertEqual(87.0226, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBarsToKilopascals_1() throws {
+		let result = Pressure.Bars.toKilopascals(36.6)
+		XCTAssertEqual(3660.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBarsToKilopascals_2() throws {
+		let result = Pressure.Bars.toKilopascals(5.08)
+		XCTAssertEqual(508.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBarsToKilopascals_3() throws {
+		let result = Pressure.Bars.toKilopascals(6.7)
+		XCTAssertEqual(670.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBarsToHectopascals_1() throws {
+		let result = Pressure.Bars.toHectopascals(55.55)
+		XCTAssertEqual(55550.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBarsToHectopascals_2() throws {
+		let result = Pressure.Bars.toHectopascals(6.7)
+		XCTAssertEqual(6700.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBarsToHectopascals_3() throws {
+		let result = Pressure.Bars.toHectopascals(98.76)
+		XCTAssertEqual(98760.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBarsToMegapascals_1() throws {
+		let result = Pressure.Bars.toMegapascals(19.99)
+		XCTAssertEqual(1.999, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBarsToMegapascals_2() throws {
+		let result = Pressure.Bars.toMegapascals(70.0)
+		XCTAssertEqual(7.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBarsToMegapascals_3() throws {
+		let result = Pressure.Bars.toMegapascals(45.0)
+		XCTAssertEqual(4.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBarsToMillimetresOfMercury_1() throws {
+		let result = Pressure.Bars.toMillimetresOfMercury(4.5)
+		XCTAssertEqual(3375.277091305, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBarsToMillimetresOfMercury_2() throws {
+		let result = Pressure.Bars.toMillimetresOfMercury(90.9)
+		XCTAssertEqual(68180.59724437, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBarsToMillimetresOfMercury_3() throws {
+		let result = Pressure.Bars.toMillimetresOfMercury(17.0)
+		XCTAssertEqual(12751.04678938, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBarsToInchesOfMercury_1() throws {
+		let result = Pressure.Bars.toInchesOfMercury(1.1)
+		XCTAssertEqual(32.48298163111, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBarsToInchesOfMercury_2() throws {
+		let result = Pressure.Bars.toInchesOfMercury(42.195)
+		XCTAssertEqual(1246.017645386, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBarsToInchesOfMercury_3() throws {
+		let result = Pressure.Bars.toInchesOfMercury(333.0)
+		XCTAssertEqual(9833.484439236, result, accuracy: 0.01)
+	}
+
+}
+
+final class HectopascalsTests: XCTestCase {
+	func testConvertKnownHectopascalsToPascals_1() throws {
+		let result = Pressure.Hectopascals.toPascals(98.76)
+		XCTAssertEqual(9876.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHectopascalsToPascals_2() throws {
+		let result = Pressure.Hectopascals.toPascals(19.99)
+		XCTAssertEqual(1999.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHectopascalsToPascals_3() throws {
+		let result = Pressure.Hectopascals.toPascals(36.6)
+		XCTAssertEqual(3660.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHectopascalsToBars_1() throws {
+		let result = Pressure.Hectopascals.toBars(6400.0)
+		XCTAssertEqual(6.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHectopascalsToBars_2() throws {
+		let result = Pressure.Hectopascals.toBars(8125.0)
+		XCTAssertEqual(8.125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHectopascalsToBars_3() throws {
+		let result = Pressure.Hectopascals.toBars(4500.0)
+		XCTAssertEqual(4.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHectopascalsToAtmospheres_1() throws {
+		let result = Pressure.Hectopascals.toAtmospheres(3660.0)
+		XCTAssertEqual(3.612139156181, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHectopascalsToAtmospheres_2() throws {
+		let result = Pressure.Hectopascals.toAtmospheres(6700.0)
+		XCTAssertEqual(6.612385886997, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHectopascalsToAtmospheres_3() throws {
+		let result = Pressure.Hectopascals.toAtmospheres(1200.0)
+		XCTAssertEqual(1.184307920059, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHectopascalsToTorrs_1() throws {
+		let result = Pressure.Hectopascals.toTorrs(333.0)
+		XCTAssertEqual(249.7705403405, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHectopascalsToTorrs_2() throws {
+		let result = Pressure.Hectopascals.toTorrs(98.76)
+		XCTAssertEqual(74.07609178386, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHectopascalsToTorrs_3() throws {
+		let result = Pressure.Hectopascals.toTorrs(36.6)
+		XCTAssertEqual(27.45225758697, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHectopascalsToPsi_1() throws {
+		let result = Pressure.Hectopascals.toPsi(150.0)
+		XCTAssertEqual(2.175566065953, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHectopascalsToPsi_2() throws {
+		let result = Pressure.Hectopascals.toPsi(250.0)
+		XCTAssertEqual(3.625943443255, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHectopascalsToPsi_3() throws {
+		let result = Pressure.Hectopascals.toPsi(123.4)
+		XCTAssertEqual(1.789765683591, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHectopascalsToKilopascals_1() throws {
+		let result = Pressure.Hectopascals.toKilopascals(25.0)
+		XCTAssertEqual(2.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHectopascalsToKilopascals_2() throws {
+		let result = Pressure.Hectopascals.toKilopascals(70.0)
+		XCTAssertEqual(7.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHectopascalsToKilopascals_3() throws {
+		let result = Pressure.Hectopascals.toKilopascals(333.0)
+		XCTAssertEqual(33.3, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHectopascalsToMegapascals_1() throws {
+		let result = Pressure.Hectopascals.toMegapascals(71300.0)
+		XCTAssertEqual(7.13, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHectopascalsToMegapascals_2() throws {
+		let result = Pressure.Hectopascals.toMegapascals(78900.0)
+		XCTAssertEqual(7.89, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHectopascalsToMegapascals_3() throws {
+		let result = Pressure.Hectopascals.toMegapascals(33300.0)
+		XCTAssertEqual(3.33, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHectopascalsToMillimetresOfMercury_1() throws {
+		let result = Pressure.Hectopascals.toMillimetresOfMercury(12.0)
+		XCTAssertEqual(9.000738910148, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHectopascalsToMillimetresOfMercury_2() throws {
+		let result = Pressure.Hectopascals.toMillimetresOfMercury(333.0)
+		XCTAssertEqual(249.7705047566, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHectopascalsToMillimetresOfMercury_3() throws {
+		let result = Pressure.Hectopascals.toMillimetresOfMercury(98.76)
+		XCTAssertEqual(74.07608123052, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHectopascalsToInchesOfMercury_1() throws {
+		let result = Pressure.Hectopascals.toInchesOfMercury(199.9)
+		XCTAssertEqual(5.903043661872, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHectopascalsToInchesOfMercury_2() throws {
+		let result = Pressure.Hectopascals.toInchesOfMercury(42.195)
+		XCTAssertEqual(1.246017645386, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownHectopascalsToInchesOfMercury_3() throws {
+		let result = Pressure.Hectopascals.toInchesOfMercury(50.8)
+		XCTAssertEqual(1.500123151691, result, accuracy: 0.01)
+	}
+
+}
+
+final class InchesOfMercuryTests: XCTestCase {
+	func testConvertKnownInchesOfMercuryToPascals_1() throws {
+		let result = Pressure.InchesOfMercury.toPascals(25.0)
+		XCTAssertEqual(84659.71600853, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesOfMercuryToPascals_2() throws {
+		let result = Pressure.InchesOfMercury.toPascals(3.3)
+		XCTAssertEqual(11175.08251313, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesOfMercuryToPascals_3() throws {
+		let result = Pressure.InchesOfMercury.toPascals(17.0)
+		XCTAssertEqual(57568.6068858, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesOfMercuryToBars_1() throws {
+		let result = Pressure.InchesOfMercury.toBars(170.0)
+		XCTAssertEqual(5.75686068858, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesOfMercuryToBars_2() throws {
+		let result = Pressure.InchesOfMercury.toBars(42.195)
+		XCTAssertEqual(1.428886686792, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesOfMercuryToBars_3() throws {
+		let result = Pressure.InchesOfMercury.toBars(199.9)
+		XCTAssertEqual(6.769390892042, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesOfMercuryToAtmospheres_1() throws {
+		let result = Pressure.InchesOfMercury.toAtmospheres(78.9)
+		XCTAssertEqual(2.636921428304, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesOfMercuryToAtmospheres_2() throws {
+		let result = Pressure.InchesOfMercury.toAtmospheres(45.0)
+		XCTAssertEqual(1.503947582683, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesOfMercuryToAtmospheres_3() throws {
+		let result = Pressure.InchesOfMercury.toAtmospheres(55.55)
+		XCTAssertEqual(1.856539738179, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesOfMercuryToTorrs_1() throws {
+		let result = Pressure.InchesOfMercury.toTorrs(4.5)
+		XCTAssertEqual(114.3000162839, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesOfMercuryToTorrs_2() throws {
+		let result = Pressure.InchesOfMercury.toTorrs(90.9)
+		XCTAssertEqual(2308.860328935, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesOfMercuryToTorrs_3() throws {
+		let result = Pressure.InchesOfMercury.toTorrs(812.5)
+		XCTAssertEqual(20637.50294015, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesOfMercuryToPsi_1() throws {
+		let result = Pressure.InchesOfMercury.toPsi(36.6)
+		XCTAssertEqual(17.97624179741, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesOfMercuryToPsi_2() throws {
+		let result = Pressure.InchesOfMercury.toPsi(42.195)
+		XCTAssertEqual(20.72424925251, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesOfMercuryToPsi_3() throws {
+		let result = Pressure.InchesOfMercury.toPsi(55.55)
+		XCTAssertEqual(27.28361289198, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesOfMercuryToKilopascals_1() throws {
+		let result = Pressure.InchesOfMercury.toKilopascals(2.5)
+		XCTAssertEqual(8.465971600853, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesOfMercuryToKilopascals_2() throws {
+		let result = Pressure.InchesOfMercury.toKilopascals(150.0)
+		XCTAssertEqual(507.9582960512, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesOfMercuryToKilopascals_3() throws {
+		let result = Pressure.InchesOfMercury.toKilopascals(98.76)
+		XCTAssertEqual(334.4397421201, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesOfMercuryToHectopascals_1() throws {
+		let result = Pressure.InchesOfMercury.toHectopascals(42.195)
+		XCTAssertEqual(1428.886686792, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesOfMercuryToHectopascals_2() throws {
+		let result = Pressure.InchesOfMercury.toHectopascals(71.3)
+		XCTAssertEqual(2414.495100563, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesOfMercuryToHectopascals_3() throws {
+		let result = Pressure.InchesOfMercury.toHectopascals(25.0)
+		XCTAssertEqual(846.5971600853, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesOfMercuryToMegapascals_1() throws {
+		let result = Pressure.InchesOfMercury.toMegapascals(366.0)
+		XCTAssertEqual(1.239418242365, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesOfMercuryToMegapascals_2() throws {
+		let result = Pressure.InchesOfMercury.toMegapascals(555.5)
+		XCTAssertEqual(1.881138889709, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesOfMercuryToMegapascals_3() throws {
+		let result = Pressure.InchesOfMercury.toMegapascals(987.6)
+		XCTAssertEqual(3.344397421201, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesOfMercuryToMillimetresOfMercury_1() throws {
+		let result = Pressure.InchesOfMercury.toMillimetresOfMercury(64.0)
+		XCTAssertEqual(1625.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesOfMercuryToMillimetresOfMercury_2() throws {
+		let result = Pressure.InchesOfMercury.toMillimetresOfMercury(0.7)
+		XCTAssertEqual(17.78, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesOfMercuryToMillimetresOfMercury_3() throws {
+		let result = Pressure.InchesOfMercury.toMillimetresOfMercury(25.0)
+		XCTAssertEqual(635.0, result, accuracy: 0.01)
+	}
+
+}
+
+final class KilopascalsTests: XCTestCase {
+	func testConvertKnownKilopascalsToPascals_1() throws {
+		let result = Pressure.Kilopascals.toPascals(98.76)
+		XCTAssertEqual(98760.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilopascalsToPascals_2() throws {
+		let result = Pressure.Kilopascals.toPascals(8.1)
+		XCTAssertEqual(8100.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilopascalsToPascals_3() throws {
+		let result = Pressure.Kilopascals.toPascals(90.9)
+		XCTAssertEqual(90900.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilopascalsToBars_1() throws {
+		let result = Pressure.Kilopascals.toBars(333.0)
+		XCTAssertEqual(3.33, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilopascalsToBars_2() throws {
+		let result = Pressure.Kilopascals.toBars(640.0)
+		XCTAssertEqual(6.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilopascalsToBars_3() throws {
+		let result = Pressure.Kilopascals.toBars(150.0)
+		XCTAssertEqual(1.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilopascalsToAtmospheres_1() throws {
+		let result = Pressure.Kilopascals.toAtmospheres(700.0)
+		XCTAssertEqual(6.908462867012, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilopascalsToAtmospheres_2() throws {
+		let result = Pressure.Kilopascals.toAtmospheres(120.0)
+		XCTAssertEqual(1.184307920059, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilopascalsToAtmospheres_3() throws {
+		let result = Pressure.Kilopascals.toAtmospheres(150.0)
+		XCTAssertEqual(1.480384900074, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilopascalsToTorrs_1() throws {
+		let result = Pressure.Kilopascals.toTorrs(3.3)
+		XCTAssertEqual(24.75203552924, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilopascalsToTorrs_2() throws {
+		let result = Pressure.Kilopascals.toTorrs(98.76)
+		XCTAssertEqual(740.7609178386, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilopascalsToTorrs_3() throws {
+		let result = Pressure.Kilopascals.toTorrs(55.55)
+		XCTAssertEqual(416.6592647422, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilopascalsToPsi_1() throws {
+		let result = Pressure.Kilopascals.toPsi(71.3)
+		XCTAssertEqual(10.34119070016, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilopascalsToPsi_2() throws {
+		let result = Pressure.Kilopascals.toPsi(25.0)
+		XCTAssertEqual(3.625943443255, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilopascalsToPsi_3() throws {
+		let result = Pressure.Kilopascals.toPsi(150.0)
+		XCTAssertEqual(21.75566065953, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilopascalsToHectopascals_1() throws {
+		let result = Pressure.Kilopascals.toHectopascals(36.6)
+		XCTAssertEqual(366.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilopascalsToHectopascals_2() throws {
+		let result = Pressure.Kilopascals.toHectopascals(7.89)
+		XCTAssertEqual(78.9, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilopascalsToHectopascals_3() throws {
+		let result = Pressure.Kilopascals.toHectopascals(123.4)
+		XCTAssertEqual(1234.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilopascalsToMegapascals_1() throws {
+		let result = Pressure.Kilopascals.toMegapascals(3300.0)
+		XCTAssertEqual(3.3, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilopascalsToMegapascals_2() throws {
+		let result = Pressure.Kilopascals.toMegapascals(6400.0)
+		XCTAssertEqual(6.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilopascalsToMegapascals_3() throws {
+		let result = Pressure.Kilopascals.toMegapascals(7000.0)
+		XCTAssertEqual(7.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilopascalsToMillimetresOfMercury_1() throws {
+		let result = Pressure.Kilopascals.toMillimetresOfMercury(55.55)
+		XCTAssertEqual(416.6592053823, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilopascalsToMillimetresOfMercury_2() throws {
+		let result = Pressure.Kilopascals.toMillimetresOfMercury(19.99)
+		XCTAssertEqual(149.9373090115, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilopascalsToMillimetresOfMercury_3() throws {
+		let result = Pressure.Kilopascals.toMillimetresOfMercury(812.5)
+		XCTAssertEqual(6094.250303746, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilopascalsToInchesOfMercury_1() throws {
+		let result = Pressure.Kilopascals.toInchesOfMercury(12.0)
+		XCTAssertEqual(3.543597996121, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilopascalsToInchesOfMercury_2() throws {
+		let result = Pressure.Kilopascals.toInchesOfMercury(333.0)
+		XCTAssertEqual(98.33484439236, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilopascalsToInchesOfMercury_3() throws {
+		let result = Pressure.Kilopascals.toInchesOfMercury(25.0)
+		XCTAssertEqual(7.382495825253, result, accuracy: 0.01)
+	}
+
+}
+
+final class MegapascalsTests: XCTestCase {
+	func testConvertKnownMegapascalsToPascals_1() throws {
+		let result = Pressure.Megapascals.toPascals(0.67)
+		XCTAssertEqual(670000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegapascalsToPascals_2() throws {
+		let result = Pressure.Megapascals.toPascals(0.8125)
+		XCTAssertEqual(812500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegapascalsToPascals_3() throws {
+		let result = Pressure.Megapascals.toPascals(0.9876)
+		XCTAssertEqual(987600.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegapascalsToBars_1() throws {
+		let result = Pressure.Megapascals.toBars(123.4)
+		XCTAssertEqual(1234.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegapascalsToBars_2() throws {
+		let result = Pressure.Megapascals.toBars(333.0)
+		XCTAssertEqual(3330.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegapascalsToBars_3() throws {
+		let result = Pressure.Megapascals.toBars(64.0)
+		XCTAssertEqual(640.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegapascalsToAtmospheres_1() throws {
+		let result = Pressure.Megapascals.toAtmospheres(64.0)
+		XCTAssertEqual(631.6308906982, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegapascalsToAtmospheres_2() throws {
+		let result = Pressure.Megapascals.toAtmospheres(6.7)
+		XCTAssertEqual(66.12385886997, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegapascalsToAtmospheres_3() throws {
+		let result = Pressure.Megapascals.toAtmospheres(12.0)
+		XCTAssertEqual(118.4307920059, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegapascalsToTorrs_1() throws {
+		let result = Pressure.Megapascals.toTorrs(123.4)
+		XCTAssertEqual(925576.1164569, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegapascalsToTorrs_2() throws {
+		let result = Pressure.Megapascals.toTorrs(4.5)
+		XCTAssertEqual(33752.77572169, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegapascalsToTorrs_3() throws {
+		let result = Pressure.Megapascals.toTorrs(3.3)
+		XCTAssertEqual(24752.03552924, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegapascalsToPsi_1() throws {
+		let result = Pressure.Megapascals.toPsi(1.1)
+		XCTAssertEqual(159.5415115032, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegapascalsToPsi_2() throws {
+		let result = Pressure.Megapascals.toPsi(17.0)
+		XCTAssertEqual(2465.641541414, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegapascalsToPsi_3() throws {
+		let result = Pressure.Megapascals.toPsi(98.76)
+		XCTAssertEqual(14323.92697824, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegapascalsToKilopascals_1() throws {
+		let result = Pressure.Megapascals.toKilopascals(64.0)
+		XCTAssertEqual(64000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegapascalsToKilopascals_2() throws {
+		let result = Pressure.Megapascals.toKilopascals(333.0)
+		XCTAssertEqual(333000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegapascalsToKilopascals_3() throws {
+		let result = Pressure.Megapascals.toKilopascals(8.1)
+		XCTAssertEqual(8100.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegapascalsToHectopascals_1() throws {
+		let result = Pressure.Megapascals.toHectopascals(12.34)
+		XCTAssertEqual(123400.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegapascalsToHectopascals_2() throws {
+		let result = Pressure.Megapascals.toHectopascals(90.9)
+		XCTAssertEqual(909000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegapascalsToHectopascals_3() throws {
+		let result = Pressure.Megapascals.toHectopascals(3.3)
+		XCTAssertEqual(33000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegapascalsToMillimetresOfMercury_1() throws {
+		let result = Pressure.Megapascals.toMillimetresOfMercury(123.4)
+		XCTAssertEqual(925575.9845935, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegapascalsToMillimetresOfMercury_2() throws {
+		let result = Pressure.Megapascals.toMillimetresOfMercury(17.0)
+		XCTAssertEqual(127510.4678938, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegapascalsToMillimetresOfMercury_3() throws {
+		let result = Pressure.Megapascals.toMillimetresOfMercury(8.1)
+		XCTAssertEqual(60754.9876435, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegapascalsToInchesOfMercury_1() throws {
+		let result = Pressure.Megapascals.toInchesOfMercury(5.08)
+		XCTAssertEqual(1500.123151691, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegapascalsToInchesOfMercury_2() throws {
+		let result = Pressure.Megapascals.toInchesOfMercury(8.1)
+		XCTAssertEqual(2391.928647382, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegapascalsToInchesOfMercury_3() throws {
+		let result = Pressure.Megapascals.toInchesOfMercury(123.4)
+		XCTAssertEqual(36439.99939345, result, accuracy: 0.01)
+	}
+
+}
+
+final class MillimetresOfMercuryTests: XCTestCase {
+	func testConvertKnownMillimetresOfMercuryToPascals_1() throws {
+		let result = Pressure.MillimetresOfMercury.toPascals(42.195)
+		XCTAssertEqual(5625.538136976, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresOfMercuryToPascals_2() throws {
+		let result = Pressure.MillimetresOfMercury.toPascals(123.4)
+		XCTAssertEqual(16451.98260701, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresOfMercuryToPascals_3() throws {
+		let result = Pressure.MillimetresOfMercury.toPascals(19.99)
+		XCTAssertEqual(2665.114524426, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresOfMercuryToBars_1() throws {
+		let result = Pressure.MillimetresOfMercury.toBars(5555.0)
+		XCTAssertEqual(7.406058620903, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresOfMercuryToBars_2() throws {
+		let result = Pressure.MillimetresOfMercury.toBars(1999.0)
+		XCTAssertEqual(2.665114524426, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresOfMercuryToBars_3() throws {
+		let result = Pressure.MillimetresOfMercury.toBars(3330.0)
+		XCTAssertEqual(4.43963550092, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresOfMercuryToAtmospheres_1() throws {
+		let result = Pressure.MillimetresOfMercury.toAtmospheres(5555.0)
+		XCTAssertEqual(7.309211567632, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresOfMercuryToAtmospheres_2() throws {
+		let result = Pressure.MillimetresOfMercury.toAtmospheres(2500.0)
+		XCTAssertEqual(3.28947415285, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresOfMercuryToAtmospheres_3() throws {
+		let result = Pressure.MillimetresOfMercury.toAtmospheres(6700.0)
+		XCTAssertEqual(8.815790729637, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresOfMercuryToTorrs_1() throws {
+		let result = Pressure.MillimetresOfMercury.toTorrs(90.9)
+		XCTAssertEqual(90.90001295019, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresOfMercuryToTorrs_2() throws {
+		let result = Pressure.MillimetresOfMercury.toTorrs(333.0)
+		XCTAssertEqual(333.0000474413, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresOfMercuryToTorrs_3() throws {
+		let result = Pressure.MillimetresOfMercury.toTorrs(25.0)
+		XCTAssertEqual(25.00000356166, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresOfMercuryToPsi_1() throws {
+		let result = Pressure.MillimetresOfMercury.toPsi(123.4)
+		XCTAssertEqual(2.386158338498, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresOfMercuryToPsi_2() throws {
+		let result = Pressure.MillimetresOfMercury.toPsi(250.0)
+		XCTAssertEqual(4.834194364866, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresOfMercuryToPsi_3() throws {
+		let result = Pressure.MillimetresOfMercury.toPsi(70.0)
+		XCTAssertEqual(1.353574422162, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresOfMercuryToKilopascals_1() throws {
+		let result = Pressure.MillimetresOfMercury.toKilopascals(150.0)
+		XCTAssertEqual(19.99835811225, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresOfMercuryToKilopascals_2() throws {
+		let result = Pressure.MillimetresOfMercury.toKilopascals(8.1)
+		XCTAssertEqual(1.079911338062, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresOfMercuryToKilopascals_3() throws {
+		let result = Pressure.MillimetresOfMercury.toKilopascals(812.5)
+		XCTAssertEqual(108.3244397747, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresOfMercuryToHectopascals_1() throws {
+		let result = Pressure.MillimetresOfMercury.toHectopascals(19.99)
+		XCTAssertEqual(26.65114524426, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresOfMercuryToHectopascals_2() throws {
+		let result = Pressure.MillimetresOfMercury.toHectopascals(55.55)
+		XCTAssertEqual(74.06058620903, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresOfMercuryToHectopascals_3() throws {
+		let result = Pressure.MillimetresOfMercury.toHectopascals(3.3)
+		XCTAssertEqual(4.399638784695, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresOfMercuryToMegapascals_1() throws {
+		let result = Pressure.MillimetresOfMercury.toMegapascals(33000.0)
+		XCTAssertEqual(4.399638784695, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresOfMercuryToMegapascals_2() throws {
+		let result = Pressure.MillimetresOfMercury.toMegapascals(25000.0)
+		XCTAssertEqual(3.333059685375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresOfMercuryToMegapascals_3() throws {
+		let result = Pressure.MillimetresOfMercury.toMegapascals(19990.0)
+		XCTAssertEqual(2.665114524426, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresOfMercuryToInchesOfMercury_1() throws {
+		let result = Pressure.MillimetresOfMercury.toInchesOfMercury(250.0)
+		XCTAssertEqual(9.842519685039, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresOfMercuryToInchesOfMercury_2() throws {
+		let result = Pressure.MillimetresOfMercury.toInchesOfMercury(81.0)
+		XCTAssertEqual(3.188976377953, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresOfMercuryToInchesOfMercury_3() throws {
+		let result = Pressure.MillimetresOfMercury.toInchesOfMercury(78.9)
+		XCTAssertEqual(3.106299212598, result, accuracy: 0.01)
 	}
 
 }
@@ -194,6 +1034,81 @@ final class PascalsTests: XCTestCase {
 		XCTAssertEqual(0.145038, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownPascalsToKilopascals_1() throws {
+		let result = Pressure.Pascals.toKilopascals(7130.0)
+		XCTAssertEqual(7.13, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPascalsToKilopascals_2() throws {
+		let result = Pressure.Pascals.toKilopascals(1100.0)
+		XCTAssertEqual(1.1, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPascalsToKilopascals_3() throws {
+		let result = Pressure.Pascals.toKilopascals(1999.0)
+		XCTAssertEqual(1.999, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPascalsToHectopascals_1() throws {
+		let result = Pressure.Pascals.toHectopascals(250.0)
+		XCTAssertEqual(2.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPascalsToHectopascals_2() throws {
+		let result = Pressure.Pascals.toHectopascals(508.0)
+		XCTAssertEqual(5.08, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPascalsToHectopascals_3() throws {
+		let result = Pressure.Pascals.toHectopascals(812.5)
+		XCTAssertEqual(8.125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPascalsToMegapascals_1() throws {
+		let result = Pressure.Pascals.toMegapascals(2.5e+6)
+		XCTAssertEqual(2.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPascalsToMegapascals_2() throws {
+		let result = Pressure.Pascals.toMegapascals(5.08e+6)
+		XCTAssertEqual(5.08, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPascalsToMegapascals_3() throws {
+		let result = Pressure.Pascals.toMegapascals(3.66e+6)
+		XCTAssertEqual(3.66, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPascalsToMillimetresOfMercury_1() throws {
+		let result = Pressure.Pascals.toMillimetresOfMercury(909.0)
+		XCTAssertEqual(6.818059724437, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPascalsToMillimetresOfMercury_2() throws {
+		let result = Pressure.Pascals.toMillimetresOfMercury(366.0)
+		XCTAssertEqual(2.745225367595, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPascalsToMillimetresOfMercury_3() throws {
+		let result = Pressure.Pascals.toMillimetresOfMercury(333.0)
+		XCTAssertEqual(2.497705047566, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPascalsToInchesOfMercury_1() throws {
+		let result = Pressure.Pascals.toInchesOfMercury(3660.0)
+		XCTAssertEqual(1.080797388817, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPascalsToInchesOfMercury_2() throws {
+		let result = Pressure.Pascals.toInchesOfMercury(5555.0)
+		XCTAssertEqual(1.640390572371, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPascalsToInchesOfMercury_3() throws {
+		let result = Pressure.Pascals.toInchesOfMercury(15000.0)
+		XCTAssertEqual(4.429497495152, result, accuracy: 0.01)
+	}
+
 }
 
 final class PsiTests: XCTestCase {
@@ -257,6 +1172,81 @@ final class PsiTests: XCTestCase {
 		XCTAssertEqual(25.8575, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownPsiToKilopascals_1() throws {
+		let result = Pressure.Psi.toKilopascals(3.3)
+		XCTAssertEqual(22.75269906746, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPsiToKilopascals_2() throws {
+		let result = Pressure.Psi.toKilopascals(17.0)
+		XCTAssertEqual(117.2108739839, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPsiToKilopascals_3() throws {
+		let result = Pressure.Psi.toKilopascals(25.0)
+		XCTAssertEqual(172.3689323292, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPsiToHectopascals_1() throws {
+		let result = Pressure.Psi.toHectopascals(2.5)
+		XCTAssertEqual(172.3689323292, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPsiToHectopascals_2() throws {
+		let result = Pressure.Psi.toHectopascals(19.99)
+		XCTAssertEqual(1378.261982904, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPsiToHectopascals_3() throws {
+		let result = Pressure.Psi.toHectopascals(17.0)
+		XCTAssertEqual(1172.108739839, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPsiToMegapascals_1() throws {
+		let result = Pressure.Psi.toMegapascals(1234.0)
+		XCTAssertEqual(8.50813049977, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPsiToMegapascals_2() throws {
+		let result = Pressure.Psi.toMegapascals(670.0)
+		XCTAssertEqual(4.619487386423, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPsiToMegapascals_3() throws {
+		let result = Pressure.Psi.toMegapascals(555.5)
+		XCTAssertEqual(3.830037676355, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPsiToMillimetresOfMercury_1() throws {
+		let result = Pressure.Psi.toMillimetresOfMercury(812.5)
+		XCTAssertEqual(42018.37672815, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPsiToMillimetresOfMercury_2() throws {
+		let result = Pressure.Psi.toMillimetresOfMercury(36.6)
+		XCTAssertEqual(1892.766262462, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPsiToMillimetresOfMercury_3() throws {
+		let result = Pressure.Psi.toMillimetresOfMercury(17.0)
+		XCTAssertEqual(879.1537284658, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPsiToInchesOfMercury_1() throws {
+		let result = Pressure.Psi.toInchesOfMercury(55.55)
+		XCTAssertEqual(113.100948625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPsiToInchesOfMercury_2() throws {
+		let result = Pressure.Psi.toInchesOfMercury(98.76)
+		XCTAssertEqual(201.0774020919, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPsiToInchesOfMercury_3() throws {
+		let result = Pressure.Psi.toInchesOfMercury(17.0)
+		XCTAssertEqual(34.6123515144, result, accuracy: 0.01)
+	}
+
 }
 
 final class TorrsTests: XCTestCase {
@@ -318,6 +1308,81 @@ final class TorrsTests: XCTestCase {
 	func testConvertKnownTorrsToPsi_3() throws {
 		let result = Pressure.Torrs.toPsi(900.0)
 		XCTAssertEqual(17.4031, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTorrsToKilopascals_1() throws {
+		let result = Pressure.Torrs.toKilopascals(71.3)
+		XCTAssertEqual(9.505884868421, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTorrsToKilopascals_2() throws {
+		let result = Pressure.Torrs.toKilopascals(98.76)
+		XCTAssertEqual(13.16691710526, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTorrsToKilopascals_3() throws {
+		let result = Pressure.Torrs.toKilopascals(50.8)
+		XCTAssertEqual(6.772776315789, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTorrsToHectopascals_1() throws {
+		let result = Pressure.Torrs.toHectopascals(98.76)
+		XCTAssertEqual(131.6691710526, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTorrsToHectopascals_2() throws {
+		let result = Pressure.Torrs.toHectopascals(3.3)
+		XCTAssertEqual(4.399638157895, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTorrsToHectopascals_3() throws {
+		let result = Pressure.Torrs.toHectopascals(7.89)
+		XCTAssertEqual(10.51913486842, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTorrsToMegapascals_1() throws {
+		let result = Pressure.Torrs.toMegapascals(70000.0)
+		XCTAssertEqual(9.332565789474, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTorrsToMegapascals_2() throws {
+		let result = Pressure.Torrs.toMegapascals(12340.0)
+		XCTAssertEqual(1.645198026316, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTorrsToMegapascals_3() throws {
+		let result = Pressure.Torrs.toMegapascals(11000.0)
+		XCTAssertEqual(1.466546052632, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTorrsToMillimetresOfMercury_1() throws {
+		let result = Pressure.Torrs.toMillimetresOfMercury(8.1)
+		XCTAssertEqual(8.099998846023, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTorrsToMillimetresOfMercury_2() throws {
+		let result = Pressure.Torrs.toMillimetresOfMercury(7.0)
+		XCTAssertEqual(6.999999002736, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTorrsToMillimetresOfMercury_3() throws {
+		let result = Pressure.Torrs.toMillimetresOfMercury(4.5)
+		XCTAssertEqual(4.499999358902, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTorrsToInchesOfMercury_1() throws {
+		let result = Pressure.Torrs.toInchesOfMercury(250.0)
+		XCTAssertEqual(9.842518282812, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTorrsToInchesOfMercury_2() throws {
+		let result = Pressure.Torrs.toInchesOfMercury(812.5)
+		XCTAssertEqual(31.98818441914, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTorrsToInchesOfMercury_3() throws {
+		let result = Pressure.Torrs.toInchesOfMercury(45.0)
+		XCTAssertEqual(1.771653290906, result, accuracy: 0.01)
 	}
 
 }

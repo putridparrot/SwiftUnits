@@ -56,7 +56,7 @@ public final class Volume {
 			return value * 957.506;
 		}
 		public static func toUSCups(_ value : Double) -> Double {
-			return value * 117.987;
+			return value * 119.68831168831169;
 		}
 		public static func toCubicMetres(_ value : Double) -> Double {
 			return value / 35.3147;
@@ -118,7 +118,7 @@ public final class Volume {
 			return value / 1.80469;
 		}
 		public static func toUSCups(_ value : Double) -> Double {
-			return value / 14.6457;
+			return value / 14.4375;
 		}
 		public static func toCubicMetres(_ value : Double) -> Double {
 			return value / 61023.7;
@@ -180,7 +180,7 @@ public final class Volume {
 			return value * 33814.0;
 		}
 		public static func toUSCups(_ value : Double) -> Double {
-			return value * 4166.67;
+			return value / 0.0002365882365;
 		}
 		public static func toCubicFeet(_ value : Double) -> Double {
 			return value * 35.3147;
@@ -552,7 +552,7 @@ public final class Volume {
 			return value * 5376.0;
 		}
 		public static func toUSCups(_ value : Double) -> Double {
-			return value * 662.447;
+			return value * 672.0;
 		}
 		public static func toCubicMetres(_ value : Double) -> Double {
 			return value / 6.28981;
@@ -862,16 +862,16 @@ public final class Volume {
 			return value * 8.0;
 		}
 		public static func toCubicMetres(_ value : Double) -> Double {
-			return value / 4166.67;
+			return value * 0.0002365882365;
 		}
 		public static func toCubicFeet(_ value : Double) -> Double {
-			return value / 117.987;
+			return value / 119.68831168831169;
 		}
 		public static func toCubicInches(_ value : Double) -> Double {
-			return value * 14.6457;
+			return value * 14.4375;
 		}
 		public static func toOilBarrels(_ value : Double) -> Double {
-			return value / 662.447;
+			return value / 672.0;
 		}
 	}
 

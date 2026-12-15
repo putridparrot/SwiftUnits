@@ -23,6 +23,21 @@ final class BitsTests: XCTestCase {
 		XCTAssertEqual(9.1, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownBitsToKibibits_1() throws {
+		let result = DataStorage.Bits.toKibibits(67.0)
+		XCTAssertEqual(0.0654297, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsToKibibits_2() throws {
+		let result = DataStorage.Bits.toKibibits(90112.0)
+		XCTAssertEqual(88.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsToKibibits_3() throws {
+		let result = DataStorage.Bits.toKibibits(900.0)
+		XCTAssertEqual(0.878906, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownBitsToMegabits_1() throws {
 		let result = DataStorage.Bits.toMegabits(9000000.0)
 		XCTAssertEqual(9.0, result, accuracy: 0.01)
@@ -36,6 +51,21 @@ final class BitsTests: XCTestCase {
 	func testConvertKnownBitsToMegabits_3() throws {
 		let result = DataStorage.Bits.toMegabits(1900000.0)
 		XCTAssertEqual(1.9, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsToMebibits_1() throws {
+		let result = DataStorage.Bits.toMebibits(83886.08)
+		XCTAssertEqual(0.08, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsToMebibits_2() throws {
+		let result = DataStorage.Bits.toMebibits(100900.0)
+		XCTAssertEqual(0.0962257385, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsToMebibits_3() throws {
+		let result = DataStorage.Bits.toMebibits(9437.184)
+		XCTAssertEqual(0.009, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownBitsToGigabits_1() throws {
@@ -53,6 +83,21 @@ final class BitsTests: XCTestCase {
 		XCTAssertEqual(0.987654321, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownBitsToGibibits_1() throws {
+		let result = DataStorage.Bits.toGibibits(107374.182)
+		XCTAssertEqual(0.0001, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsToGibibits_2() throws {
+		let result = DataStorage.Bits.toGibibits(800900700.0)
+		XCTAssertEqual(0.745896901935, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsToGibibits_3() throws {
+		let result = DataStorage.Bits.toGibibits(96636.76416)
+		XCTAssertEqual(0.00009, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownBitsToTerabits_1() throws {
 		let result = DataStorage.Bits.toTerabits(987654321234.0)
 		XCTAssertEqual(0.987654321234, result, accuracy: 0.01)
@@ -66,6 +111,66 @@ final class BitsTests: XCTestCase {
 	func testConvertKnownBitsToTerabits_3() throws {
 		let result = DataStorage.Bits.toTerabits(999888777666555.0)
 		XCTAssertEqual(999.888777666555029, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsToTebibits_1() throws {
+		let result = DataStorage.Bits.toTebibits(989560465.0)
+		XCTAssertEqual(0.0009, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsToTebibits_2() throws {
+		let result = DataStorage.Bits.toTebibits(199000990000.0)
+		XCTAssertEqual(0.180990346052567, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsToTebibits_3() throws {
+		let result = DataStorage.Bits.toTebibits(1352399302.0)
+		XCTAssertEqual(0.00123, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsToPetabits_1() throws {
+		let result = DataStorage.Bits.toPetabits(800900700600.0)
+		XCTAssertEqual(0.0008009007006, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsToPetabits_2() throws {
+		let result = DataStorage.Bits.toPetabits(123456789876543.0)
+		XCTAssertEqual(0.123456789876543002, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsToPetabits_3() throws {
+		let result = DataStorage.Bits.toPetabits(4219500000000000.0)
+		XCTAssertEqual(4.2195, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsToPebibits_1() throws {
+		let result = DataStorage.Bits.toPebibits(123456789800000.0)
+		XCTAssertEqual(0.109651656465814928, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsToPebibits_2() throws {
+		let result = DataStorage.Bits.toPebibits(900080007000600.0)
+		XCTAssertEqual(0.799431638221473451, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsToPebibits_3() throws {
+		let result = DataStorage.Bits.toPebibits(908012345678890.0)
+		XCTAssertEqual(0.806476970253283243, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsToBytes_1() throws {
+		let result = DataStorage.Bits.toBytes(100.0)
+		XCTAssertEqual(12.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsToBytes_2() throws {
+		let result = DataStorage.Bits.toBytes(980.0)
+		XCTAssertEqual(122.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsToBytes_3() throws {
+		let result = DataStorage.Bits.toBytes(454.4)
+		XCTAssertEqual(56.8, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownBitsToKilobytes_1() throws {
@@ -83,6 +188,21 @@ final class BitsTests: XCTestCase {
 		XCTAssertEqual(0.7501125, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownBitsToKibibytes_1() throws {
+		let result = DataStorage.Bits.toKibibytes(100000.0)
+		XCTAssertEqual(12.207031, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsToKibibytes_2() throws {
+		let result = DataStorage.Bits.toKibibytes(7372.8)
+		XCTAssertEqual(0.9, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsToKibibytes_3() throws {
+		let result = DataStorage.Bits.toKibibytes(700.0)
+		XCTAssertEqual(0.0854492, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownBitsToMegabytes_1() throws {
 		let result = DataStorage.Bits.toMegabytes(123456.0)
 		XCTAssertEqual(0.015432, result, accuracy: 0.01)
@@ -96,6 +216,21 @@ final class BitsTests: XCTestCase {
 	func testConvertKnownBitsToMegabytes_3() throws {
 		let result = DataStorage.Bits.toMegabytes(999888777.0)
 		XCTAssertEqual(124.986097125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsToMebibytes_1() throws {
+		let result = DataStorage.Bits.toMebibytes(800000.0)
+		XCTAssertEqual(0.0953674316, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsToMebibytes_2() throws {
+		let result = DataStorage.Bits.toMebibytes(83886.08)
+		XCTAssertEqual(0.01, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsToMebibytes_3() throws {
+		let result = DataStorage.Bits.toMebibytes(123456.0)
+		XCTAssertEqual(0.0147171021, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownBitsToGigabytes_1() throws {
@@ -113,6 +248,21 @@ final class BitsTests: XCTestCase {
 		XCTAssertEqual(0.010011259625, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownBitsToGibibytes_1() throws {
+		let result = DataStorage.Bits.toGibibytes(800900800.0)
+		XCTAssertEqual(0.0932371243834, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsToGibibytes_2() throws {
+		let result = DataStorage.Bits.toGibibytes(42949673.0)
+		XCTAssertEqual(0.005, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsToGibibytes_3() throws {
+		let result = DataStorage.Bits.toGibibytes(201433966.2)
+		XCTAssertEqual(0.02345, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownBitsToTerabytes_1() throws {
 		let result = DataStorage.Bits.toTerabytes(999888777666.0)
 		XCTAssertEqual(0.12498609720825, result, accuracy: 0.01)
@@ -128,34 +278,1003 @@ final class BitsTests: XCTestCase {
 		XCTAssertEqual(13.9999028610416243, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownBitsToKibibits_1() throws {
-		let result = DataStorage.Bits.toKibibits(1800.0)
-		XCTAssertEqual(1.757813, result, accuracy: 0.01)
+	func testConvertKnownBitsToTebibytes_1() throws {
+		let result = DataStorage.Bits.toTebibytes(800999000000.0)
+		XCTAssertEqual(0.0910630433281767, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownBitsToKibibits_2() throws {
-		let result = DataStorage.Bits.toKibibits(888.0)
-		XCTAssertEqual(0.867188, result, accuracy: 0.01)
+	func testConvertKnownBitsToTebibytes_2() throws {
+		let result = DataStorage.Bits.toTebibytes(1234567890800.0)
+		XCTAssertEqual(0.1403541194576974, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownBitsToKibibits_3() throws {
-		let result = DataStorage.Bits.toKibibits(7687.0)
-		XCTAssertEqual(7.506836, result, accuracy: 0.01)
+	func testConvertKnownBitsToTebibytes_3() throws {
+		let result = DataStorage.Bits.toTebibytes(791648372.0)
+		XCTAssertEqual(0.00009, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownBitsToMebibits_1() throws {
-		let result = DataStorage.Bits.toMebibits(999888.0)
-		XCTAssertEqual(0.953567505, result, accuracy: 0.01)
+	func testConvertKnownBitsToPetabytes_1() throws {
+		let result = DataStorage.Bits.toPetabytes(112233445566.0)
+		XCTAssertEqual(1.402918069575e-5, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownBitsToMebibits_2() throws {
-		let result = DataStorage.Bits.toMebibits(1234567.0)
-		XCTAssertEqual(1.17737484, result, accuracy: 0.01)
+	func testConvertKnownBitsToPetabytes_2() throws {
+		let result = DataStorage.Bits.toPetabytes(7849876480000.0)
+		XCTAssertEqual(0.00098123456, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownBitsToMebibits_3() throws {
-		let result = DataStorage.Bits.toMebibits(900800.0)
-		XCTAssertEqual(0.859069824, result, accuracy: 0.01)
+	func testConvertKnownBitsToPetabytes_3() throws {
+		let result = DataStorage.Bits.toPetabytes(123456789109876.0)
+		XCTAssertEqual(0.0154320986387344993, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsToPebibytes_1() throws {
+		let result = DataStorage.Bits.toPebibytes(123456789109876.0)
+		XCTAssertEqual(0.013706456981607662, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsToPebibytes_2() throws {
+		let result = DataStorage.Bits.toPebibytes(100000090000.0)
+		XCTAssertEqual(1.1102240238259e-5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsToPebibytes_3() throws {
+		let result = DataStorage.Bits.toPebibytes(810647932.9267)
+		XCTAssertEqual(0.00000009, result, accuracy: 0.01)
+	}
+
+}
+
+final class BytesTests: XCTestCase {
+	func testConvertKnownBytesToBits_1() throws {
+		let result = DataStorage.Bytes.toBits(812.5)
+		XCTAssertEqual(6500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToBits_2() throws {
+		let result = DataStorage.Bytes.toBits(123.4)
+		XCTAssertEqual(987.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToBits_3() throws {
+		let result = DataStorage.Bytes.toBits(55.55)
+		XCTAssertEqual(444.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToKilobits_1() throws {
+		let result = DataStorage.Bytes.toKilobits(670.0)
+		XCTAssertEqual(5.36, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToKilobits_2() throws {
+		let result = DataStorage.Bytes.toKilobits(170.0)
+		XCTAssertEqual(1.36, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToKilobits_3() throws {
+		let result = DataStorage.Bytes.toKilobits(987.6)
+		XCTAssertEqual(7.9008, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToKibibits_1() throws {
+		let result = DataStorage.Bytes.toKibibits(810.0)
+		XCTAssertEqual(6.328125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToKibibits_2() throws {
+		let result = DataStorage.Bytes.toKibibits(700.0)
+		XCTAssertEqual(5.46875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToKibibits_3() throws {
+		let result = DataStorage.Bytes.toKibibits(789.0)
+		XCTAssertEqual(6.1640625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToMegabits_1() throws {
+		let result = DataStorage.Bytes.toMegabits(713000.0)
+		XCTAssertEqual(5.704, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToMegabits_2() throws {
+		let result = DataStorage.Bytes.toMegabits(421950.0)
+		XCTAssertEqual(3.3756, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToMegabits_3() throws {
+		let result = DataStorage.Bytes.toMegabits(450000.0)
+		XCTAssertEqual(3.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToMebibits_1() throws {
+		let result = DataStorage.Bytes.toMebibits(1.234e+6)
+		XCTAssertEqual(9.414672851563, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToMebibits_2() throws {
+		let result = DataStorage.Bytes.toMebibits(555500.0)
+		XCTAssertEqual(4.238128662109, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToMebibits_3() throws {
+		let result = DataStorage.Bytes.toMebibits(1.1e+6)
+		XCTAssertEqual(8.392333984375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToGigabits_1() throws {
+		let result = DataStorage.Bytes.toGigabits(1.999e+8)
+		XCTAssertEqual(1.5992, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToGigabits_2() throws {
+		let result = DataStorage.Bytes.toGigabits(7.13e+8)
+		XCTAssertEqual(5.704, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToGigabits_3() throws {
+		let result = DataStorage.Bytes.toGigabits(1.234e+9)
+		XCTAssertEqual(9.872, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToGibibits_1() throws {
+		let result = DataStorage.Bytes.toGibibits(6.4e+8)
+		XCTAssertEqual(4.768371582031, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToGibibits_2() throws {
+		let result = DataStorage.Bytes.toGibibits(3.66e+8)
+		XCTAssertEqual(2.726912498474, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToGibibits_3() throws {
+		let result = DataStorage.Bytes.toGibibits(2.5e+8)
+		XCTAssertEqual(1.862645149231, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToTerabits_1() throws {
+		let result = DataStorage.Bytes.toTerabits(5.08e+11)
+		XCTAssertEqual(4.064, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToTerabits_2() throws {
+		let result = DataStorage.Bytes.toTerabits(7.13e+11)
+		XCTAssertEqual(5.704, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToTerabits_3() throws {
+		let result = DataStorage.Bytes.toTerabits(8.1e+11)
+		XCTAssertEqual(6.48, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToTebibits_1() throws {
+		let result = DataStorage.Bytes.toTebibits(1.234e+12)
+		XCTAssertEqual(8.978531695902, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToTebibits_2() throws {
+		let result = DataStorage.Bytes.toTebibits(1.5e+11)
+		XCTAssertEqual(1.091393642128, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToTebibits_3() throws {
+		let result = DataStorage.Bytes.toTebibits(1.999e+11)
+		XCTAssertEqual(1.454463927075, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToPetabits_1() throws {
+		let result = DataStorage.Bytes.toPetabits(5.555e+14)
+		XCTAssertEqual(4.444, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToPetabits_2() throws {
+		let result = DataStorage.Bytes.toPetabits(1.1e+15)
+		XCTAssertEqual(8.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToPetabits_3() throws {
+		let result = DataStorage.Bytes.toPetabits(1.234e+15)
+		XCTAssertEqual(9.872, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToPebibits_1() throws {
+		let result = DataStorage.Bytes.toPebibits(1.234e+15)
+		XCTAssertEqual(8.76809735928, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToPebibits_2() throws {
+		let result = DataStorage.Bytes.toPebibits(1.999e+14)
+		XCTAssertEqual(1.420374928784, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToPebibits_3() throws {
+		let result = DataStorage.Bytes.toPebibits(3.3e+14)
+		XCTAssertEqual(2.344791028008, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToKilobytes_1() throws {
+		let result = DataStorage.Bytes.toKilobytes(1999.0)
+		XCTAssertEqual(1.999, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToKilobytes_2() throws {
+		let result = DataStorage.Bytes.toKilobytes(1500.0)
+		XCTAssertEqual(1.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToKilobytes_3() throws {
+		let result = DataStorage.Bytes.toKilobytes(6400.0)
+		XCTAssertEqual(6.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToKibibytes_1() throws {
+		let result = DataStorage.Bytes.toKibibytes(8125.0)
+		XCTAssertEqual(7.9345703125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToKibibytes_2() throws {
+		let result = DataStorage.Bytes.toKibibytes(1700.0)
+		XCTAssertEqual(1.66015625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToKibibytes_3() throws {
+		let result = DataStorage.Bytes.toKibibytes(6400.0)
+		XCTAssertEqual(6.25, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToMegabytes_1() throws {
+		let result = DataStorage.Bytes.toMegabytes(8.125e+6)
+		XCTAssertEqual(8.125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToMegabytes_2() throws {
+		let result = DataStorage.Bytes.toMegabytes(7.0e+6)
+		XCTAssertEqual(7.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToMegabytes_3() throws {
+		let result = DataStorage.Bytes.toMegabytes(5.555e+6)
+		XCTAssertEqual(5.555, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToMebibytes_1() throws {
+		let result = DataStorage.Bytes.toMebibytes(9.876e+6)
+		XCTAssertEqual(9.418487548828, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToMebibytes_2() throws {
+		let result = DataStorage.Bytes.toMebibytes(6.4e+6)
+		XCTAssertEqual(6.103515625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToMebibytes_3() throws {
+		let result = DataStorage.Bytes.toMebibytes(3.3e+6)
+		XCTAssertEqual(3.147125244141, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToGigabytes_1() throws {
+		let result = DataStorage.Bytes.toGigabytes(1.999e+9)
+		XCTAssertEqual(1.999, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToGigabytes_2() throws {
+		let result = DataStorage.Bytes.toGigabytes(2.5e+9)
+		XCTAssertEqual(2.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToGigabytes_3() throws {
+		let result = DataStorage.Bytes.toGigabytes(4.5e+9)
+		XCTAssertEqual(4.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToGibibytes_1() throws {
+		let result = DataStorage.Bytes.toGibibytes(7.89e+9)
+		XCTAssertEqual(7.348135113716, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToGibibytes_2() throws {
+		let result = DataStorage.Bytes.toGibibytes(1.5e+9)
+		XCTAssertEqual(1.396983861923, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToGibibytes_3() throws {
+		let result = DataStorage.Bytes.toGibibytes(1.234e+9)
+		XCTAssertEqual(1.149252057076, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToTerabytes_1() throws {
+		let result = DataStorage.Bytes.toTerabytes(3.3e+12)
+		XCTAssertEqual(3.3, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToTerabytes_2() throws {
+		let result = DataStorage.Bytes.toTerabytes(5.08e+12)
+		XCTAssertEqual(5.08, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToTerabytes_3() throws {
+		let result = DataStorage.Bytes.toTerabytes(1.5e+12)
+		XCTAssertEqual(1.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToTebibytes_1() throws {
+		let result = DataStorage.Bytes.toTebibytes(6.7e+12)
+		XCTAssertEqual(6.093614501879, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToTebibytes_2() throws {
+		let result = DataStorage.Bytes.toTebibytes(9.09e+12)
+		XCTAssertEqual(8.267306839116, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToTebibytes_3() throws {
+		let result = DataStorage.Bytes.toTebibytes(3.3e+12)
+		XCTAssertEqual(3.001332515851, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToPetabytes_1() throws {
+		let result = DataStorage.Bytes.toPetabytes(5.555e+15)
+		XCTAssertEqual(5.555, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToPetabytes_2() throws {
+		let result = DataStorage.Bytes.toPetabytes(9.876e+15)
+		XCTAssertEqual(9.876, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToPetabytes_3() throws {
+		let result = DataStorage.Bytes.toPetabytes(1.7e+15)
+		XCTAssertEqual(1.7, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToPebibytes_1() throws {
+		let result = DataStorage.Bytes.toPebibytes(6.4e+15)
+		XCTAssertEqual(5.684341886081, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToPebibytes_2() throws {
+		let result = DataStorage.Bytes.toPebibytes(8.1e+15)
+		XCTAssertEqual(7.194245199571, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBytesToPebibytes_3() throws {
+		let result = DataStorage.Bytes.toPebibytes(1.5e+15)
+		XCTAssertEqual(1.33226762955, result, accuracy: 0.01)
+	}
+
+}
+
+final class GibibitsTests: XCTestCase {
+	func testConvertKnownGibibitsToBits_1() throws {
+		let result = DataStorage.Gibibits.toBits(0.0001)
+		XCTAssertEqual(107374.182, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToBits_2() throws {
+		let result = DataStorage.Gibibits.toBits(0.838936027139)
+		XCTAssertEqual(900800700.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToBits_3() throws {
+		let result = DataStorage.Gibibits.toBits(0.00033)
+		XCTAssertEqual(354334.80192, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToKilobits_1() throws {
+		let result = DataStorage.Gibibits.toKilobits(0.08381912485)
+		XCTAssertEqual(90000.1, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToKilobits_2() throws {
+		let result = DataStorage.Gibibits.toKilobits(0.366)
+		XCTAssertEqual(392989.507584, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToKilobits_3() throws {
+		let result = DataStorage.Gibibits.toKilobits(0.12)
+		XCTAssertEqual(128849.01888, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToKibibits_1() throws {
+		let result = DataStorage.Gibibits.toKibibits(0.07)
+		XCTAssertEqual(73400.32, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToKibibits_2() throws {
+		let result = DataStorage.Gibibits.toKibibits(0.25)
+		XCTAssertEqual(262144.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToKibibits_3() throws {
+		let result = DataStorage.Gibibits.toKibibits(0.333)
+		XCTAssertEqual(349175.808, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToMegabits_1() throws {
+		let result = DataStorage.Gibibits.toMegabits(0.7)
+		XCTAssertEqual(751.619, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToMegabits_2() throws {
+		let result = DataStorage.Gibibits.toMegabits(0.09)
+		XCTAssertEqual(96.63676, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToMegabits_3() throws {
+		let result = DataStorage.Gibibits.toMegabits(6.7)
+		XCTAssertEqual(7194.0702208, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToMebibits_1() throws {
+		let result = DataStorage.Gibibits.toMebibits(0.1)
+		XCTAssertEqual(102.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToMebibits_2() throws {
+		let result = DataStorage.Gibibits.toMebibits(2.9)
+		XCTAssertEqual(2969.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToMebibits_3() throws {
+		let result = DataStorage.Gibibits.toMebibits(17.1)
+		XCTAssertEqual(17510.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToGigabits_1() throws {
+		let result = DataStorage.Gibibits.toGigabits(17.1)
+		XCTAssertEqual(18.36099, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToGigabits_2() throws {
+		let result = DataStorage.Gibibits.toGigabits(1.2)
+		XCTAssertEqual(1.28849, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToGigabits_3() throws {
+		let result = DataStorage.Gibibits.toGigabits(10.0)
+		XCTAssertEqual(10.7374, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToTerabits_1() throws {
+		let result = DataStorage.Gibibits.toTerabits(900.0)
+		XCTAssertEqual(0.966368, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToTerabits_2() throws {
+		let result = DataStorage.Gibibits.toTerabits(7357.45)
+		XCTAssertEqual(7.9, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToTerabits_3() throws {
+		let result = DataStorage.Gibibits.toTerabits(80.9)
+		XCTAssertEqual(0.08686571, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToTebibits_1() throws {
+		let result = DataStorage.Gibibits.toTebibits(80.0)
+		XCTAssertEqual(0.078125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToTebibits_2() throws {
+		let result = DataStorage.Gibibits.toTebibits(100900.0)
+		XCTAssertEqual(98.5351563, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToTebibits_3() throws {
+		let result = DataStorage.Gibibits.toTebibits(34304.0)
+		XCTAssertEqual(33.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToPetabits_1() throws {
+		let result = DataStorage.Gibibits.toPetabits(34304.0)
+		XCTAssertEqual(0.03683364, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToPetabits_2() throws {
+		let result = DataStorage.Gibibits.toPetabits(20000.1)
+		XCTAssertEqual(0.02147494385, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToPetabits_3() throws {
+		let result = DataStorage.Gibibits.toPetabits(745058.0)
+		XCTAssertEqual(0.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToPebibits_1() throws {
+		let result = DataStorage.Gibibits.toPebibits(745058.0)
+		XCTAssertEqual(0.710542679, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToPebibits_2() throws {
+		let result = DataStorage.Gibibits.toPebibits(2.202e+6)
+		XCTAssertEqual(2.1, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToPebibits_3() throws {
+		let result = DataStorage.Gibibits.toPebibits(134900.0)
+		XCTAssertEqual(0.128650665, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToBytes_1() throws {
+		let result = DataStorage.Gibibits.toBytes(0.812790609896)
+		XCTAssertEqual(109090909.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToBytes_2() throws {
+		let result = DataStorage.Gibibits.toBytes(0.06705522537)
+		XCTAssertEqual(9000000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToBytes_3() throws {
+		let result = DataStorage.Gibibits.toBytes(0.00081)
+		XCTAssertEqual(108716.35968, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToKilobytes_1() throws {
+		let result = DataStorage.Gibibits.toKilobytes(0.789)
+		XCTAssertEqual(105897.787392, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToKilobytes_2() throws {
+		let result = DataStorage.Gibibits.toKilobytes(4.2195)
+		XCTAssertEqual(566331.703296, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToKilobytes_3() throws {
+		let result = DataStorage.Gibibits.toKilobytes(1.7)
+		XCTAssertEqual(228170.1376, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToKibibytes_1() throws {
+		let result = DataStorage.Gibibits.toKibibytes(0.76981277466)
+		XCTAssertEqual(100900.9, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToKibibytes_2() throws {
+		let result = DataStorage.Gibibits.toKibibytes(0.5)
+		XCTAssertEqual(65536.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToKibibytes_3() throws {
+		let result = DataStorage.Gibibits.toKibibytes(1.5)
+		XCTAssertEqual(196608.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToMegabytes_1() throws {
+		let result = DataStorage.Gibibits.toMegabytes(0.5)
+		XCTAssertEqual(67.1089, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToMegabytes_2() throws {
+		let result = DataStorage.Gibibits.toMegabytes(2.9)
+		XCTAssertEqual(389.231, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToMegabytes_3() throws {
+		let result = DataStorage.Gibibits.toMegabytes(0.09611249)
+		XCTAssertEqual(12.9, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToMebibytes_1() throws {
+		let result = DataStorage.Gibibits.toMebibytes(6.7)
+		XCTAssertEqual(857.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToMebibytes_2() throws {
+		let result = DataStorage.Gibibits.toMebibytes(90.9)
+		XCTAssertEqual(11635.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToMebibytes_3() throws {
+		let result = DataStorage.Gibibits.toMebibytes(98.76)
+		XCTAssertEqual(12641.28, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToGigabytes_1() throws {
+		let result = DataStorage.Gibibits.toGigabytes(17.0)
+		XCTAssertEqual(2.281701376, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToGigabytes_2() throws {
+		let result = DataStorage.Gibibits.toGigabytes(42.195)
+		XCTAssertEqual(5.66331703296, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToGigabytes_3() throws {
+		let result = DataStorage.Gibibits.toGigabytes(25.0)
+		XCTAssertEqual(3.3554432, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToGibibytes_1() throws {
+		let result = DataStorage.Gibibits.toGibibytes(90.9)
+		XCTAssertEqual(11.3625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToGibibytes_2() throws {
+		let result = DataStorage.Gibibits.toGibibytes(42.195)
+		XCTAssertEqual(5.274375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToGibibytes_3() throws {
+		let result = DataStorage.Gibibits.toGibibytes(98.76)
+		XCTAssertEqual(12.345, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToTerabytes_1() throws {
+		let result = DataStorage.Gibibits.toTerabytes(33000.0)
+		XCTAssertEqual(4.429185024, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToTerabytes_2() throws {
+		let result = DataStorage.Gibibits.toTerabytes(15000.0)
+		XCTAssertEqual(2.01326592, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToTerabytes_3() throws {
+		let result = DataStorage.Gibibits.toTerabytes(11000.0)
+		XCTAssertEqual(1.476395008, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToTebibytes_1() throws {
+		let result = DataStorage.Gibibits.toTebibytes(71300.0)
+		XCTAssertEqual(8.70361328125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToTebibytes_2() throws {
+		let result = DataStorage.Gibibits.toTebibytes(19990.0)
+		XCTAssertEqual(2.440185546875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToTebibytes_3() throws {
+		let result = DataStorage.Gibibits.toTebibytes(81250.0)
+		XCTAssertEqual(9.918212890625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToPetabytes_1() throws {
+		let result = DataStorage.Gibibits.toPetabytes(2.5e+7)
+		XCTAssertEqual(3.3554432, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToPetabytes_2() throws {
+		let result = DataStorage.Gibibits.toPetabytes(7.0e+7)
+		XCTAssertEqual(9.39524096, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToPetabytes_3() throws {
+		let result = DataStorage.Gibibits.toPetabytes(1.2e+7)
+		XCTAssertEqual(1.610612736, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToPebibytes_1() throws {
+		let result = DataStorage.Gibibits.toPebibytes(6.4e+7)
+		XCTAssertEqual(7.62939453125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToPebibytes_2() throws {
+		let result = DataStorage.Gibibits.toPebibytes(7.13e+7)
+		XCTAssertEqual(8.499622344971, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsToPebibytes_3() throws {
+		let result = DataStorage.Gibibits.toPebibytes(42195000.0)
+		XCTAssertEqual(5.030035972595, result, accuracy: 0.01)
+	}
+
+}
+
+final class GibibytesTests: XCTestCase {
+	func testConvertKnownGibibytesToBits_1() throws {
+		let result = DataStorage.Gibibytes.toBits(0.0000789)
+		XCTAssertEqual(677745.8393088, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToBits_2() throws {
+		let result = DataStorage.Gibibytes.toBits(0.000042195)
+		XCTAssertEqual(362452.2901094, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToBits_3() throws {
+		let result = DataStorage.Gibibytes.toBits(0.000012)
+		XCTAssertEqual(103079.215104, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToKilobits_1() throws {
+		let result = DataStorage.Gibibytes.toKilobits(0.067)
+		XCTAssertEqual(575525.617664, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToKilobits_2() throws {
+		let result = DataStorage.Gibibytes.toKilobits(0.0508)
+		XCTAssertEqual(436368.6772736, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToKilobits_3() throws {
+		let result = DataStorage.Gibibytes.toKilobits(0.017)
+		XCTAssertEqual(146028.888064, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToKibibits_1() throws {
+		let result = DataStorage.Gibibytes.toKibibits(0.01999)
+		XCTAssertEqual(167688.27392, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToKibibits_2() throws {
+		let result = DataStorage.Gibibytes.toKibibits(0.01234)
+		XCTAssertEqual(103515.42272, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToKibibits_3() throws {
+		let result = DataStorage.Gibibytes.toKibibits(0.08125)
+		XCTAssertEqual(681574.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToMegabits_1() throws {
+		let result = DataStorage.Gibibytes.toMegabits(0.7)
+		XCTAssertEqual(6012.9542144, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToMegabits_2() throws {
+		let result = DataStorage.Gibibytes.toMegabits(36.6)
+		XCTAssertEqual(314391.6060672, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToMegabits_3() throws {
+		let result = DataStorage.Gibibytes.toMegabits(55.55)
+		XCTAssertEqual(477170.8665856, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToMebibits_1() throws {
+		let result = DataStorage.Gibibytes.toMebibits(7.89)
+		XCTAssertEqual(64634.88, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToMebibits_2() throws {
+		let result = DataStorage.Gibibytes.toMebibits(3.3)
+		XCTAssertEqual(27033.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToMebibits_3() throws {
+		let result = DataStorage.Gibibytes.toMebibits(55.55)
+		XCTAssertEqual(455065.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToGigabits_1() throws {
+		let result = DataStorage.Gibibytes.toGigabits(2.5)
+		XCTAssertEqual(21.47483648, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToGigabits_2() throws {
+		let result = DataStorage.Gibibytes.toGigabits(812.5)
+		XCTAssertEqual(6979.321856, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToGigabits_3() throws {
+		let result = DataStorage.Gibibytes.toGigabits(8.1)
+		XCTAssertEqual(69.5784701952, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToGibibits_1() throws {
+		let result = DataStorage.Gibibytes.toGibibits(123.4)
+		XCTAssertEqual(987.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToGibibits_2() throws {
+		let result = DataStorage.Gibibytes.toGibibits(4.5)
+		XCTAssertEqual(36.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToGibibits_3() throws {
+		let result = DataStorage.Gibibytes.toGibibits(0.7)
+		XCTAssertEqual(5.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToTerabits_1() throws {
+		let result = DataStorage.Gibibytes.toTerabits(508.0)
+		XCTAssertEqual(4.363686772736, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToTerabits_2() throws {
+		let result = DataStorage.Gibibytes.toTerabits(700.0)
+		XCTAssertEqual(6.0129542144, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToTerabits_3() throws {
+		let result = DataStorage.Gibibytes.toTerabits(789.0)
+		XCTAssertEqual(6.777458393088, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToTebibits_1() throws {
+		let result = DataStorage.Gibibytes.toTebibits(1200.0)
+		XCTAssertEqual(9.375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToTebibits_2() throws {
+		let result = DataStorage.Gibibytes.toTebibits(713.0)
+		XCTAssertEqual(5.5703125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToTebibits_3() throws {
+		let result = DataStorage.Gibibytes.toTebibits(150.0)
+		XCTAssertEqual(1.171875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToPetabits_1() throws {
+		let result = DataStorage.Gibibytes.toPetabits(555500.0)
+		XCTAssertEqual(4.771708665856, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToPetabits_2() throws {
+		let result = DataStorage.Gibibytes.toPetabits(909000.0)
+		XCTAssertEqual(7.808250544128, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToPetabits_3() throws {
+		let result = DataStorage.Gibibytes.toPetabits(812500.0)
+		XCTAssertEqual(6.979321856, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToPebibits_1() throws {
+		let result = DataStorage.Gibibytes.toPebibits(508000.0)
+		XCTAssertEqual(3.875732421875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToPebibits_2() throws {
+		let result = DataStorage.Gibibytes.toPebibits(909000.0)
+		XCTAssertEqual(6.935119628906, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToPebibits_3() throws {
+		let result = DataStorage.Gibibytes.toPebibits(1.1e+6)
+		XCTAssertEqual(8.392333984375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToBytes_1() throws {
+		let result = DataStorage.Gibibytes.toBytes(0.000713)
+		XCTAssertEqual(765577.920512, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToBytes_2() throws {
+		let result = DataStorage.Gibibytes.toBytes(0.00025)
+		XCTAssertEqual(268435.456, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToBytes_3() throws {
+		let result = DataStorage.Gibibytes.toBytes(0.00015)
+		XCTAssertEqual(161061.2736, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToKilobytes_1() throws {
+		let result = DataStorage.Gibibytes.toKilobytes(0.81)
+		XCTAssertEqual(869730.87744, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToKilobytes_2() throws {
+		let result = DataStorage.Gibibytes.toKilobytes(0.1999)
+		XCTAssertEqual(214640.9906176, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToKilobytes_3() throws {
+		let result = DataStorage.Gibibytes.toKilobytes(0.909)
+		XCTAssertEqual(976031.318016, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToKibibytes_1() throws {
+		let result = DataStorage.Gibibytes.toKibibytes(0.17)
+		XCTAssertEqual(178257.92, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToKibibytes_2() throws {
+		let result = DataStorage.Gibibytes.toKibibytes(0.25)
+		XCTAssertEqual(262144.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToKibibytes_3() throws {
+		let result = DataStorage.Gibibytes.toKibibytes(0.09876)
+		XCTAssertEqual(103557.36576, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToMegabytes_1() throws {
+		let result = DataStorage.Gibibytes.toMegabytes(19.99)
+		XCTAssertEqual(21464.09906176, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToMegabytes_2() throws {
+		let result = DataStorage.Gibibytes.toMegabytes(3.3)
+		XCTAssertEqual(3543.3480192, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToMegabytes_3() throws {
+		let result = DataStorage.Gibibytes.toMegabytes(42.195)
+		XCTAssertEqual(45306.53626368, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToMebibytes_1() throws {
+		let result = DataStorage.Gibibytes.toMebibytes(6.7)
+		XCTAssertEqual(6860.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToMebibytes_2() throws {
+		let result = DataStorage.Gibibytes.toMebibytes(8.1)
+		XCTAssertEqual(8294.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToMebibytes_3() throws {
+		let result = DataStorage.Gibibytes.toMebibytes(17.0)
+		XCTAssertEqual(17408.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToGigabytes_1() throws {
+		let result = DataStorage.Gibibytes.toGigabytes(1.1)
+		XCTAssertEqual(1.1811160064, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToGigabytes_2() throws {
+		let result = DataStorage.Gibibytes.toGigabytes(17.0)
+		XCTAssertEqual(18.253611008, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToGigabytes_3() throws {
+		let result = DataStorage.Gibibytes.toGigabytes(19.99)
+		XCTAssertEqual(21.46409906176, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToTerabytes_1() throws {
+		let result = DataStorage.Gibibytes.toTerabytes(3660.0)
+		XCTAssertEqual(3.92989507584, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToTerabytes_2() throws {
+		let result = DataStorage.Gibibytes.toTerabytes(9090.0)
+		XCTAssertEqual(9.76031318016, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToTerabytes_3() throws {
+		let result = DataStorage.Gibibytes.toTerabytes(4500.0)
+		XCTAssertEqual(4.831838208, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToTebibytes_1() throws {
+		let result = DataStorage.Gibibytes.toTebibytes(9876.0)
+		XCTAssertEqual(9.64453125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToTebibytes_2() throws {
+		let result = DataStorage.Gibibytes.toTebibytes(6400.0)
+		XCTAssertEqual(6.25, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToTebibytes_3() throws {
+		let result = DataStorage.Gibibytes.toTebibytes(1999.0)
+		XCTAssertEqual(1.9521484375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToPetabytes_1() throws {
+		let result = DataStorage.Gibibytes.toPetabytes(9.09e+6)
+		XCTAssertEqual(9.76031318016, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToPetabytes_2() throws {
+		let result = DataStorage.Gibibytes.toPetabytes(6.7e+6)
+		XCTAssertEqual(7.1940702208, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToPetabytes_3() throws {
+		let result = DataStorage.Gibibytes.toPetabytes(2.5e+6)
+		XCTAssertEqual(2.68435456, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToPebibytes_1() throws {
+		let result = DataStorage.Gibibytes.toPebibytes(6.7e+6)
+		XCTAssertEqual(6.389617919922, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToPebibytes_2() throws {
+		let result = DataStorage.Gibibytes.toPebibytes(1.7e+6)
+		XCTAssertEqual(1.621246337891, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesToPebibytes_3() throws {
+		let result = DataStorage.Gibibytes.toPebibytes(8.1e+6)
+		XCTAssertEqual(7.724761962891, result, accuracy: 0.01)
 	}
 
 }
@@ -191,6 +1310,26 @@ final class GigabitsTests: XCTestCase {
 		XCTAssertEqual(6.1e+6, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownGigabitsToKibibits_1() throws {
+		let result = DataStorage.Gigabits.toKibibits(0.1026048)
+		XCTAssertEqual(100200.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToKibibits_2() throws {
+		let result = DataStorage.Gigabits.toKibibits(0.8)
+		XCTAssertEqual(781250.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToKibibits_3() throws {
+		let result = DataStorage.Gigabits.toKibibits(0.012)
+		XCTAssertEqual(11718.75, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToKibibits_4() throws {
+		let result = DataStorage.Gigabits.toKibibits(0.002)
+		XCTAssertEqual(1953.125, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownGigabitsToMegabits_1() throws {
 		let result = DataStorage.Gigabits.toMegabits(6.1)
 		XCTAssertEqual(6100.0, result, accuracy: 0.01)
@@ -204,96 +1343,6 @@ final class GigabitsTests: XCTestCase {
 	func testConvertKnownGigabitsToMegabits_3() throws {
 		let result = DataStorage.Gigabits.toMegabits(1.2e-3)
 		XCTAssertEqual(1.2, result, accuracy: 0.01)
-	}
-
-	func testConvertKnownGigabitsToTerabits_1() throws {
-		let result = DataStorage.Gigabits.toTerabits(1200.0)
-		XCTAssertEqual(1.2, result, accuracy: 0.01)
-	}
-
-	func testConvertKnownGigabitsToTerabits_2() throws {
-		let result = DataStorage.Gigabits.toTerabits(90012.0)
-		XCTAssertEqual(90.012, result, accuracy: 0.01)
-	}
-
-	func testConvertKnownGigabitsToTerabits_3() throws {
-		let result = DataStorage.Gigabits.toTerabits(8000.0)
-		XCTAssertEqual(8.0, result, accuracy: 0.01)
-	}
-
-	func testConvertKnownGigabitsToKilobytes_1() throws {
-		let result = DataStorage.Gigabits.toKilobytes(1.2)
-		XCTAssertEqual(150000.0, result, accuracy: 0.01)
-	}
-
-	func testConvertKnownGigabitsToKilobytes_2() throws {
-		let result = DataStorage.Gigabits.toKilobytes(0.9)
-		XCTAssertEqual(112500.0, result, accuracy: 0.01)
-	}
-
-	func testConvertKnownGigabitsToKilobytes_3() throws {
-		let result = DataStorage.Gigabits.toKilobytes(0.001)
-		XCTAssertEqual(125.0, result, accuracy: 0.01)
-	}
-
-	func testConvertKnownGigabitsToMegabytes_1() throws {
-		let result = DataStorage.Gigabits.toMegabytes(0.9)
-		XCTAssertEqual(112.5, result, accuracy: 0.01)
-	}
-
-	func testConvertKnownGigabitsToMegabytes_2() throws {
-		let result = DataStorage.Gigabits.toMegabytes(1.2)
-		XCTAssertEqual(150.0, result, accuracy: 0.01)
-	}
-
-	func testConvertKnownGigabitsToMegabytes_3() throws {
-		let result = DataStorage.Gigabits.toMegabytes(80.1)
-		XCTAssertEqual(10012.5, result, accuracy: 0.01)
-	}
-
-	func testConvertKnownGigabitsToGigabytes_1() throws {
-		let result = DataStorage.Gigabits.toGigabytes(99.0)
-		XCTAssertEqual(12.375, result, accuracy: 0.01)
-	}
-
-	func testConvertKnownGigabitsToGigabytes_2() throws {
-		let result = DataStorage.Gigabits.toGigabytes(123.123)
-		XCTAssertEqual(15.390375, result, accuracy: 0.01)
-	}
-
-	func testConvertKnownGigabitsToGigabytes_3() throws {
-		let result = DataStorage.Gigabits.toGigabytes(8000.9)
-		XCTAssertEqual(1000.1125, result, accuracy: 0.01)
-	}
-
-	func testConvertKnownGigabitsToTerabytes_1() throws {
-		let result = DataStorage.Gigabits.toTerabytes(9000.0)
-		XCTAssertEqual(1.125, result, accuracy: 0.01)
-	}
-
-	func testConvertKnownGigabitsToTerabytes_2() throws {
-		let result = DataStorage.Gigabits.toTerabytes(1234567.0)
-		XCTAssertEqual(154.320875, result, accuracy: 0.01)
-	}
-
-	func testConvertKnownGigabitsToTerabytes_3() throws {
-		let result = DataStorage.Gigabits.toTerabytes(613.0)
-		XCTAssertEqual(0.076625, result, accuracy: 0.01)
-	}
-
-	func testConvertKnownGigabitsToKibibits_1() throws {
-		let result = DataStorage.Gigabits.toKibibits(0.8)
-		XCTAssertEqual(781250.0, result, accuracy: 0.01)
-	}
-
-	func testConvertKnownGigabitsToKibibits_2() throws {
-		let result = DataStorage.Gigabits.toKibibits(0.012)
-		XCTAssertEqual(11718.75, result, accuracy: 0.01)
-	}
-
-	func testConvertKnownGigabitsToKibibits_3() throws {
-		let result = DataStorage.Gigabits.toKibibits(0.002)
-		XCTAssertEqual(1953.125, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownGigabitsToMebibits_1() throws {
@@ -311,6 +1360,246 @@ final class GigabitsTests: XCTestCase {
 		XCTAssertEqual(5817.413330078125, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownGigabitsToGibibits_1() throws {
+		let result = DataStorage.Gigabits.toGibibits(4.5)
+		XCTAssertEqual(4.19095158577, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToGibibits_2() throws {
+		let result = DataStorage.Gigabits.toGibibits(98.76)
+		XCTAssertEqual(91.97741746902, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToGibibits_3() throws {
+		let result = DataStorage.Gigabits.toGibibits(333.0)
+		XCTAssertEqual(310.130417347, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToTerabits_1() throws {
+		let result = DataStorage.Gigabits.toTerabits(1200.0)
+		XCTAssertEqual(1.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToTerabits_2() throws {
+		let result = DataStorage.Gigabits.toTerabits(90012.0)
+		XCTAssertEqual(90.012, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToTerabits_3() throws {
+		let result = DataStorage.Gigabits.toTerabits(8000.0)
+		XCTAssertEqual(8.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToTebibits_1() throws {
+		let result = DataStorage.Gigabits.toTebibits(600.5)
+		XCTAssertEqual(0.54615157, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToTebibits_2() throws {
+		let result = DataStorage.Gigabits.toTebibits(1319.41)
+		XCTAssertEqual(1.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToTebibits_3() throws {
+		let result = DataStorage.Gigabits.toTebibits(900.0)
+		XCTAssertEqual(0.818545, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToPetabits_1() throws {
+		let result = DataStorage.Gigabits.toPetabits(90000.0)
+		XCTAssertEqual(0.09, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToPetabits_2() throws {
+		let result = DataStorage.Gigabits.toPetabits(1234567.0)
+		XCTAssertEqual(1.234567, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToPetabits_3() throws {
+		let result = DataStorage.Gigabits.toPetabits(2.4e+6)
+		XCTAssertEqual(2.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToPebibits_1() throws {
+		let result = DataStorage.Gigabits.toPebibits(4000099.0)
+		XCTAssertEqual(3.552801608, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToPebibits_2() throws {
+		let result = DataStorage.Gigabits.toPebibits(123456.0)
+		XCTAssertEqual(0.109650955, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToPebibits_3() throws {
+		let result = DataStorage.Gigabits.toPebibits(1.7e+6)
+		XCTAssertEqual(1.50990331349, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToBytes_1() throws {
+		let result = DataStorage.Gigabits.toBytes(1.44e-8)
+		XCTAssertEqual(1.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToBytes_2() throws {
+		let result = DataStorage.Gigabits.toBytes(0.98765)
+		XCTAssertEqual(123456250.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToBytes_3() throws {
+		let result = DataStorage.Gigabits.toBytes(11.1)
+		XCTAssertEqual(1.3875e+9, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToKilobytes_1() throws {
+		let result = DataStorage.Gigabits.toKilobytes(1.2)
+		XCTAssertEqual(150000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToKilobytes_2() throws {
+		let result = DataStorage.Gigabits.toKilobytes(0.9)
+		XCTAssertEqual(112500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToKilobytes_3() throws {
+		let result = DataStorage.Gigabits.toKilobytes(0.001)
+		XCTAssertEqual(125.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToKibibytes_1() throws {
+		let result = DataStorage.Gigabits.toKibibytes(2.5)
+		XCTAssertEqual(305175.78125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToKibibytes_2() throws {
+		let result = DataStorage.Gigabits.toKibibytes(3.66)
+		XCTAssertEqual(446777.34375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToKibibytes_3() throws {
+		let result = DataStorage.Gigabits.toKibibytes(6.4)
+		XCTAssertEqual(781250.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToMegabytes_1() throws {
+		let result = DataStorage.Gigabits.toMegabytes(0.9)
+		XCTAssertEqual(112.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToMegabytes_2() throws {
+		let result = DataStorage.Gigabits.toMegabytes(1.2)
+		XCTAssertEqual(150.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToMegabytes_3() throws {
+		let result = DataStorage.Gigabits.toMegabytes(80.1)
+		XCTAssertEqual(10012.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToMebibytes_1() throws {
+		let result = DataStorage.Gigabits.toMebibytes(0.0562037)
+		XCTAssertEqual(6.7, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToMebibytes_2() throws {
+		let result = DataStorage.Gigabits.toMebibytes(2.3)
+		XCTAssertEqual(274.181, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToMebibytes_3() throws {
+		let result = DataStorage.Gigabits.toMebibytes(14.8)
+		XCTAssertEqual(1764.297, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToGigabytes_1() throws {
+		let result = DataStorage.Gigabits.toGigabytes(99.0)
+		XCTAssertEqual(12.375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToGigabytes_2() throws {
+		let result = DataStorage.Gigabits.toGigabytes(123.123)
+		XCTAssertEqual(15.390375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToGigabytes_3() throws {
+		let result = DataStorage.Gigabits.toGigabytes(8000.9)
+		XCTAssertEqual(1000.1125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToGibibytes_1() throws {
+		let result = DataStorage.Gigabits.toGibibytes(56.9)
+		XCTAssertEqual(6.624032, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToGibibytes_2() throws {
+		let result = DataStorage.Gigabits.toGibibytes(123.0)
+		XCTAssertEqual(14.3191, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToGibibytes_3() throws {
+		let result = DataStorage.Gigabits.toGibibytes(7730.94)
+		XCTAssertEqual(900.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToTerabytes_1() throws {
+		let result = DataStorage.Gigabits.toTerabytes(9000.0)
+		XCTAssertEqual(1.125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToTerabytes_2() throws {
+		let result = DataStorage.Gigabits.toTerabytes(1234567.0)
+		XCTAssertEqual(154.320875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToTerabytes_3() throws {
+		let result = DataStorage.Gigabits.toTerabytes(613.0)
+		XCTAssertEqual(0.076625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToTebibytes_1() throws {
+		let result = DataStorage.Gigabits.toTebibytes(7730.0)
+		XCTAssertEqual(0.8787993, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToTebibytes_2() throws {
+		let result = DataStorage.Gigabits.toTebibytes(800.0)
+		XCTAssertEqual(0.0909495, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToTebibytes_3() throws {
+		let result = DataStorage.Gigabits.toTebibytes(10555.3)
+		XCTAssertEqual(1.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToPetabytes_1() throws {
+		let result = DataStorage.Gigabits.toPetabytes(1.6e+6)
+		XCTAssertEqual(0.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToPetabytes_2() throws {
+		let result = DataStorage.Gigabits.toPetabytes(480909.5)
+		XCTAssertEqual(0.0601136875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToPetabytes_3() throws {
+		let result = DataStorage.Gigabits.toPetabytes(900890.0)
+		XCTAssertEqual(0.11261125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToPebibytes_1() throws {
+		let result = DataStorage.Gigabits.toPebibytes(900890.0)
+		XCTAssertEqual(0.100018882, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToPebibytes_2() throws {
+		let result = DataStorage.Gigabits.toPebibytes(100200300.0)
+		XCTAssertEqual(11.1244680134, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabitsToPebibytes_3() throws {
+		let result = DataStorage.Gigabits.toPebibytes(810648.0)
+		XCTAssertEqual(0.09, result, accuracy: 0.01)
+	}
+
 }
 
 final class GigabytesTests: XCTestCase {
@@ -325,7 +1614,7 @@ final class GigabytesTests: XCTestCase {
 	}
 
 	func testConvertKnownGigabytesToBits_3() throws {
-		let result = DataStorage.Gigabytes.toBits(3e-9)
+		let result = DataStorage.Gigabytes.toBits(3.0e-9)
 		XCTAssertEqual(24.0, result, accuracy: 0.01)
 	}
 
@@ -344,6 +1633,21 @@ final class GigabytesTests: XCTestCase {
 		XCTAssertEqual(62400.0, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownGigabytesToKibibits_1() throws {
+		let result = DataStorage.Gigabytes.toKibibits(0.05)
+		XCTAssertEqual(390625.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToKibibits_2() throws {
+		let result = DataStorage.Gigabytes.toKibibits(0.008)
+		XCTAssertEqual(62500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToKibibits_3() throws {
+		let result = DataStorage.Gigabytes.toKibibits(0.00123)
+		XCTAssertEqual(9609.375, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownGigabytesToMegabits_1() throws {
 		let result = DataStorage.Gigabytes.toMegabits(0.0078)
 		XCTAssertEqual(62.4, result, accuracy: 0.01)
@@ -357,6 +1661,21 @@ final class GigabytesTests: XCTestCase {
 	func testConvertKnownGigabytesToMegabits_3() throws {
 		let result = DataStorage.Gigabytes.toMegabits(0.001234)
 		XCTAssertEqual(9.872, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToMebibits_1() throws {
+		let result = DataStorage.Gigabytes.toMebibits(0.009)
+		XCTAssertEqual(68.66451, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToMebibits_2() throws {
+		let result = DataStorage.Gigabytes.toMebibits(15.0)
+		XCTAssertEqual(114440.9179688, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToMebibits_3() throws {
+		let result = DataStorage.Gigabytes.toMebibits(5.08)
+		XCTAssertEqual(38757.32421875, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownGigabytesToGigabits_1() throws {
@@ -374,6 +1693,21 @@ final class GigabytesTests: XCTestCase {
 		XCTAssertEqual(0.08, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownGigabytesToGibibits_1() throws {
+		let result = DataStorage.Gigabytes.toGibibits(3.3)
+		XCTAssertEqual(24.58691596985, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToGibibits_2() throws {
+		let result = DataStorage.Gigabytes.toGibibits(5.08)
+		XCTAssertEqual(37.84894943237, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToGibibits_3() throws {
+		let result = DataStorage.Gigabytes.toGibibits(7.89)
+		XCTAssertEqual(58.78508090973, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownGigabytesToTerabits_1() throws {
 		let result = DataStorage.Gigabytes.toTerabits(70.0)
 		XCTAssertEqual(0.56, result, accuracy: 0.01)
@@ -387,6 +1721,66 @@ final class GigabytesTests: XCTestCase {
 	func testConvertKnownGigabytesToTerabits_3() throws {
 		let result = DataStorage.Gigabytes.toTerabits(768123.9)
 		XCTAssertEqual(6144.9912, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToTebibits_1() throws {
+		let result = DataStorage.Gigabytes.toTebibits(713.0)
+		XCTAssertEqual(5.187757778913, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToTebibits_2() throws {
+		let result = DataStorage.Gigabytes.toTebibits(909.0)
+		XCTAssertEqual(6.613845471293, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToTebibits_3() throws {
+		let result = DataStorage.Gigabytes.toTebibits(1200.0)
+		XCTAssertEqual(8.73114913702, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToPetabits_1() throws {
+		let result = DataStorage.Gigabytes.toPetabits(250000.0)
+		XCTAssertEqual(2.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToPetabits_2() throws {
+		let result = DataStorage.Gigabytes.toPetabits(366000.0)
+		XCTAssertEqual(2.928, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToPetabits_3() throws {
+		let result = DataStorage.Gigabytes.toPetabits(421950.0)
+		XCTAssertEqual(3.3756, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToPebibits_1() throws {
+		let result = DataStorage.Gigabytes.toPebibits(713000.0)
+		XCTAssertEqual(5.06616970597, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToPebibits_2() throws {
+		let result = DataStorage.Gigabytes.toPebibits(508000.0)
+		XCTAssertEqual(3.609557097661, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToPebibits_3() throws {
+		let result = DataStorage.Gigabytes.toPebibits(670000.0)
+		XCTAssertEqual(4.760636329593, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToBytes_1() throws {
+		let result = DataStorage.Gigabytes.toBytes(0.00012)
+		XCTAssertEqual(120000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToBytes_2() throws {
+		let result = DataStorage.Gigabytes.toBytes(0.000333)
+		XCTAssertEqual(333000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToBytes_3() throws {
+		let result = DataStorage.Gigabytes.toBytes(0.000508)
+		XCTAssertEqual(508000.0, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownGigabytesToKilobytes_1() throws {
@@ -404,6 +1798,21 @@ final class GigabytesTests: XCTestCase {
 		XCTAssertEqual(1230.0, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownGigabytesToKibibytes_1() throws {
+		let result = DataStorage.Gigabytes.toKibibytes(0.15)
+		XCTAssertEqual(146484.375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToKibibytes_2() throws {
+		let result = DataStorage.Gigabytes.toKibibytes(0.17)
+		XCTAssertEqual(166015.625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToKibibytes_3() throws {
+		let result = DataStorage.Gigabytes.toKibibytes(0.789)
+		XCTAssertEqual(770507.8125, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownGigabytesToMegabytes_1() throws {
 		let result = DataStorage.Gigabytes.toMegabytes(0.9)
 		XCTAssertEqual(900.0, result, accuracy: 0.01)
@@ -417,6 +1826,36 @@ final class GigabytesTests: XCTestCase {
 	func testConvertKnownGigabytesToMegabytes_3() throws {
 		let result = DataStorage.Gigabytes.toMegabytes(35.6)
 		XCTAssertEqual(35600.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToMebibytes_1() throws {
+		let result = DataStorage.Gigabytes.toMebibytes(2.5)
+		XCTAssertEqual(2384.185791016, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToMebibytes_2() throws {
+		let result = DataStorage.Gigabytes.toMebibytes(17.0)
+		XCTAssertEqual(16212.46337891, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToMebibytes_3() throws {
+		let result = DataStorage.Gigabytes.toMebibytes(8.1)
+		XCTAssertEqual(7724.761962891, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToGibibytes_1() throws {
+		let result = DataStorage.Gigabytes.toGibibytes(812.5)
+		XCTAssertEqual(756.6995918751, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToGibibytes_2() throws {
+		let result = DataStorage.Gigabytes.toGibibytes(55.55)
+		XCTAssertEqual(51.73496901989, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToGibibytes_3() throws {
+		let result = DataStorage.Gigabytes.toGibibytes(90.9)
+		XCTAssertEqual(84.65722203255, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownGigabytesToTerabytes_1() throws {
@@ -434,34 +1873,49 @@ final class GigabytesTests: XCTestCase {
 		XCTAssertEqual(900.1, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownGigabytesToKibibits_1() throws {
-		let result = DataStorage.Gigabytes.toKibibits(0.05)
-		XCTAssertEqual(390625.0, result, accuracy: 0.01)
+	func testConvertKnownGigabytesToTebibytes_1() throws {
+		let result = DataStorage.Gigabytes.toTebibytes(7000.0)
+		XCTAssertEqual(6.36646291241, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownGigabytesToKibibits_2() throws {
-		let result = DataStorage.Gigabytes.toKibibits(0.008)
-		XCTAssertEqual(62500.0, result, accuracy: 0.01)
+	func testConvertKnownGigabytesToTebibytes_2() throws {
+		let result = DataStorage.Gigabytes.toTebibytes(3330.0)
+		XCTAssertEqual(3.028617356904, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownGigabytesToKibibits_3() throws {
-		let result = DataStorage.Gigabytes.toKibibits(0.00123)
-		XCTAssertEqual(9609.375, result, accuracy: 0.01)
+	func testConvertKnownGigabytesToTebibytes_3() throws {
+		let result = DataStorage.Gigabytes.toTebibytes(4219.5)
+		XCTAssertEqual(3.837612894131, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownGigabytesToMebibits_1() throws {
-		let result = DataStorage.Gigabytes.toMebibits(0.009)
-		XCTAssertEqual(68.66451, result, accuracy: 0.01)
+	func testConvertKnownGigabytesToPetabytes_1() throws {
+		let result = DataStorage.Gigabytes.toPetabytes(3.3e+6)
+		XCTAssertEqual(3.3, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownGigabytesToMebibits_2() throws {
-		let result = DataStorage.Gigabytes.toMebibits(1.2)
-		XCTAssertEqual(9155.268, result, accuracy: 0.01)
+	func testConvertKnownGigabytesToPetabytes_2() throws {
+		let result = DataStorage.Gigabytes.toPetabytes(1.5e+6)
+		XCTAssertEqual(1.5, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownGigabytesToMebibits_3() throws {
-		let result = DataStorage.Gigabytes.toMebibits(19.2)
-		XCTAssertEqual(146484.288, result, accuracy: 0.01)
+	func testConvertKnownGigabytesToPetabytes_3() throws {
+		let result = DataStorage.Gigabytes.toPetabytes(1.7e+6)
+		XCTAssertEqual(1.7, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToPebibytes_1() throws {
+		let result = DataStorage.Gigabytes.toPebibytes(5.555e+6)
+		XCTAssertEqual(4.933831121434, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToPebibytes_2() throws {
+		let result = DataStorage.Gigabytes.toPebibytes(3.3e+6)
+		XCTAssertEqual(2.93098878501, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigabytesToPebibytes_3() throws {
+		let result = DataStorage.Gigabytes.toPebibytes(7.0e+6)
+		XCTAssertEqual(6.217248937901, result, accuracy: 0.01)
 	}
 
 }
@@ -512,6 +1966,21 @@ final class KibibitsTests: XCTestCase {
 		XCTAssertEqual(126.418879, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownKibibitsToMebibits_1() throws {
+		let result = DataStorage.Kibibits.toMebibits(454.4)
+		XCTAssertEqual(0.44375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsToMebibits_2() throws {
+		let result = DataStorage.Kibibits.toMebibits(90.1)
+		XCTAssertEqual(0.08798828, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsToMebibits_3() throws {
+		let result = DataStorage.Kibibits.toMebibits(2969.6)
+		XCTAssertEqual(2.9, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownKibibitsToGigabits_1() throws {
 		let result = DataStorage.Kibibits.toGigabits(123456.0)
 		XCTAssertEqual(0.126418944, result, accuracy: 0.01)
@@ -525,6 +1994,21 @@ final class KibibitsTests: XCTestCase {
 	func testConvertKnownKibibitsToGigabits_3() throws {
 		let result = DataStorage.Kibibits.toGigabits(1276876.0)
 		XCTAssertEqual(1.307521024, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsToGibibits_1() throws {
+		let result = DataStorage.Kibibits.toGibibits(900900.0)
+		XCTAssertEqual(0.859165192, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsToGibibits_2() throws {
+		let result = DataStorage.Kibibits.toGibibits(838861.0)
+		XCTAssertEqual(0.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsToGibibits_3() throws {
+		let result = DataStorage.Kibibits.toGibibits(1020304.0)
+		XCTAssertEqual(0.9730377197, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownKibibitsToTerabits_1() throws {
@@ -542,6 +2026,66 @@ final class KibibitsTests: XCTestCase {
 		XCTAssertEqual(0.01023999898, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownKibibitsToTebibits_1() throws {
+		let result = DataStorage.Kibibits.toTebibits(23456789.0)
+		XCTAssertEqual(0.021845837124, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsToTebibits_2() throws {
+		let result = DataStorage.Kibibits.toTebibits(9.6637e+7)
+		XCTAssertEqual(0.09, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsToTebibits_3() throws {
+		let result = DataStorage.Kibibits.toTebibits(123456789.0)
+		XCTAssertEqual(0.114978094585, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsToPetabits_1() throws {
+		let result = DataStorage.Kibibits.toPetabits(100200300400.0)
+		XCTAssertEqual(0.1026051076096, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsToPetabits_2() throws {
+		let result = DataStorage.Kibibits.toPetabits(9988776.0)
+		XCTAssertEqual(1.02285066e-5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsToPetabits_3() throws {
+		let result = DataStorage.Kibibits.toPetabits(986190828767.0)
+		XCTAssertEqual(1.00985940865741, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsToPebibits_1() throws {
+		let result = DataStorage.Kibibits.toPebibits(986190828767.0)
+		XCTAssertEqual(0.896935333700643, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsToPebibits_2() throws {
+		let result = DataStorage.Kibibits.toPebibits(50090010.0)
+		XCTAssertEqual(4.555659871e-5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsToPebibits_3() throws {
+		let result = DataStorage.Kibibits.toPebibits(123490087657.0)
+		XCTAssertEqual(0.112313580445516, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsToBytes_1() throws {
+		let result = DataStorage.Kibibits.toBytes(900.0)
+		XCTAssertEqual(115200.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsToBytes_2() throws {
+		let result = DataStorage.Kibibits.toBytes(8.9)
+		XCTAssertEqual(1139.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsToBytes_3() throws {
+		let result = DataStorage.Kibibits.toBytes(1.6)
+		XCTAssertEqual(204.8, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownKibibitsToKilobytes_1() throws {
 		let result = DataStorage.Kibibits.toKilobytes(919.0)
 		XCTAssertEqual(117.632, result, accuracy: 0.01)
@@ -555,6 +2099,21 @@ final class KibibitsTests: XCTestCase {
 	func testConvertKnownKibibitsToKilobytes_3() throws {
 		let result = DataStorage.Kibibits.toKilobytes(109.109)
 		XCTAssertEqual(13.965952, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsToKibibytes_1() throws {
+		let result = DataStorage.Kibibits.toKibibytes(90.12)
+		XCTAssertEqual(11.265, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsToKibibytes_2() throws {
+		let result = DataStorage.Kibibits.toKibibytes(45.6)
+		XCTAssertEqual(5.7, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsToKibibytes_3() throws {
+		let result = DataStorage.Kibibits.toKibibytes(900.0)
+		XCTAssertEqual(112.5, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownKibibitsToMegabytes_1() throws {
@@ -572,13 +2131,28 @@ final class KibibitsTests: XCTestCase {
 		XCTAssertEqual(15.802368, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownKibibitsToMebibytes_1() throws {
+		let result = DataStorage.Kibibits.toMebibytes(900.0)
+		XCTAssertEqual(0.109863, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsToMebibytes_2() throws {
+		let result = DataStorage.Kibibits.toMebibytes(500.9)
+		XCTAssertEqual(0.06114502, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsToMebibytes_3() throws {
+		let result = DataStorage.Kibibits.toMebibytes(8000.8)
+		XCTAssertEqual(0.976660156, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownKibibitsToGigabytes_1() throws {
 		let result = DataStorage.Kibibits.toGigabytes(12345678.0)
 		XCTAssertEqual(1.580347926, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownKibibitsToGigabytes_2() throws {
-		let result = DataStorage.Kibibits.toGigabytes(8e12)
+		let result = DataStorage.Kibibits.toGigabytes(8.0e12)
 		XCTAssertEqual(1024000.00, result, accuracy: 0.01)
 	}
 
@@ -587,13 +2161,28 @@ final class KibibitsTests: XCTestCase {
 		XCTAssertEqual(0.01536, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownKibibitsToGibibytes_1() throws {
+		let result = DataStorage.Kibibits.toGibibytes(900000.0)
+		XCTAssertEqual(0.107288361, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsToGibibytes_2() throws {
+		let result = DataStorage.Kibibits.toGibibytes(5.872e+6)
+		XCTAssertEqual(0.7, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsToGibibytes_3() throws {
+		let result = DataStorage.Kibibits.toGibibytes(1234567.0)
+		XCTAssertEqual(0.147171855, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownKibibitsToTerabytes_1() throws {
 		let result = DataStorage.Kibibits.toTerabytes(120000000.0)
 		XCTAssertEqual(0.01536, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownKibibitsToTerabytes_2() throws {
-		let result = DataStorage.Kibibits.toTerabytes(88e12)
+		let result = DataStorage.Kibibits.toTerabytes(88.0e12)
 		XCTAssertEqual(11264.0, result, accuracy: 0.01)
 	}
 
@@ -602,19 +2191,367 @@ final class KibibitsTests: XCTestCase {
 		XCTAssertEqual(0.001152, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownKibibitsToMebibits_1() throws {
-		let result = DataStorage.Kibibits.toMebibits(600.0)
-		XCTAssertEqual(0.5859375, result, accuracy: 0.01)
+	func testConvertKnownKibibitsToTebibytes_1() throws {
+		let result = DataStorage.Kibibits.toTebibytes(90000000.0)
+		XCTAssertEqual(0.010477378964, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownKibibitsToMebibits_2() throws {
-		let result = DataStorage.Kibibits.toMebibits(12345.0)
-		XCTAssertEqual(12.055664, result, accuracy: 0.01)
+	func testConvertKnownKibibitsToTebibytes_2() throws {
+		let result = DataStorage.Kibibits.toTebibytes(77309411.0)
+		XCTAssertEqual(0.009, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownKibibitsToMebibits_3() throws {
-		let result = DataStorage.Kibibits.toMebibits(101.0)
-		XCTAssertEqual(0.0986328, result, accuracy: 0.01)
+	func testConvertKnownKibibitsToTebibytes_3() throws {
+		let result = DataStorage.Kibibits.toTebibytes(123456.0)
+		XCTAssertEqual(1.437217e-5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsToPetabytes_1() throws {
+		let result = DataStorage.Kibibits.toPetabytes(900080007000.0)
+		XCTAssertEqual(0.115210240896, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsToPetabytes_2() throws {
+		let result = DataStorage.Kibibits.toPetabytes(90001000888.0)
+		XCTAssertEqual(0.011520128113664, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsToPetabytes_3() throws {
+		let result = DataStorage.Kibibits.toPetabytes(5.08e+13)
+		XCTAssertEqual(6.5024, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsToPebibytes_1() throws {
+		let result = DataStorage.Kibibits.toPebibytes(90001000888.0)
+		XCTAssertEqual(0.010231929182737, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsToPebibytes_2() throws {
+		let result = DataStorage.Kibibits.toPebibytes(7.036874e+9)
+		XCTAssertEqual(0.0008, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsToPebibytes_3() throws {
+		let result = DataStorage.Kibibits.toPebibytes(5679183278655678.0)
+		XCTAssertEqual(645.6483877918433336, result, accuracy: 0.01)
+	}
+
+}
+
+final class KibibytesTests: XCTestCase {
+	func testConvertKnownKibibytesToBits_1() throws {
+		let result = DataStorage.Kibibytes.toBits(12.0)
+		XCTAssertEqual(98304.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToBits_2() throws {
+		let result = DataStorage.Kibibytes.toBits(15.0)
+		XCTAssertEqual(122880.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToBits_3() throws {
+		let result = DataStorage.Kibibytes.toBits(1.1)
+		XCTAssertEqual(9011.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToKilobits_1() throws {
+		let result = DataStorage.Kibibytes.toKilobits(333.0)
+		XCTAssertEqual(2727.936, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToKilobits_2() throws {
+		let result = DataStorage.Kibibytes.toKilobits(36.6)
+		XCTAssertEqual(299.8272, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToKilobits_3() throws {
+		let result = DataStorage.Kibibytes.toKilobits(150.0)
+		XCTAssertEqual(1228.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToKibibits_1() throws {
+		let result = DataStorage.Kibibytes.toKibibits(12.0)
+		XCTAssertEqual(96.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToKibibits_2() throws {
+		let result = DataStorage.Kibibytes.toKibibits(8.1)
+		XCTAssertEqual(64.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToKibibits_3() throws {
+		let result = DataStorage.Kibibytes.toKibibits(150.0)
+		XCTAssertEqual(1200.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToMegabits_1() throws {
+		let result = DataStorage.Kibibytes.toMegabits(1100.0)
+		XCTAssertEqual(9.0112, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToMegabits_2() throws {
+		let result = DataStorage.Kibibytes.toMegabits(450.0)
+		XCTAssertEqual(3.6864, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToMegabits_3() throws {
+		let result = DataStorage.Kibibytes.toMegabits(640.0)
+		XCTAssertEqual(5.24288, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToMebibits_1() throws {
+		let result = DataStorage.Kibibytes.toMebibits(508.0)
+		XCTAssertEqual(3.96875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToMebibits_2() throws {
+		let result = DataStorage.Kibibytes.toMebibits(450.0)
+		XCTAssertEqual(3.515625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToMebibits_3() throws {
+		let result = DataStorage.Kibibytes.toMebibits(199.9)
+		XCTAssertEqual(1.56171875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToGigabits_1() throws {
+		let result = DataStorage.Kibibytes.toGigabits(150000.0)
+		XCTAssertEqual(1.2288, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToGigabits_2() throws {
+		let result = DataStorage.Kibibytes.toGigabits(250000.0)
+		XCTAssertEqual(2.048, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToGigabits_3() throws {
+		let result = DataStorage.Kibibytes.toGigabits(330000.0)
+		XCTAssertEqual(2.70336, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToGibibits_1() throws {
+		let result = DataStorage.Kibibytes.toGibibits(450000.0)
+		XCTAssertEqual(3.433227539063, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToGibibits_2() throws {
+		let result = DataStorage.Kibibytes.toGibibits(150000.0)
+		XCTAssertEqual(1.144409179688, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToGibibits_3() throws {
+		let result = DataStorage.Kibibytes.toGibibits(1.234e+6)
+		XCTAssertEqual(9.414672851563, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToTerabits_1() throws {
+		let result = DataStorage.Kibibytes.toTerabits(9.876e+8)
+		XCTAssertEqual(8.0904192, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToTerabits_2() throws {
+		let result = DataStorage.Kibibytes.toTerabits(3.33e+8)
+		XCTAssertEqual(2.727936, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToTerabits_3() throws {
+		let result = DataStorage.Kibibytes.toTerabits(3.3e+8)
+		XCTAssertEqual(2.70336, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToTebibits_1() throws {
+		let result = DataStorage.Kibibytes.toTebibits(1.7e+8)
+		XCTAssertEqual(1.266598701477, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToTebibits_2() throws {
+		let result = DataStorage.Kibibytes.toTebibits(6.7e+8)
+		XCTAssertEqual(4.991888999939, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToTebibits_3() throws {
+		let result = DataStorage.Kibibytes.toTebibits(1.234e+9)
+		XCTAssertEqual(9.194016456604, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToPetabits_1() throws {
+		let result = DataStorage.Kibibytes.toPetabits(421950000000.0)
+		XCTAssertEqual(3.4566144, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToPetabits_2() throws {
+		let result = DataStorage.Kibibytes.toPetabits(6.7e+11)
+		XCTAssertEqual(5.48864, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToPetabits_3() throws {
+		let result = DataStorage.Kibibytes.toPetabits(9.09e+11)
+		XCTAssertEqual(7.446528, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToPebibits_1() throws {
+		let result = DataStorage.Kibibytes.toPebibits(8.1e+11)
+		XCTAssertEqual(5.893525667489, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToPebibits_2() throws {
+		let result = DataStorage.Kibibytes.toPebibits(7.0e+11)
+		XCTAssertEqual(5.093170329928, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToPebibits_3() throws {
+		let result = DataStorage.Kibibytes.toPebibits(2.5e+11)
+		XCTAssertEqual(1.818989403546, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToBytes_1() throws {
+		let result = DataStorage.Kibibytes.toBytes(19.99)
+		XCTAssertEqual(20469.76, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToBytes_2() throws {
+		let result = DataStorage.Kibibytes.toBytes(12.0)
+		XCTAssertEqual(12288.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToBytes_3() throws {
+		let result = DataStorage.Kibibytes.toBytes(98.76)
+		XCTAssertEqual(101130.24, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToKilobytes_1() throws {
+		let result = DataStorage.Kibibytes.toKilobytes(7.0)
+		XCTAssertEqual(7.168, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToKilobytes_2() throws {
+		let result = DataStorage.Kibibytes.toKilobytes(64.0)
+		XCTAssertEqual(65.536, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToKilobytes_3() throws {
+		let result = DataStorage.Kibibytes.toKilobytes(333.0)
+		XCTAssertEqual(340.992, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToMegabytes_1() throws {
+		let result = DataStorage.Kibibytes.toMegabytes(5555.0)
+		XCTAssertEqual(5.68832, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToMegabytes_2() throws {
+		let result = DataStorage.Kibibytes.toMegabytes(4500.0)
+		XCTAssertEqual(4.608, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToMegabytes_3() throws {
+		let result = DataStorage.Kibibytes.toMegabytes(987.6)
+		XCTAssertEqual(1.0113024, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToMebibytes_1() throws {
+		let result = DataStorage.Kibibytes.toMebibytes(3300.0)
+		XCTAssertEqual(3.22265625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToMebibytes_2() throws {
+		let result = DataStorage.Kibibytes.toMebibytes(7000.0)
+		XCTAssertEqual(6.8359375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToMebibytes_3() throws {
+		let result = DataStorage.Kibibytes.toMebibytes(1700.0)
+		XCTAssertEqual(1.66015625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToGigabytes_1() throws {
+		let result = DataStorage.Kibibytes.toGigabytes(3.33e+6)
+		XCTAssertEqual(3.40992, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToGigabytes_2() throws {
+		let result = DataStorage.Kibibytes.toGigabytes(5.555e+6)
+		XCTAssertEqual(5.68832, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToGigabytes_3() throws {
+		let result = DataStorage.Kibibytes.toGigabytes(7.89e+6)
+		XCTAssertEqual(8.07936, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToGibibytes_1() throws {
+		let result = DataStorage.Kibibytes.toGibibytes(7.0e+6)
+		XCTAssertEqual(6.675720214844, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToGibibytes_2() throws {
+		let result = DataStorage.Kibibytes.toGibibytes(9.09e+6)
+		XCTAssertEqual(8.668899536133, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToGibibytes_3() throws {
+		let result = DataStorage.Kibibytes.toGibibytes(4219500.0)
+		XCTAssertEqual(4.024028778076, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToTerabytes_1() throws {
+		let result = DataStorage.Kibibytes.toTerabytes(1.7e+9)
+		XCTAssertEqual(1.7408, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToTerabytes_2() throws {
+		let result = DataStorage.Kibibytes.toTerabytes(9.876e+8)
+		XCTAssertEqual(1.0113024, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToTerabytes_3() throws {
+		let result = DataStorage.Kibibytes.toTerabytes(1.234e+9)
+		XCTAssertEqual(1.263616, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToTebibytes_1() throws {
+		let result = DataStorage.Kibibytes.toTebibytes(6.4e+9)
+		XCTAssertEqual(5.960464477539, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToTebibytes_2() throws {
+		let result = DataStorage.Kibibytes.toTebibytes(4219500000.0)
+		XCTAssertEqual(3.92971560359, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToTebibytes_3() throws {
+		let result = DataStorage.Kibibytes.toTebibytes(3.33e+9)
+		XCTAssertEqual(3.10130417347, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToPetabytes_1() throws {
+		let result = DataStorage.Kibibytes.toPetabytes(5.08e+12)
+		XCTAssertEqual(5.20192, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToPetabytes_2() throws {
+		let result = DataStorage.Kibibytes.toPetabytes(2.5e+12)
+		XCTAssertEqual(2.56, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToPetabytes_3() throws {
+		let result = DataStorage.Kibibytes.toPetabytes(1.5e+12)
+		XCTAssertEqual(1.536, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToPebibytes_1() throws {
+		let result = DataStorage.Kibibytes.toPebibytes(9.09e+12)
+		XCTAssertEqual(8.267306839116, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToPebibytes_2() throws {
+		let result = DataStorage.Kibibytes.toPebibytes(3.3e+12)
+		XCTAssertEqual(3.001332515851, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesToPebibytes_3() throws {
+		let result = DataStorage.Kibibytes.toPebibytes(7.0e+12)
+		XCTAssertEqual(6.36646291241, result, accuracy: 0.01)
 	}
 
 }
@@ -635,6 +2572,21 @@ final class KilobitsTests: XCTestCase {
 		XCTAssertEqual(1234.5, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownKilobitsToKibibits_1() throws {
+		let result = DataStorage.Kilobits.toKibibits(6.0)
+		XCTAssertEqual(5.85938, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobitsToKibibits_2() throws {
+		let result = DataStorage.Kilobits.toKibibits(0.9)
+		XCTAssertEqual(0.878906, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobitsToKibibits_3() throws {
+		let result = DataStorage.Kilobits.toKibibits(1.23)
+		XCTAssertEqual(1.201172, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownKilobitsToMegabits_1() throws {
 		let result = DataStorage.Kilobits.toMegabits(900.0)
 		XCTAssertEqual(0.9, result, accuracy: 0.01)
@@ -648,6 +2600,21 @@ final class KilobitsTests: XCTestCase {
 	func testConvertKnownKilobitsToMegabits_3() throws {
 		let result = DataStorage.Kilobits.toMegabits(9988.0)
 		XCTAssertEqual(9.988, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobitsToMebibits_1() throws {
+		let result = DataStorage.Kilobits.toMebibits(1234.0)
+		XCTAssertEqual(1.176834, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobitsToMebibits_2() throws {
+		let result = DataStorage.Kilobits.toMebibits(943.718)
+		XCTAssertEqual(0.9, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobitsToMebibits_3() throws {
+		let result = DataStorage.Kilobits.toMebibits(80.0)
+		XCTAssertEqual(0.0762939, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownKilobitsToGigabits_1() throws {
@@ -665,6 +2632,21 @@ final class KilobitsTests: XCTestCase {
 		XCTAssertEqual(191.987578, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownKilobitsToGibibits_1() throws {
+		let result = DataStorage.Kilobits.toGibibits(128849.0)
+		XCTAssertEqual(0.12, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobitsToGibibits_2() throws {
+		let result = DataStorage.Kilobits.toGibibits(800900.0)
+		XCTAssertEqual(0.74589625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobitsToGibibits_3() throws {
+		let result = DataStorage.Kilobits.toGibibits(837.5186227)
+		XCTAssertEqual(0.00078, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownKilobitsToTerabits_1() throws {
 		let result = DataStorage.Kilobits.toTerabits(191987578.0)
 		XCTAssertEqual(0.191987578, result, accuracy: 0.01)
@@ -678,6 +2660,66 @@ final class KilobitsTests: XCTestCase {
 	func testConvertKnownKilobitsToTerabits_3() throws {
 		let result = DataStorage.Kilobits.toTerabits(123456789.0)
 		XCTAssertEqual(0.123456789, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobitsToTebibits_1() throws {
+		let result = DataStorage.Kilobits.toTebibits(989560.465)
+		XCTAssertEqual(0.0009, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobitsToTebibits_2() throws {
+		let result = DataStorage.Kilobits.toTebibits(123456789.123)
+		XCTAssertEqual(0.1122832956052662, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobitsToTebibits_3() throws {
+		let result = DataStorage.Kilobits.toTebibits(135679735.0)
+		XCTAssertEqual(0.1234, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobitsToPetabits_1() throws {
+		let result = DataStorage.Kilobits.toPetabits(900800700600.0)
+		XCTAssertEqual(0.9008007006, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobitsToPetabits_2() throws {
+		let result = DataStorage.Kilobits.toPetabits(12345678900.0)
+		XCTAssertEqual(0.0123456789, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobitsToPetabits_3() throws {
+		let result = DataStorage.Kilobits.toPetabits(90000000.0)
+		XCTAssertEqual(0.00009, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobitsToPebibits_1() throws {
+		let result = DataStorage.Kilobits.toPebibits(900900900900.0)
+		XCTAssertEqual(0.800160738467784, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobitsToPebibits_2() throws {
+		let result = DataStorage.Kilobits.toPebibits(100000999001.0)
+		XCTAssertEqual(0.0888187292611423, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobitsToPebibits_3() throws {
+		let result = DataStorage.Kilobits.toPebibits(50090060.0)
+		XCTAssertEqual(4.448891033e-5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobitsToBytes_1() throws {
+		let result = DataStorage.Kilobits.toBytes(8.0)
+		XCTAssertEqual(1000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobitsToBytes_2() throws {
+		let result = DataStorage.Kilobits.toBytes(0.9)
+		XCTAssertEqual(112.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobitsToBytes_3() throws {
+		let result = DataStorage.Kilobits.toBytes(77.9)
+		XCTAssertEqual(9737.5, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownKilobitsToKilobytes_1() throws {
@@ -695,6 +2737,21 @@ final class KilobitsTests: XCTestCase {
 		XCTAssertEqual(1000.88625, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownKilobitsToKibibytes_1() throws {
+		let result = DataStorage.Kilobits.toKibibytes(100.0)
+		XCTAssertEqual(12.207, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobitsToKibibytes_2() throws {
+		let result = DataStorage.Kilobits.toKibibytes(1.2)
+		XCTAssertEqual(0.146484, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobitsToKibibytes_3() throws {
+		let result = DataStorage.Kilobits.toKibibytes(7.3728)
+		XCTAssertEqual(0.9, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownKilobitsToMegabytes_1() throws {
 		let result = DataStorage.Kilobits.toMegabytes(123456.0)
 		XCTAssertEqual(15.432, result, accuracy: 0.01)
@@ -708,6 +2765,21 @@ final class KilobitsTests: XCTestCase {
 	func testConvertKnownKilobitsToMegabytes_3() throws {
 		let result = DataStorage.Kilobits.toMegabytes(10090.0)
 		XCTAssertEqual(1.26125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobitsToMebibytes_1() throws {
+		let result = DataStorage.Kilobits.toMebibytes(600.6)
+		XCTAssertEqual(0.071597099, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobitsToMebibytes_2() throws {
+		let result = DataStorage.Kilobits.toMebibytes(6710.89)
+		XCTAssertEqual(0.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobitsToMebibytes_3() throws {
+		let result = DataStorage.Kilobits.toMebibytes(24327.0)
+		XCTAssertEqual(2.9, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownKilobitsToGigabytes_1() throws {
@@ -725,6 +2797,21 @@ final class KilobitsTests: XCTestCase {
 		XCTAssertEqual(9.772371375, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownKilobitsToGibibytes_1() throws {
+		let result = DataStorage.Kilobits.toGibibytes(24326.0)
+		XCTAssertEqual(0.00283191910, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobitsToGibibytes_2() throws {
+		let result = DataStorage.Kilobits.toGibibytes(687194.8)
+		XCTAssertEqual(0.08, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobitsToGibibytes_3() throws {
+		let result = DataStorage.Kilobits.toGibibytes(60009.0)
+		XCTAssertEqual(0.006985967, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownKilobitsToTerabytes_1() throws {
 		let result = DataStorage.Kilobits.toTerabytes(1234567891.0)
 		XCTAssertEqual(0.154320986375, result, accuracy: 0.01)
@@ -740,34 +2827,49 @@ final class KilobitsTests: XCTestCase {
 		XCTAssertEqual(10.57729551775, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownKilobitsToKibibits_1() throws {
-		let result = DataStorage.Kilobits.toKibibits(89.1)
-		XCTAssertEqual(87.01172, result, accuracy: 0.01)
+	func testConvertKnownKilobitsToTebibytes_1() throws {
+		let result = DataStorage.Kilobits.toTebibytes(79164837.0)
+		XCTAssertEqual(0.009, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownKilobitsToKibibits_2() throws {
-		let result = DataStorage.Kilobits.toKibibits(7.1)
-		XCTAssertEqual(6.93359, result, accuracy: 0.01)
+	func testConvertKnownKilobitsToTebibytes_2() throws {
+		let result = DataStorage.Kilobits.toTebibytes(900000000.0)
+		XCTAssertEqual(0.102318153949, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownKilobitsToKibibits_3() throws {
-		let result = DataStorage.Kilobits.toKibibits(438.0)
-		XCTAssertEqual(427.734, result, accuracy: 0.01)
+	func testConvertKnownKilobitsToTebibytes_3() throws {
+		let result = DataStorage.Kilobits.toTebibytes(8796093.0)
+		XCTAssertEqual(0.001, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownKilobitsToMebibits_1() throws {
-		let result = DataStorage.Kilobits.toMebibits(77790.0)
-		XCTAssertEqual(74.186325, result, accuracy: 0.01)
+	func testConvertKnownKilobitsToPetabytes_1() throws {
+		let result = DataStorage.Kilobits.toPetabytes(100900700800.0)
+		XCTAssertEqual(0.0126125876, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownKilobitsToMebibits_2() throws {
-		let result = DataStorage.Kilobits.toMebibits(123456.0)
-		XCTAssertEqual(117.736816, result, accuracy: 0.01)
+	func testConvertKnownKilobitsToPetabytes_2() throws {
+		let result = DataStorage.Kilobits.toPetabytes(7920000000.0)
+		XCTAssertEqual(0.00099, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownKilobitsToMebibits_3() throws {
-		let result = DataStorage.Kilobits.toMebibits(23972.0)
-		XCTAssertEqual(22.861481, result, accuracy: 0.01)
+	func testConvertKnownKilobitsToPetabytes_3() throws {
+		let result = DataStorage.Kilobits.toPetabytes(112233445566.0)
+		XCTAssertEqual(0.01402918069575, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobitsToPebibytes_1() throws {
+		let result = DataStorage.Kilobits.toPebibytes(7.0e+13)
+		XCTAssertEqual(7.771561172376, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobitsToPebibytes_2() throws {
+		let result = DataStorage.Kilobits.toPebibytes(1.999e+13)
+		XCTAssertEqual(2.219335826226, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobitsToPebibytes_3() throws {
+		let result = DataStorage.Kilobits.toPebibytes(2.5e+13)
+		XCTAssertEqual(2.775557561563, result, accuracy: 0.01)
 	}
 
 }
@@ -803,6 +2905,21 @@ final class KilobytesTests: XCTestCase {
 		XCTAssertEqual(704.8, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownKilobytesToKibibits_1() throws {
+		let result = DataStorage.Kilobytes.toKibibits(0.009)
+		XCTAssertEqual(0.0703125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobytesToKibibits_2() throws {
+		let result = DataStorage.Kilobytes.toKibibits(6.0e+3)
+		XCTAssertEqual(46875.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobytesToKibibits_3() throws {
+		let result = DataStorage.Kilobytes.toKibibits(1.23)
+		XCTAssertEqual(9.609375, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownKilobytesToMegabits_1() throws {
 		let result = DataStorage.Kilobytes.toMegabits(88.1)
 		XCTAssertEqual(0.7048, result, accuracy: 0.01)
@@ -816,6 +2933,21 @@ final class KilobytesTests: XCTestCase {
 	func testConvertKnownKilobytesToMegabits_3() throws {
 		let result = DataStorage.Kilobytes.toMegabits(12.8)
 		XCTAssertEqual(0.1024, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobytesToMebibits_1() throws {
+		let result = DataStorage.Kilobytes.toMebibits(70.0)
+		XCTAssertEqual(0.534058, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobytesToMebibits_2() throws {
+		let result = DataStorage.Kilobytes.toMebibits(9.0)
+		XCTAssertEqual(0.0686646, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobytesToMebibits_3() throws {
+		let result = DataStorage.Kilobytes.toMebibits(10022.0)
+		XCTAssertEqual(76.461792, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownKilobytesToGigabits_1() throws {
@@ -833,6 +2965,21 @@ final class KilobytesTests: XCTestCase {
 		XCTAssertEqual(2.170232, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownKilobytesToGibibits_1() throws {
+		let result = DataStorage.Kilobytes.toGibibits(812500.0)
+		XCTAssertEqual(6.053596735001, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobytesToGibibits_2() throws {
+		let result = DataStorage.Kilobytes.toGibibits(987600.0)
+		XCTAssertEqual(7.358193397522, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobytesToGibibits_3() throws {
+		let result = DataStorage.Kilobytes.toGibibits(250000.0)
+		XCTAssertEqual(1.862645149231, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownKilobytesToTerabits_1() throws {
 		let result = DataStorage.Kilobytes.toTerabits(9009000.0)
 		XCTAssertEqual(0.072072, result, accuracy: 0.01)
@@ -846,6 +2993,81 @@ final class KilobytesTests: XCTestCase {
 	func testConvertKnownKilobytesToTerabits_3() throws {
 		let result = DataStorage.Kilobytes.toTerabits(100100100900.0)
 		XCTAssertEqual(800.8008072, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobytesToTebibits_1() throws {
+		let result = DataStorage.Kilobytes.toTebibits(9.876e+8)
+		XCTAssertEqual(7.185735739768, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobytesToTebibits_2() throws {
+		let result = DataStorage.Kilobytes.toTebibits(7.13e+8)
+		XCTAssertEqual(5.187757778913, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobytesToTebibits_3() throws {
+		let result = DataStorage.Kilobytes.toTebibits(1.2e+9)
+		XCTAssertEqual(8.73114913702, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobytesToPetabits_1() throws {
+		let result = DataStorage.Kilobytes.toPetabits(2.5e+11)
+		XCTAssertEqual(2.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobytesToPetabits_2() throws {
+		let result = DataStorage.Kilobytes.toPetabits(3.33e+11)
+		XCTAssertEqual(2.664, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobytesToPetabits_3() throws {
+		let result = DataStorage.Kilobytes.toPetabits(8.1e+11)
+		XCTAssertEqual(6.48, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobytesToPebibits_1() throws {
+		let result = DataStorage.Kilobytes.toPebibits(9.09e+11)
+		XCTAssertEqual(6.458833468059, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobytesToPebibits_2() throws {
+		let result = DataStorage.Kilobytes.toPebibits(3.66e+11)
+		XCTAssertEqual(2.600586412882, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobytesToPebibits_3() throws {
+		let result = DataStorage.Kilobytes.toPebibits(9.876e+11)
+		XCTAssertEqual(7.017320058367, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobytesToBytes_1() throws {
+		let result = DataStorage.Kilobytes.toBytes(64.0)
+		XCTAssertEqual(64000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobytesToBytes_2() throws {
+		let result = DataStorage.Kilobytes.toBytes(812.5)
+		XCTAssertEqual(812500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobytesToBytes_3() throws {
+		let result = DataStorage.Kilobytes.toBytes(36.6)
+		XCTAssertEqual(36600.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobytesToKibibytes_1() throws {
+		let result = DataStorage.Kilobytes.toKibibytes(71.3)
+		XCTAssertEqual(69.62890625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobytesToKibibytes_2() throws {
+		let result = DataStorage.Kilobytes.toKibibytes(123.4)
+		XCTAssertEqual(120.5078125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobytesToKibibytes_3() throws {
+		let result = DataStorage.Kilobytes.toKibibytes(8.1)
+		XCTAssertEqual(7.91015625, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownKilobytesToMegabytes_1() throws {
@@ -863,6 +3085,21 @@ final class KilobytesTests: XCTestCase {
 		XCTAssertEqual(0.619, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownKilobytesToMebibytes_1() throws {
+		let result = DataStorage.Kilobytes.toMebibytes(1100.0)
+		XCTAssertEqual(1.049041748047, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobytesToMebibytes_2() throws {
+		let result = DataStorage.Kilobytes.toMebibytes(3660.0)
+		XCTAssertEqual(3.490447998047, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobytesToMebibytes_3() throws {
+		let result = DataStorage.Kilobytes.toMebibytes(1700.0)
+		XCTAssertEqual(1.621246337891, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownKilobytesToGigabytes_1() throws {
 		let result = DataStorage.Kilobytes.toGigabytes(900800.0)
 		XCTAssertEqual(0.9008, result, accuracy: 0.01)
@@ -878,9 +3115,24 @@ final class KilobytesTests: XCTestCase {
 		XCTAssertEqual(7900.0, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownKilobytesToGibibytes_1() throws {
+		let result = DataStorage.Kilobytes.toGibibytes(6.7e+6)
+		XCTAssertEqual(6.239861249924, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobytesToGibibytes_2() throws {
+		let result = DataStorage.Kilobytes.toGibibytes(3.33e+6)
+		XCTAssertEqual(3.10130417347, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobytesToGibibytes_3() throws {
+		let result = DataStorage.Kilobytes.toGibibytes(5.08e+6)
+		XCTAssertEqual(4.731118679047, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownKilobytesToTerabytes_1() throws {
 		let result = DataStorage.Kilobytes.toTerabytes(0.9)
-		XCTAssertEqual(9e-10, result, accuracy: 0.01)
+		XCTAssertEqual(9.0e-10, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownKilobytesToTerabytes_2() throws {
@@ -890,37 +3142,52 @@ final class KilobytesTests: XCTestCase {
 
 	func testConvertKnownKilobytesToTerabytes_3() throws {
 		let result = DataStorage.Kilobytes.toTerabytes(7.0)
-		XCTAssertEqual(7e-9, result, accuracy: 0.01)
+		XCTAssertEqual(7.0e-9, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownKilobytesToKibibits_1() throws {
-		let result = DataStorage.Kilobytes.toKibibits(0.009)
-		XCTAssertEqual(0.0703125, result, accuracy: 0.01)
+	func testConvertKnownKilobytesToTebibytes_1() throws {
+		let result = DataStorage.Kilobytes.toTebibytes(3.33e+9)
+		XCTAssertEqual(3.028617356904, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownKilobytesToKibibits_2() throws {
-		let result = DataStorage.Kilobytes.toKibibits(6e+3)
-		XCTAssertEqual(46875.0, result, accuracy: 0.01)
+	func testConvertKnownKilobytesToTebibytes_2() throws {
+		let result = DataStorage.Kilobytes.toTebibytes(4.5e+9)
+		XCTAssertEqual(4.092726157978, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownKilobytesToKibibits_3() throws {
-		let result = DataStorage.Kilobytes.toKibibits(1.23)
-		XCTAssertEqual(9.609375, result, accuracy: 0.01)
+	func testConvertKnownKilobytesToTebibytes_3() throws {
+		let result = DataStorage.Kilobytes.toTebibytes(1.2e+9)
+		XCTAssertEqual(1.091393642128, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownKilobytesToMebibits_1() throws {
-		let result = DataStorage.Kilobytes.toMebibits(70.0)
-		XCTAssertEqual(0.534058, result, accuracy: 0.01)
+	func testConvertKnownKilobytesToPetabytes_1() throws {
+		let result = DataStorage.Kilobytes.toPetabytes(8.1e+12)
+		XCTAssertEqual(8.1, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownKilobytesToMebibits_2() throws {
-		let result = DataStorage.Kilobytes.toMebibits(9.0)
-		XCTAssertEqual(0.0686646, result, accuracy: 0.01)
+	func testConvertKnownKilobytesToPetabytes_2() throws {
+		let result = DataStorage.Kilobytes.toPetabytes(2.5e+12)
+		XCTAssertEqual(2.5, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownKilobytesToMebibits_3() throws {
-		let result = DataStorage.Kilobytes.toMebibits(10022.0)
-		XCTAssertEqual(76.461792, result, accuracy: 0.01)
+	func testConvertKnownKilobytesToPetabytes_3() throws {
+		let result = DataStorage.Kilobytes.toPetabytes(8.125e+12)
+		XCTAssertEqual(8.125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobytesToPebibytes_1() throws {
+		let result = DataStorage.Kilobytes.toPebibytes(1.234e+12)
+		XCTAssertEqual(1.09601216991, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobytesToPebibytes_2() throws {
+		let result = DataStorage.Kilobytes.toPebibytes(5.08e+12)
+		XCTAssertEqual(4.511946372077, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilobytesToPebibytes_3() throws {
+		let result = DataStorage.Kilobytes.toPebibytes(8.1e+12)
+		XCTAssertEqual(7.194245199571, result, accuracy: 0.01)
 	}
 
 }
@@ -956,6 +3223,21 @@ final class MebibitsTests: XCTestCase {
 		XCTAssertEqual(241.1725, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownMebibitsToKibibits_1() throws {
+		let result = DataStorage.Mebibits.toKibibits(0.9)
+		XCTAssertEqual(921.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsToKibibits_2() throws {
+		let result = DataStorage.Mebibits.toKibibits(67.1)
+		XCTAssertEqual(68710.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsToKibibits_3() throws {
+		let result = DataStorage.Mebibits.toKibibits(7.625977)
+		XCTAssertEqual(7809.0, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownMebibitsToMegabits_1() throws {
 		let result = DataStorage.Mebibits.toMegabits(0.9)
 		XCTAssertEqual(0.943718, result, accuracy: 0.01)
@@ -986,6 +3268,21 @@ final class MebibitsTests: XCTestCase {
 		XCTAssertEqual(1.0484711, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownMebibitsToGibibits_1() throws {
+		let result = DataStorage.Mebibits.toGibibits(7270.4)
+		XCTAssertEqual(7.1, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsToGibibits_2() throws {
+		let result = DataStorage.Mebibits.toGibibits(800.0)
+		XCTAssertEqual(0.78125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsToGibibits_3() throws {
+		let result = DataStorage.Mebibits.toGibibits(9318.4)
+		XCTAssertEqual(9.1, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownMebibitsToTerabits_1() throws {
 		let result = DataStorage.Mebibits.toTerabits(100009.0)
 		XCTAssertEqual(0.104867037, result, accuracy: 0.01)
@@ -999,6 +3296,66 @@ final class MebibitsTests: XCTestCase {
 	func testConvertKnownMebibitsToTerabits_3() throws {
 		let result = DataStorage.Mebibits.toTerabits(1000900.0)
 		XCTAssertEqual(1.049519718, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsToTebibits_1() throws {
+		let result = DataStorage.Mebibits.toTebibits(943718.0)
+		XCTAssertEqual(0.9, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsToTebibits_2() throws {
+		let result = DataStorage.Mebibits.toTebibits(900100.0)
+		XCTAssertEqual(0.858402252, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsToTebibits_3() throws {
+		let result = DataStorage.Mebibits.toTebibits(1234567.0)
+		XCTAssertEqual(1.17737484, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsToPetabits_1() throws {
+		let result = DataStorage.Mebibits.toPetabits(900100900.0)
+		XCTAssertEqual(0.943824201318, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsToPetabits_2() throws {
+		let result = DataStorage.Mebibits.toPetabits(8583068.8)
+		XCTAssertEqual(0.009, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsToPetabits_3() throws {
+		let result = DataStorage.Mebibits.toPetabits(5.555e+9)
+		XCTAssertEqual(5.82483968, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsToPebibits_1() throws {
+		let result = DataStorage.Mebibits.toPebibits(900100900.0)
+		XCTAssertEqual(0.838284287602, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsToPebibits_2() throws {
+		let result = DataStorage.Mebibits.toPebibits(8589934.6)
+		XCTAssertEqual(0.008, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsToPebibits_3() throws {
+		let result = DataStorage.Mebibits.toPebibits(98765432.0)
+		XCTAssertEqual(0.091982476413, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsToBytes_1() throws {
+		let result = DataStorage.Mebibits.toBytes(6.87332153)
+		XCTAssertEqual(900900.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsToBytes_2() throws {
+		let result = DataStorage.Mebibits.toBytes(5.08)
+		XCTAssertEqual(665845.76, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsToBytes_3() throws {
+		let result = DataStorage.Mebibits.toBytes(0.9876)
+		XCTAssertEqual(129446.7072, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownMebibitsToKilobytes_1() throws {
@@ -1016,6 +3373,21 @@ final class MebibitsTests: XCTestCase {
 		XCTAssertEqual(11548.754, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownMebibitsToKibibytes_1() throws {
+		let result = DataStorage.Mebibits.toKibibytes(1.2)
+		XCTAssertEqual(153.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsToKibibytes_2() throws {
+		let result = DataStorage.Mebibits.toKibibytes(0.8)
+		XCTAssertEqual(102.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsToKibibytes_3() throws {
+		let result = DataStorage.Mebibits.toKibibytes(109.0)
+		XCTAssertEqual(13952.0, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownMebibitsToMegabytes_1() throws {
 		let result = DataStorage.Mebibits.toMegabytes(109.0)
 		XCTAssertEqual(14.2868, result, accuracy: 0.01)
@@ -1029,6 +3401,21 @@ final class MebibitsTests: XCTestCase {
 	func testConvertKnownMebibitsToMegabytes_3() throws {
 		let result = DataStorage.Mebibits.toMegabytes(45678.0)
 		XCTAssertEqual(5987.1068, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsToMebibytes_1() throws {
+		let result = DataStorage.Mebibits.toMebibytes(109.0)
+		XCTAssertEqual(13.625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsToMebibytes_2() throws {
+		let result = DataStorage.Mebibits.toMebibytes(8001.0)
+		XCTAssertEqual(1000.125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsToMebibytes_3() throws {
+		let result = DataStorage.Mebibits.toMebibytes(123.456)
+		XCTAssertEqual(15.432, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownMebibitsToGigabytes_1() throws {
@@ -1046,6 +3433,21 @@ final class MebibitsTests: XCTestCase {
 		XCTAssertEqual(0.132251727, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownMebibitsToGibibytes_1() throws {
+		let result = DataStorage.Mebibits.toGibibytes(9000.0)
+		XCTAssertEqual(1.098633, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsToGibibytes_2() throws {
+		let result = DataStorage.Mebibits.toGibibytes(49152.0)
+		XCTAssertEqual(6.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsToGibibytes_3() throws {
+		let result = DataStorage.Mebibits.toGibibytes(80123.0)
+		XCTAssertEqual(9.7806396, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownMebibitsToTerabytes_1() throws {
 		let result = DataStorage.Mebibits.toTerabytes(1000009.0)
 		XCTAssertEqual(0.1310731796, result, accuracy: 0.01)
@@ -1061,19 +3463,367 @@ final class MebibitsTests: XCTestCase {
 		XCTAssertEqual(681574.4, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownMebibitsToKibibits_1() throws {
-		let result = DataStorage.Mebibits.toKibibits(5.0)
-		XCTAssertEqual(5120.0, result, accuracy: 0.01)
+	func testConvertKnownMebibitsToTebibytes_1() throws {
+		let result = DataStorage.Mebibits.toTebibytes(754974.7)
+		XCTAssertEqual(0.09, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownMebibitsToKibibits_2() throws {
-		let result = DataStorage.Mebibits.toKibibits(1234.56)
-		XCTAssertEqual(1264189.44, result, accuracy: 0.01)
+	func testConvertKnownMebibitsToTebibytes_2() throws {
+		let result = DataStorage.Mebibits.toTebibytes(910839.1)
+		XCTAssertEqual(0.10858048201, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownMebibitsToKibibits_3() throws {
-		let result = DataStorage.Mebibits.toKibibits(505.0)
-		XCTAssertEqual(517120.0, result, accuracy: 0.01)
+	func testConvertKnownMebibitsToTebibytes_3() throws {
+		let result = DataStorage.Mebibits.toTebibytes(11223344.0)
+		XCTAssertEqual(1.3379268646, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsToPetabytes_1() throws {
+		let result = DataStorage.Mebibits.toPetabytes(68664551.0)
+		XCTAssertEqual(0.009, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsToPetabytes_2() throws {
+		let result = DataStorage.Mebibits.toPetabytes(12345678.9)
+		XCTAssertEqual(0.001618172824781, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsToPetabytes_3() throws {
+		let result = DataStorage.Mebibits.toPetabytes(7.6294e+7)
+		XCTAssertEqual(0.01, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsToPebibytes_1() throws {
+		let result = DataStorage.Mebibits.toPebibytes(1009009987.0)
+		XCTAssertEqual(0.1174642223632, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsToPebibytes_2() throws {
+		let result = DataStorage.Mebibits.toPebibytes(999888777.0)
+		XCTAssertEqual(0.116402373766, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsToPebibytes_3() throws {
+		let result = DataStorage.Mebibits.toPebibytes(1.718e+9)
+		XCTAssertEqual(0.2, result, accuracy: 0.01)
+	}
+
+}
+
+final class MebibytesTests: XCTestCase {
+	func testConvertKnownMebibytesToBits_1() throws {
+		let result = DataStorage.Mebibytes.toBits(0.033)
+		XCTAssertEqual(276824.064, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToBits_2() throws {
+		let result = DataStorage.Mebibytes.toBits(0.0909)
+		XCTAssertEqual(762524.4672, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToBits_3() throws {
+		let result = DataStorage.Mebibytes.toBits(0.09876)
+		XCTAssertEqual(828458.92608, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToKilobits_1() throws {
+		let result = DataStorage.Mebibytes.toKilobits(55.55)
+		XCTAssertEqual(465987.1744, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToKilobits_2() throws {
+		let result = DataStorage.Mebibytes.toKilobits(12.34)
+		XCTAssertEqual(103515.42272, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToKilobits_3() throws {
+		let result = DataStorage.Mebibytes.toKilobits(71.3)
+		XCTAssertEqual(598107.7504, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToKibibits_1() throws {
+		let result = DataStorage.Mebibytes.toKibibits(90.9)
+		XCTAssertEqual(744652.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToKibibits_2() throws {
+		let result = DataStorage.Mebibytes.toKibibits(55.55)
+		XCTAssertEqual(455065.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToKibibits_3() throws {
+		let result = DataStorage.Mebibytes.toKibibits(19.99)
+		XCTAssertEqual(163758.08, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToMegabits_1() throws {
+		let result = DataStorage.Mebibytes.toMegabits(8.1)
+		XCTAssertEqual(67.9477248, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToMegabits_2() throws {
+		let result = DataStorage.Mebibytes.toMegabits(90.9)
+		XCTAssertEqual(762.5244672, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToMegabits_3() throws {
+		let result = DataStorage.Mebibytes.toMegabits(98.76)
+		XCTAssertEqual(828.45892608, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToMebibits_1() throws {
+		let result = DataStorage.Mebibytes.toMebibits(98.76)
+		XCTAssertEqual(790.08, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToMebibits_2() throws {
+		let result = DataStorage.Mebibytes.toMebibits(7.89)
+		XCTAssertEqual(63.12, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToMebibits_3() throws {
+		let result = DataStorage.Mebibytes.toMebibits(71.3)
+		XCTAssertEqual(570.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToGigabits_1() throws {
+		let result = DataStorage.Mebibytes.toGigabits(150.0)
+		XCTAssertEqual(1.2582912, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToGigabits_2() throws {
+		let result = DataStorage.Mebibytes.toGigabits(909.0)
+		XCTAssertEqual(7.625244672, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToGigabits_3() throws {
+		let result = DataStorage.Mebibytes.toGigabits(700.0)
+		XCTAssertEqual(5.8720256, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToGibibits_1() throws {
+		let result = DataStorage.Mebibytes.toGibibits(670.0)
+		XCTAssertEqual(5.234375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToGibibits_2() throws {
+		let result = DataStorage.Mebibytes.toGibibits(700.0)
+		XCTAssertEqual(5.46875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToGibibits_3() throws {
+		let result = DataStorage.Mebibytes.toGibibits(199.9)
+		XCTAssertEqual(1.56171875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToTerabits_1() throws {
+		let result = DataStorage.Mebibytes.toTerabits(555500.0)
+		XCTAssertEqual(4.659871744, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToTerabits_2() throws {
+		let result = DataStorage.Mebibytes.toTerabits(508000.0)
+		XCTAssertEqual(4.261412864, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToTerabits_3() throws {
+		let result = DataStorage.Mebibytes.toTerabits(812500.0)
+		XCTAssertEqual(6.815744, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToTebibits_1() throws {
+		let result = DataStorage.Mebibytes.toTebibits(909000.0)
+		XCTAssertEqual(6.935119628906, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToTebibits_2() throws {
+		let result = DataStorage.Mebibytes.toTebibits(1.2e+6)
+		XCTAssertEqual(9.1552734375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToTebibits_3() throws {
+		let result = DataStorage.Mebibytes.toTebibits(366000.0)
+		XCTAssertEqual(2.792358398438, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToPetabits_1() throws {
+		let result = DataStorage.Mebibytes.toPetabits(1.234e+8)
+		XCTAssertEqual(1.0351542272, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToPetabits_2() throws {
+		let result = DataStorage.Mebibytes.toPetabits(9.876e+8)
+		XCTAssertEqual(8.2845892608, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToPetabits_3() throws {
+		let result = DataStorage.Mebibytes.toPetabits(2.5e+8)
+		XCTAssertEqual(2.097152, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToPebibits_1() throws {
+		let result = DataStorage.Mebibytes.toPebibits(6.4e+8)
+		XCTAssertEqual(4.768371582031, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToPebibits_2() throws {
+		let result = DataStorage.Mebibytes.toPebibits(3.66e+8)
+		XCTAssertEqual(2.726912498474, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToPebibits_3() throws {
+		let result = DataStorage.Mebibytes.toPebibits(1.1e+9)
+		XCTAssertEqual(8.195638656616, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToBytes_1() throws {
+		let result = DataStorage.Mebibytes.toBytes(0.67)
+		XCTAssertEqual(702545.92, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToBytes_2() throws {
+		let result = DataStorage.Mebibytes.toBytes(0.09876)
+		XCTAssertEqual(103557.36576, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToBytes_3() throws {
+		let result = DataStorage.Mebibytes.toBytes(0.15)
+		XCTAssertEqual(157286.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToKilobytes_1() throws {
+		let result = DataStorage.Mebibytes.toKilobytes(1.1)
+		XCTAssertEqual(1153.4336, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToKilobytes_2() throws {
+		let result = DataStorage.Mebibytes.toKilobytes(6.7)
+		XCTAssertEqual(7025.4592, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToKilobytes_3() throws {
+		let result = DataStorage.Mebibytes.toKilobytes(36.6)
+		XCTAssertEqual(38377.8816, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToKibibytes_1() throws {
+		let result = DataStorage.Mebibytes.toKibibytes(98.76)
+		XCTAssertEqual(101130.24, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToKibibytes_2() throws {
+		let result = DataStorage.Mebibytes.toKibibytes(7.89)
+		XCTAssertEqual(8079.36, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToKibibytes_3() throws {
+		let result = DataStorage.Mebibytes.toKibibytes(71.3)
+		XCTAssertEqual(73011.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToMegabytes_1() throws {
+		let result = DataStorage.Mebibytes.toMegabytes(3.3)
+		XCTAssertEqual(3.4603008, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToMegabytes_2() throws {
+		let result = DataStorage.Mebibytes.toMegabytes(8.1)
+		XCTAssertEqual(8.4934656, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToMegabytes_3() throws {
+		let result = DataStorage.Mebibytes.toMegabytes(42.195)
+		XCTAssertEqual(44.24466432, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToGigabytes_1() throws {
+		let result = DataStorage.Mebibytes.toGigabytes(6700.0)
+		XCTAssertEqual(7.0254592, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToGigabytes_2() throws {
+		let result = DataStorage.Mebibytes.toGigabytes(1999.0)
+		XCTAssertEqual(2.096103424, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToGigabytes_3() throws {
+		let result = DataStorage.Mebibytes.toGigabytes(9090.0)
+		XCTAssertEqual(9.53155584, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToGibibytes_1() throws {
+		let result = DataStorage.Mebibytes.toGibibytes(9876.0)
+		XCTAssertEqual(9.64453125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToGibibytes_2() throws {
+		let result = DataStorage.Mebibytes.toGibibytes(1500.0)
+		XCTAssertEqual(1.46484375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToGibibytes_3() throws {
+		let result = DataStorage.Mebibytes.toGibibytes(4500.0)
+		XCTAssertEqual(4.39453125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToTerabytes_1() throws {
+		let result = DataStorage.Mebibytes.toTerabytes(2.5e+6)
+		XCTAssertEqual(2.62144, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToTerabytes_2() throws {
+		let result = DataStorage.Mebibytes.toTerabytes(5.555e+6)
+		XCTAssertEqual(5.82483968, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToTerabytes_3() throws {
+		let result = DataStorage.Mebibytes.toTerabytes(7.0e+6)
+		XCTAssertEqual(7.340032, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToTebibytes_1() throws {
+		let result = DataStorage.Mebibytes.toTebibytes(4.5e+6)
+		XCTAssertEqual(4.291534423828, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToTebibytes_2() throws {
+		let result = DataStorage.Mebibytes.toTebibytes(5.08e+6)
+		XCTAssertEqual(4.844665527344, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToTebibytes_3() throws {
+		let result = DataStorage.Mebibytes.toTebibytes(1.7e+6)
+		XCTAssertEqual(1.621246337891, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToPetabytes_1() throws {
+		let result = DataStorage.Mebibytes.toPetabytes(9.09e+9)
+		XCTAssertEqual(9.53155584, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToPetabytes_2() throws {
+		let result = DataStorage.Mebibytes.toPetabytes(1.999e+9)
+		XCTAssertEqual(2.096103424, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToPetabytes_3() throws {
+		let result = DataStorage.Mebibytes.toPetabytes(9.876e+8)
+		XCTAssertEqual(1.0355736576, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToPebibytes_1() throws {
+		let result = DataStorage.Mebibytes.toPebibytes(5.08e+9)
+		XCTAssertEqual(4.731118679047, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToPebibytes_2() throws {
+		let result = DataStorage.Mebibytes.toPebibytes(4.5e+9)
+		XCTAssertEqual(4.19095158577, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesToPebibytes_3() throws {
+		let result = DataStorage.Mebibytes.toPebibytes(2.5e+9)
+		XCTAssertEqual(2.328306436539, result, accuracy: 0.01)
 	}
 
 }
@@ -1109,6 +3859,36 @@ final class MegabitsTests: XCTestCase {
 		XCTAssertEqual(987.0, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownMegabitsToKibibits_1() throws {
+		let result = DataStorage.Megabits.toKibibits(150.0)
+		XCTAssertEqual(146484.375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToKibibits_2() throws {
+		let result = DataStorage.Megabits.toKibibits(17.0)
+		XCTAssertEqual(16601.5625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToKibibits_3() throws {
+		let result = DataStorage.Megabits.toKibibits(5.08)
+		XCTAssertEqual(4960.9375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToMebibits_1() throws {
+		let result = DataStorage.Megabits.toMebibits(80.9)
+		XCTAssertEqual(77.15225, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToMebibits_2() throws {
+		let result = DataStorage.Megabits.toMebibits(12.34)
+		XCTAssertEqual(11.768341, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToMebibits_3() throws {
+		let result = DataStorage.Megabits.toMebibits(900.0)
+		XCTAssertEqual(858.307, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownMegabitsToGigabits_1() throws {
 		let result = DataStorage.Megabits.toGigabits(900.0)
 		XCTAssertEqual(0.9, result, accuracy: 0.01)
@@ -1122,6 +3902,21 @@ final class MegabitsTests: XCTestCase {
 	func testConvertKnownMegabitsToGigabits_3() throws {
 		let result = DataStorage.Megabits.toGigabits(189.1)
 		XCTAssertEqual(0.1891, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToGibibits_1() throws {
+		let result = DataStorage.Megabits.toGibibits(90.0)
+		XCTAssertEqual(0.083819, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToGibibits_2() throws {
+		let result = DataStorage.Megabits.toGibibits(100.4)
+		XCTAssertEqual(0.093504786, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToGibibits_3() throws {
+		let result = DataStorage.Megabits.toGibibits(1288.49)
+		XCTAssertEqual(1.2, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownMegabitsToTerabits_1() throws {
@@ -1139,6 +3934,66 @@ final class MegabitsTests: XCTestCase {
 		XCTAssertEqual(0.080009, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownMegabitsToTebibits_1() throws {
+		let result = DataStorage.Megabits.toTebibits(18990.0)
+		XCTAssertEqual(0.017271304, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToTebibits_2() throws {
+		let result = DataStorage.Megabits.toTebibits(600900.0)
+		XCTAssertEqual(0.546515366, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToTebibits_3() throws {
+		let result = DataStorage.Megabits.toTebibits(989560.0)
+		XCTAssertEqual(0.9, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToPetabits_1() throws {
+		let result = DataStorage.Megabits.toPetabits(10090000.0)
+		XCTAssertEqual(0.01009, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToPetabits_2() throws {
+		let result = DataStorage.Megabits.toPetabits(100900666.0)
+		XCTAssertEqual(0.100900666, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToPetabits_3() throws {
+		let result = DataStorage.Megabits.toPetabits(8.1e+9)
+		XCTAssertEqual(8.1, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToPebibits_1() throws {
+		let result = DataStorage.Megabits.toPebibits(100900666.0)
+		XCTAssertEqual(0.0896177940746, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToPebibits_2() throws {
+		let result = DataStorage.Megabits.toPebibits(50012345.0)
+		XCTAssertEqual(0.044419885548, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToPebibits_3() throws {
+		let result = DataStorage.Megabits.toPebibits(3.33e+9)
+		XCTAssertEqual(2.957634137601, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToBytes_1() throws {
+		let result = DataStorage.Megabits.toBytes(1.2)
+		XCTAssertEqual(150000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToBytes_2() throws {
+		let result = DataStorage.Megabits.toBytes(0.3)
+		XCTAssertEqual(37500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToBytes_3() throws {
+		let result = DataStorage.Megabits.toBytes(0.0987664)
+		XCTAssertEqual(12345.8, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownMegabitsToKilobytes_1() throws {
 		let result = DataStorage.Megabits.toKilobytes(9.0)
 		XCTAssertEqual(1125.0, result, accuracy: 0.01)
@@ -1152,6 +4007,21 @@ final class MegabitsTests: XCTestCase {
 	func testConvertKnownMegabitsToKilobytes_3() throws {
 		let result = DataStorage.Megabits.toKilobytes(98.1)
 		XCTAssertEqual(12262.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToKibibytes_1() throws {
+		let result = DataStorage.Megabits.toKibibytes(0.09876639999999999)
+		XCTAssertEqual(12.0564453125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToKibibytes_2() throws {
+		let result = DataStorage.Megabits.toKibibytes(3.2)
+		XCTAssertEqual(390.625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToKibibytes_3() throws {
+		let result = DataStorage.Megabits.toKibibytes(5.08)
+		XCTAssertEqual(620.1171875, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownMegabitsToMegabytes_1() throws {
@@ -1169,6 +4039,21 @@ final class MegabitsTests: XCTestCase {
 		XCTAssertEqual(111.015375, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownMegabitsToMebibytes_1() throws {
+		let result = DataStorage.Megabits.toMebibytes(90.1)
+		XCTAssertEqual(10.74076, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToMebibytes_2() throws {
+		let result = DataStorage.Megabits.toMebibytes(123.0)
+		XCTAssertEqual(14.6627, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToMebibytes_3() throws {
+		let result = DataStorage.Megabits.toMebibytes(800.0)
+		XCTAssertEqual(95.3674, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownMegabitsToGigabytes_1() throws {
 		let result = DataStorage.Megabits.toGigabytes(900.0)
 		XCTAssertEqual(0.1125, result, accuracy: 0.01)
@@ -1182,6 +4067,21 @@ final class MegabitsTests: XCTestCase {
 	func testConvertKnownMegabitsToGigabytes_3() throws {
 		let result = DataStorage.Megabits.toGigabytes(9988.0)
 		XCTAssertEqual(1.2485, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToGibibytes_1() throws {
+		let result = DataStorage.Megabits.toGibibytes(1002.0)
+		XCTAssertEqual(0.1166482, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToGibibytes_2() throws {
+		let result = DataStorage.Megabits.toGibibytes(1717.99)
+		XCTAssertEqual(0.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToGibibytes_3() throws {
+		let result = DataStorage.Megabits.toGibibytes(900.0)
+		XCTAssertEqual(0.104774, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownMegabitsToTerabytes_1() throws {
@@ -1199,34 +4099,49 @@ final class MegabitsTests: XCTestCase {
 		XCTAssertEqual(1.126109625, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownMegabitsToKibibits_1() throws {
-		let result = DataStorage.Megabits.toKibibits(12.0)
-		XCTAssertEqual(11718.756, result, accuracy: 0.01)
+	func testConvertKnownMegabitsToTebibytes_1() throws {
+		let result = DataStorage.Megabits.toTebibytes(100900.0)
+		XCTAssertEqual(0.0114710019, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownMegabitsToKibibits_2() throws {
-		let result = DataStorage.Megabits.toKibibits(0.9)
-		XCTAssertEqual(878.906, result, accuracy: 0.01)
+	func testConvertKnownMegabitsToTebibytes_2() throws {
+		let result = DataStorage.Megabits.toTebibytes(90.0)
+		XCTAssertEqual(1.0232e-5, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownMegabitsToKibibits_3() throws {
-		let result = DataStorage.Megabits.toKibibits(1.23)
-		XCTAssertEqual(1201.172, result, accuracy: 0.01)
+	func testConvertKnownMegabitsToTebibytes_3() throws {
+		let result = DataStorage.Megabits.toTebibytes(703687.4)
+		XCTAssertEqual(0.08, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownMegabitsToMebibits_1() throws {
-		let result = DataStorage.Megabits.toMebibits(4.5)
-		XCTAssertEqual(4.29153, result, accuracy: 0.01)
+	func testConvertKnownMegabitsToPetabytes_1() throws {
+		let result = DataStorage.Megabits.toPetabytes(90000800.0)
+		XCTAssertEqual(0.0112501, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownMegabitsToMebibits_2() throws {
-		let result = DataStorage.Megabits.toMebibits(0.8)
-		XCTAssertEqual(0.762939, result, accuracy: 0.01)
+	func testConvertKnownMegabitsToPetabytes_2() throws {
+		let result = DataStorage.Megabits.toPetabytes(123456789.0)
+		XCTAssertEqual(0.015432098625, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownMegabitsToMebibits_3() throws {
-		let result = DataStorage.Megabits.toMebibits(900.0)
-		XCTAssertEqual(858.307, result, accuracy: 0.01)
+	func testConvertKnownMegabitsToPetabytes_3() throws {
+		let result = DataStorage.Megabits.toPetabytes(64000000.0)
+		XCTAssertEqual(0.008, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToPebibytes_1() throws {
+		let result = DataStorage.Megabits.toPebibytes(640000000.0)
+		XCTAssertEqual(0.071054273576, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToPebibytes_2() throws {
+		let result = DataStorage.Megabits.toPebibytes(81064793.0)
+		XCTAssertEqual(0.009, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabitsToPebibytes_3() throws {
+		let result = DataStorage.Megabits.toPebibytes(9201232876.0)
+		XCTAssertEqual(1.021542059387, result, accuracy: 0.01)
 	}
 
 }
@@ -1243,7 +4158,7 @@ final class MegabytesTests: XCTestCase {
 	}
 
 	func testConvertKnownMegabytesToBits_3() throws {
-		let result = DataStorage.Megabytes.toBits(3e-5)
+		let result = DataStorage.Megabytes.toBits(3.0e-5)
 		XCTAssertEqual(240.0, result, accuracy: 0.01)
 	}
 
@@ -1262,6 +4177,21 @@ final class MegabytesTests: XCTestCase {
 		XCTAssertEqual(72.0, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownMegabytesToKibibits_1() throws {
+		let result = DataStorage.Megabytes.toKibibits(6.0)
+		XCTAssertEqual(46875.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToKibibits_2() throws {
+		let result = DataStorage.Megabytes.toKibibits(0.9)
+		XCTAssertEqual(7031.25, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToKibibits_3() throws {
+		let result = DataStorage.Megabytes.toKibibits(0.03)
+		XCTAssertEqual(234.375, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownMegabytesToMegabits_1() throws {
 		let result = DataStorage.Megabytes.toMegabits(3.0)
 		XCTAssertEqual(24.0, result, accuracy: 0.01)
@@ -1275,6 +4205,21 @@ final class MegabytesTests: XCTestCase {
 	func testConvertKnownMegabytesToMegabits_3() throws {
 		let result = DataStorage.Megabytes.toMegabits(13.0)
 		XCTAssertEqual(104.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToMebibits_1() throws {
+		let result = DataStorage.Megabytes.toMebibits(0.03)
+		XCTAssertEqual(0.2288818, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToMebibits_2() throws {
+		let result = DataStorage.Megabytes.toMebibits(4.5)
+		XCTAssertEqual(34.3323, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToMebibits_3() throws {
+		let result = DataStorage.Megabytes.toMebibits(80.1)
+		XCTAssertEqual(611.1145, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownMegabytesToGigabits_1() throws {
@@ -1292,6 +4237,21 @@ final class MegabytesTests: XCTestCase {
 		XCTAssertEqual(144.0, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownMegabytesToGibibits_1() throws {
+		let result = DataStorage.Megabytes.toGibibits(250.0)
+		XCTAssertEqual(1.862645149231, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToGibibits_2() throws {
+		let result = DataStorage.Megabytes.toGibibits(987.6)
+		XCTAssertEqual(7.358193397522, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToGibibits_3() throws {
+		let result = DataStorage.Megabytes.toGibibits(330.0)
+		XCTAssertEqual(2.458691596985, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownMegabytesToTerabits_1() throws {
 		let result = DataStorage.Megabytes.toTerabits(18000.0)
 		XCTAssertEqual(0.144, result, accuracy: 0.01)
@@ -1303,8 +4263,68 @@ final class MegabytesTests: XCTestCase {
 	}
 
 	func testConvertKnownMegabytesToTerabits_3() throws {
-		let result = DataStorage.Megabytes.toTerabits(9e12)
+		let result = DataStorage.Megabytes.toTerabits(9.0e12)
 		XCTAssertEqual(72000000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToTebibits_1() throws {
+		let result = DataStorage.Megabytes.toTebibits(700000.0)
+		XCTAssertEqual(5.093170329928, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToTebibits_2() throws {
+		let result = DataStorage.Megabytes.toTebibits(1.234e+6)
+		XCTAssertEqual(8.978531695902, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToTebibits_3() throws {
+		let result = DataStorage.Megabytes.toTebibits(1.2e+6)
+		XCTAssertEqual(8.73114913702, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToPetabits_1() throws {
+		let result = DataStorage.Megabytes.toPetabits(7.89e+8)
+		XCTAssertEqual(6.312, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToPetabits_2() throws {
+		let result = DataStorage.Megabytes.toPetabits(2.5e+8)
+		XCTAssertEqual(2.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToPetabits_3() throws {
+		let result = DataStorage.Megabytes.toPetabits(7.0e+8)
+		XCTAssertEqual(5.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToPebibits_1() throws {
+		let result = DataStorage.Megabytes.toPebibits(9.876e+8)
+		XCTAssertEqual(7.017320058367, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToPebibits_2() throws {
+		let result = DataStorage.Megabytes.toPebibits(8.1e+8)
+		XCTAssertEqual(5.755396159657, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToPebibits_3() throws {
+		let result = DataStorage.Megabytes.toPebibits(8.125e+8)
+		XCTAssertEqual(5.773159728051, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToBytes_1() throws {
+		let result = DataStorage.Megabytes.toBytes(0.64)
+		XCTAssertEqual(640000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToBytes_2() throws {
+		let result = DataStorage.Megabytes.toBytes(0.1234)
+		XCTAssertEqual(123400.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToBytes_3() throws {
+		let result = DataStorage.Megabytes.toBytes(0.5555)
+		XCTAssertEqual(555500.0, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownMegabytesToKilobytes_1() throws {
@@ -1322,6 +4342,36 @@ final class MegabytesTests: XCTestCase {
 		XCTAssertEqual(123400.0, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownMegabytesToKibibytes_1() throws {
+		let result = DataStorage.Megabytes.toKibibytes(36.6)
+		XCTAssertEqual(35742.1875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToKibibytes_2() throws {
+		let result = DataStorage.Megabytes.toKibibytes(8.1)
+		XCTAssertEqual(7910.15625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToKibibytes_3() throws {
+		let result = DataStorage.Megabytes.toKibibytes(90.9)
+		XCTAssertEqual(88769.53125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToMebibytes_1() throws {
+		let result = DataStorage.Megabytes.toMebibytes(7.89)
+		XCTAssertEqual(7.524490356445, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToMebibytes_2() throws {
+		let result = DataStorage.Megabytes.toMebibytes(333.0)
+		XCTAssertEqual(317.5735473633, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToMebibytes_3() throws {
+		let result = DataStorage.Megabytes.toMebibytes(7.0)
+		XCTAssertEqual(6.675720214844, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownMegabytesToGigabytes_1() throws {
 		let result = DataStorage.Megabytes.toGigabytes(123.4)
 		XCTAssertEqual(0.1234, result, accuracy: 0.01)
@@ -1333,8 +4383,23 @@ final class MegabytesTests: XCTestCase {
 	}
 
 	func testConvertKnownMegabytesToGigabytes_3() throws {
-		let result = DataStorage.Megabytes.toGigabytes(8e6)
+		let result = DataStorage.Megabytes.toGigabytes(8.0e6)
 		XCTAssertEqual(8000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToGibibytes_1() throws {
+		let result = DataStorage.Megabytes.toGibibytes(1700.0)
+		XCTAssertEqual(1.583248376846, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToGibibytes_2() throws {
+		let result = DataStorage.Megabytes.toGibibytes(1500.0)
+		XCTAssertEqual(1.396983861923, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToGibibytes_3() throws {
+		let result = DataStorage.Megabytes.toGibibytes(4219.5)
+		XCTAssertEqual(3.92971560359, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownMegabytesToTerabytes_1() throws {
@@ -1352,34 +4417,1957 @@ final class MegabytesTests: XCTestCase {
 		XCTAssertEqual(0.9008, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownMegabytesToKibibits_1() throws {
-		let result = DataStorage.Megabytes.toKibibits(6.0)
-		XCTAssertEqual(46875.0, result, accuracy: 0.01)
+	func testConvertKnownMegabytesToTebibytes_1() throws {
+		let result = DataStorage.Megabytes.toTebibytes(7.89e+6)
+		XCTAssertEqual(7.175913196988, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownMegabytesToKibibits_2() throws {
-		let result = DataStorage.Megabytes.toKibibits(0.9)
-		XCTAssertEqual(7031.25, result, accuracy: 0.01)
+	func testConvertKnownMegabytesToTebibytes_2() throws {
+		let result = DataStorage.Megabytes.toTebibytes(5.08e+6)
+		XCTAssertEqual(4.620233085006, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownMegabytesToKibibits_3() throws {
-		let result = DataStorage.Megabytes.toKibibits(0.03)
-		XCTAssertEqual(234.375, result, accuracy: 0.01)
+	func testConvertKnownMegabytesToTebibytes_3() throws {
+		let result = DataStorage.Megabytes.toTebibytes(1.7e+6)
+		XCTAssertEqual(1.546140993014, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownMegabytesToMebibits_1() throws {
-		let result = DataStorage.Megabytes.toMebibits(0.03)
-		XCTAssertEqual(0.2288818, result, accuracy: 0.01)
+	func testConvertKnownMegabytesToPetabytes_1() throws {
+		let result = DataStorage.Megabytes.toPetabytes(4.5e+9)
+		XCTAssertEqual(4.5, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownMegabytesToMebibits_2() throws {
-		let result = DataStorage.Megabytes.toMebibits(4.5)
-		XCTAssertEqual(34.3323, result, accuracy: 0.01)
+	func testConvertKnownMegabytesToPetabytes_2() throws {
+		let result = DataStorage.Megabytes.toPetabytes(3.33e+9)
+		XCTAssertEqual(3.33, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownMegabytesToMebibits_3() throws {
-		let result = DataStorage.Megabytes.toMebibits(80.1)
-		XCTAssertEqual(611.1145, result, accuracy: 0.01)
+	func testConvertKnownMegabytesToPetabytes_3() throws {
+		let result = DataStorage.Megabytes.toPetabytes(1.5e+9)
+		XCTAssertEqual(1.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToPebibytes_1() throws {
+		let result = DataStorage.Megabytes.toPebibytes(3.66e+9)
+		XCTAssertEqual(3.250733016102, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToPebibytes_2() throws {
+		let result = DataStorage.Megabytes.toPebibytes(1.1e+10)
+		XCTAssertEqual(9.769962616701, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegabytesToPebibytes_3() throws {
+		let result = DataStorage.Megabytes.toPebibytes(1.234e+9)
+		XCTAssertEqual(1.09601216991, result, accuracy: 0.01)
+	}
+
+}
+
+final class PebibitsTests: XCTestCase {
+	func testConvertKnownPebibitsToBits_1() throws {
+		let result = DataStorage.Pebibits.toBits(8.125e-10)
+		XCTAssertEqual(914793.6743096, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToBits_2() throws {
+		let result = DataStorage.Pebibits.toBits(9.09e-11)
+		XCTAssertEqual(102344.301532, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToBits_3() throws {
+		let result = DataStorage.Pebibits.toBits(3.33e-10)
+		XCTAssertEqual(374924.6689786, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToKilobits_1() throws {
+		let result = DataStorage.Pebibits.toKilobits(5.555e-7)
+		XCTAssertEqual(625437.3982511, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToKilobits_2() throws {
+		let result = DataStorage.Pebibits.toKilobits(1.999e-7)
+		XCTAssertEqual(225067.3913778, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToKilobits_3() throws {
+		let result = DataStorage.Pebibits.toKilobits(1.2e-7)
+		XCTAssertEqual(135107.9888211, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToKibibits_1() throws {
+		let result = DataStorage.Pebibits.toKibibits(5.555e-7)
+		XCTAssertEqual(610778.7092296, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToKibibits_2() throws {
+		let result = DataStorage.Pebibits.toKibibits(4.2195e-7)
+		XCTAssertEqual(463938.9313401, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToKibibits_3() throws {
+		let result = DataStorage.Pebibits.toKibibits(7.13e-7)
+		XCTAssertEqual(783951.7906043, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToMegabits_1() throws {
+		let result = DataStorage.Pebibits.toMegabits(0.0001999)
+		XCTAssertEqual(225067.3913778, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToMegabits_2() throws {
+		let result = DataStorage.Pebibits.toMegabits(0.00025)
+		XCTAssertEqual(281474.9767107, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToMegabits_3() throws {
+		let result = DataStorage.Pebibits.toMegabits(0.0007)
+		XCTAssertEqual(788129.9347898, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToMebibits_1() throws {
+		let result = DataStorage.Pebibits.toMebibits(0.00009876)
+		XCTAssertEqual(106042.7425382, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToMebibits_2() throws {
+		let result = DataStorage.Pebibits.toMebibits(0.0008125)
+		XCTAssertEqual(872415.232, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToMebibits_3() throws {
+		let result = DataStorage.Pebibits.toMebibits(0.00025)
+		XCTAssertEqual(268435.456, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToGigabits_1() throws {
+		let result = DataStorage.Pebibits.toGigabits(0.366)
+		XCTAssertEqual(412079.3659044, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToGigabits_2() throws {
+		let result = DataStorage.Pebibits.toGigabits(0.25)
+		XCTAssertEqual(281474.9767107, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToGigabits_3() throws {
+		let result = DataStorage.Pebibits.toGigabits(0.67)
+		XCTAssertEqual(754352.9375846, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToGibibits_1() throws {
+		let result = DataStorage.Pebibits.toGibibits(0.5555)
+		XCTAssertEqual(582483.968, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToGibibits_2() throws {
+		let result = DataStorage.Pebibits.toGibibits(0.508)
+		XCTAssertEqual(532676.608, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToGibibits_3() throws {
+		let result = DataStorage.Pebibits.toGibibits(0.789)
+		XCTAssertEqual(827326.464, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToTerabits_1() throws {
+		let result = DataStorage.Pebibits.toTerabits(6.7)
+		XCTAssertEqual(7543.529375846, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToTerabits_2() throws {
+		let result = DataStorage.Pebibits.toTerabits(12.0)
+		XCTAssertEqual(13510.79888211, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToTerabits_3() throws {
+		let result = DataStorage.Pebibits.toTerabits(71.3)
+		XCTAssertEqual(80276.66335788, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToTebibits_1() throws {
+		let result = DataStorage.Pebibits.toTebibits(5.08)
+		XCTAssertEqual(5201.92, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToTebibits_2() throws {
+		let result = DataStorage.Pebibits.toTebibits(7.89)
+		XCTAssertEqual(8079.36, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToTebibits_3() throws {
+		let result = DataStorage.Pebibits.toTebibits(71.3)
+		XCTAssertEqual(73011.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToPetabits_1() throws {
+		let result = DataStorage.Pebibits.toPetabits(4.5)
+		XCTAssertEqual(5.066549580792, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToPetabits_2() throws {
+		let result = DataStorage.Pebibits.toPetabits(55.55)
+		XCTAssertEqual(62.54373982511, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToPetabits_3() throws {
+		let result = DataStorage.Pebibits.toPetabits(98.76)
+		XCTAssertEqual(111.1938747998, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToBytes_1() throws {
+		let result = DataStorage.Pebibits.toBytes(1.5e-9)
+		XCTAssertEqual(211106.232533, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToBytes_2() throws {
+		let result = DataStorage.Pebibits.toBytes(2.5e-9)
+		XCTAssertEqual(351843.7208883, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToBytes_3() throws {
+		let result = DataStorage.Pebibits.toBytes(9.09e-10)
+		XCTAssertEqual(127930.376915, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToKilobytes_1() throws {
+		let result = DataStorage.Pebibits.toKilobytes(0.000001234)
+		XCTAssertEqual(173670.0606305, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToKilobytes_2() throws {
+		let result = DataStorage.Pebibits.toKilobytes(0.0000042195)
+		XCTAssertEqual(593841.8321153, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToKilobytes_3() throws {
+		let result = DataStorage.Pebibits.toKilobytes(7.13e-7)
+		XCTAssertEqual(100345.8291973, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToKibibytes_1() throws {
+		let result = DataStorage.Pebibits.toKibibytes(0.00000333)
+		XCTAssertEqual(457671.7150618, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToKibibytes_2() throws {
+		let result = DataStorage.Pebibits.toKibibytes(0.0000012)
+		XCTAssertEqual(164926.7441664, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToKibibytes_3() throws {
+		let result = DataStorage.Pebibits.toKibibytes(0.0000064)
+		XCTAssertEqual(879609.3022208, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToMegabytes_1() throws {
+		let result = DataStorage.Pebibits.toMegabytes(0.007)
+		XCTAssertEqual(985162.4184873, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToMegabytes_2() throws {
+		let result = DataStorage.Pebibits.toMegabytes(0.0017)
+		XCTAssertEqual(239253.7302041, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToMegabytes_3() throws {
+		let result = DataStorage.Pebibits.toMegabytes(0.0025)
+		XCTAssertEqual(351843.7208883, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToMebibytes_1() throws {
+		let result = DataStorage.Pebibits.toMebibytes(0.00081)
+		XCTAssertEqual(108716.35968, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToMebibytes_2() throws {
+		let result = DataStorage.Pebibits.toMebibytes(0.0045)
+		XCTAssertEqual(603979.776, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToMebibytes_3() throws {
+		let result = DataStorage.Pebibits.toMebibytes(0.0064)
+		XCTAssertEqual(858993.4592, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToGigabytes_1() throws {
+		let result = DataStorage.Pebibits.toGigabytes(6.4)
+		XCTAssertEqual(900719.9254741, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToGigabytes_2() throws {
+		let result = DataStorage.Pebibits.toGigabytes(2.5)
+		XCTAssertEqual(351843.7208883, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToGigabytes_3() throws {
+		let result = DataStorage.Pebibits.toGigabytes(4.5)
+		XCTAssertEqual(633318.697599, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToGibibytes_1() throws {
+		let result = DataStorage.Pebibits.toGibibytes(1.5)
+		XCTAssertEqual(196608.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToGibibytes_2() throws {
+		let result = DataStorage.Pebibits.toGibibytes(3.66)
+		XCTAssertEqual(479723.52, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToGibibytes_3() throws {
+		let result = DataStorage.Pebibits.toGibibytes(0.7)
+		XCTAssertEqual(91750.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToTerabytes_1() throws {
+		let result = DataStorage.Pebibits.toTerabytes(42.195)
+		XCTAssertEqual(5938.418321153, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToTerabytes_2() throws {
+		let result = DataStorage.Pebibits.toTerabytes(0.7)
+		XCTAssertEqual(98.51624184873, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToTerabytes_3() throws {
+		let result = DataStorage.Pebibits.toTerabytes(17.0)
+		XCTAssertEqual(2392.537302041, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToTebibytes_1() throws {
+		let result = DataStorage.Pebibits.toTebibytes(6.7)
+		XCTAssertEqual(857.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToTebibytes_2() throws {
+		let result = DataStorage.Pebibits.toTebibytes(812.5)
+		XCTAssertEqual(104000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToTebibytes_3() throws {
+		let result = DataStorage.Pebibits.toTebibytes(333.0)
+		XCTAssertEqual(42624.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToPetabytes_1() throws {
+		let result = DataStorage.Pebibits.toPetabytes(17.0)
+		XCTAssertEqual(2.392537302041, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToPetabytes_2() throws {
+		let result = DataStorage.Pebibits.toPetabytes(25.0)
+		XCTAssertEqual(3.518437208883, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToPetabytes_3() throws {
+		let result = DataStorage.Pebibits.toPetabytes(150.0)
+		XCTAssertEqual(21.1106232533, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToPebibytes_1() throws {
+		let result = DataStorage.Pebibits.toPebibytes(50.8)
+		XCTAssertEqual(6.35, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToPebibytes_2() throws {
+		let result = DataStorage.Pebibits.toPebibytes(33.0)
+		XCTAssertEqual(4.125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsToPebibytes_3() throws {
+		let result = DataStorage.Pebibits.toPebibytes(45.0)
+		XCTAssertEqual(5.625, result, accuracy: 0.01)
+	}
+
+}
+
+final class PebibytesTests: XCTestCase {
+	func testConvertKnownPebibytesToBits_1() throws {
+		let result = DataStorage.Pebibytes.toBits(9.876e-11)
+		XCTAssertEqual(889550.9983982, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToBits_2() throws {
+		let result = DataStorage.Pebibytes.toBits(1.999e-11)
+		XCTAssertEqual(180053.9131023, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToBits_3() throws {
+		let result = DataStorage.Pebibytes.toBits(5.08e-11)
+		XCTAssertEqual(457565.7221408, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToKilobits_1() throws {
+		let result = DataStorage.Pebibytes.toKilobits(9.09e-8)
+		XCTAssertEqual(818754.412256, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToKilobits_2() throws {
+		let result = DataStorage.Pebibytes.toKilobits(9.876e-8)
+		XCTAssertEqual(889550.9983982, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToKilobits_3() throws {
+		let result = DataStorage.Pebibytes.toKilobits(4.2195e-8)
+		XCTAssertEqual(380058.7725538, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToKibibits_1() throws {
+		let result = DataStorage.Pebibytes.toKibibits(7.13e-8)
+		XCTAssertEqual(627161.4324834, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToKibibits_2() throws {
+		let result = DataStorage.Pebibytes.toKibibits(2.5e-8)
+		XCTAssertEqual(219902.3255552, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToKibibits_3() throws {
+		let result = DataStorage.Pebibytes.toKibibits(3.66e-8)
+		XCTAssertEqual(321937.0046128, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToMegabits_1() throws {
+		let result = DataStorage.Pebibytes.toMegabits(0.00005555)
+		XCTAssertEqual(500349.9186009, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToMegabits_2() throws {
+		let result = DataStorage.Pebibytes.toMegabits(0.0000713)
+		XCTAssertEqual(642213.306863, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToMegabits_3() throws {
+		let result = DataStorage.Pebibytes.toMegabits(0.0000909)
+		XCTAssertEqual(818754.412256, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToMebibits_1() throws {
+		let result = DataStorage.Pebibytes.toMebibits(0.0000789)
+		XCTAssertEqual(677745.8393088, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToMebibits_2() throws {
+		let result = DataStorage.Pebibytes.toMebibits(0.0000713)
+		XCTAssertEqual(612462.3364096, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToMebibits_3() throws {
+		let result = DataStorage.Pebibytes.toMebibits(0.000025)
+		XCTAssertEqual(214748.3648, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToGigabits_1() throws {
+		let result = DataStorage.Pebibytes.toGigabits(0.0713)
+		XCTAssertEqual(642213.306863, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToGigabits_2() throws {
+		let result = DataStorage.Pebibytes.toGigabits(0.042195)
+		XCTAssertEqual(380058.7725538, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToGigabits_3() throws {
+		let result = DataStorage.Pebibytes.toGigabits(0.08125)
+		XCTAssertEqual(731834.9394477, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToGibibits_1() throws {
+		let result = DataStorage.Pebibytes.toGibibits(0.012)
+		XCTAssertEqual(100663.296, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToGibibits_2() throws {
+		let result = DataStorage.Pebibytes.toGibibits(0.017)
+		XCTAssertEqual(142606.336, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToGibibits_3() throws {
+		let result = DataStorage.Pebibytes.toGibibits(0.033)
+		XCTAssertEqual(276824.064, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToTerabits_1() throws {
+		let result = DataStorage.Pebibytes.toTerabits(3.3)
+		XCTAssertEqual(29723.75754065, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToTerabits_2() throws {
+		let result = DataStorage.Pebibytes.toTerabits(0.7)
+		XCTAssertEqual(6305.039478319, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToTerabits_3() throws {
+		let result = DataStorage.Pebibytes.toTerabits(8.1)
+		XCTAssertEqual(72958.3139634, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToTebibits_1() throws {
+		let result = DataStorage.Pebibytes.toTebibits(6.7)
+		XCTAssertEqual(54886.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToTebibits_2() throws {
+		let result = DataStorage.Pebibytes.toTebibits(33.3)
+		XCTAssertEqual(272793.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToTebibits_3() throws {
+		let result = DataStorage.Pebibytes.toTebibits(5.08)
+		XCTAssertEqual(41615.36, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToPetabits_1() throws {
+		let result = DataStorage.Pebibytes.toPetabits(333.0)
+		XCTAssertEqual(2999.397351829, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToPetabits_2() throws {
+		let result = DataStorage.Pebibytes.toPetabits(98.76)
+		XCTAssertEqual(889.5509983982, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToPetabits_3() throws {
+		let result = DataStorage.Pebibytes.toPetabits(17.0)
+		XCTAssertEqual(153.1223873306, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToPebibits_1() throws {
+		let result = DataStorage.Pebibytes.toPebibits(98.76)
+		XCTAssertEqual(790.08, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToPebibits_2() throws {
+		let result = DataStorage.Pebibytes.toPebibits(55.55)
+		XCTAssertEqual(444.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToPebibits_3() throws {
+		let result = DataStorage.Pebibytes.toPebibits(90.9)
+		XCTAssertEqual(727.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToBytes_1() throws {
+		let result = DataStorage.Pebibytes.toBytes(4.2195e-10)
+		XCTAssertEqual(475073.4656922, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToBytes_2() throws {
+		let result = DataStorage.Pebibytes.toBytes(8.125e-10)
+		XCTAssertEqual(914793.6743096, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToBytes_3() throws {
+		let result = DataStorage.Pebibytes.toBytes(3.3e-10)
+		XCTAssertEqual(371546.9692581, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToKilobytes_1() throws {
+		let result = DataStorage.Pebibytes.toKilobytes(2.5e-7)
+		XCTAssertEqual(281474.9767107, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToKilobytes_2() throws {
+		let result = DataStorage.Pebibytes.toKilobytes(1.2e-7)
+		XCTAssertEqual(135107.9888211, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToKilobytes_3() throws {
+		let result = DataStorage.Pebibytes.toKilobytes(6.7e-7)
+		XCTAssertEqual(754352.9375846, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToKibibytes_1() throws {
+		let result = DataStorage.Pebibytes.toKibibytes(2.5e-7)
+		XCTAssertEqual(274877.906944, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToKibibytes_2() throws {
+		let result = DataStorage.Pebibytes.toKibibytes(9.876e-8)
+		XCTAssertEqual(108587.7683592, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToKibibytes_3() throws {
+		let result = DataStorage.Pebibytes.toKibibytes(5.555e-7)
+		XCTAssertEqual(610778.7092296, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToMegabytes_1() throws {
+		let result = DataStorage.Pebibytes.toMegabytes(0.000713)
+		XCTAssertEqual(802766.6335788, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToMegabytes_2() throws {
+		let result = DataStorage.Pebibytes.toMegabytes(0.000366)
+		XCTAssertEqual(412079.3659044, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToMegabytes_3() throws {
+		let result = DataStorage.Pebibytes.toMegabytes(0.000508)
+		XCTAssertEqual(571957.1526761, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToMebibytes_1() throws {
+		let result = DataStorage.Pebibytes.toMebibytes(0.00025)
+		XCTAssertEqual(268435.456, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToMebibytes_2() throws {
+		let result = DataStorage.Pebibytes.toMebibytes(0.00011)
+		XCTAssertEqual(118111.60064, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToMebibytes_3() throws {
+		let result = DataStorage.Pebibytes.toMebibytes(0.00012)
+		XCTAssertEqual(128849.01888, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToGigabytes_1() throws {
+		let result = DataStorage.Pebibytes.toGigabytes(0.17)
+		XCTAssertEqual(191402.9841632, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToGigabytes_2() throws {
+		let result = DataStorage.Pebibytes.toGigabytes(0.1234)
+		XCTAssertEqual(138936.0485044, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToGigabytes_3() throws {
+		let result = DataStorage.Pebibytes.toGigabytes(0.508)
+		XCTAssertEqual(571957.1526761, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToGibibytes_1() throws {
+		let result = DataStorage.Pebibytes.toGibibytes(0.64)
+		XCTAssertEqual(671088.64, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToGibibytes_2() throws {
+		let result = DataStorage.Pebibytes.toGibibytes(0.17)
+		XCTAssertEqual(178257.92, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToGibibytes_3() throws {
+		let result = DataStorage.Pebibytes.toGibibytes(0.25)
+		XCTAssertEqual(262144.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToTerabytes_1() throws {
+		let result = DataStorage.Pebibytes.toTerabytes(12.0)
+		XCTAssertEqual(13510.79888211, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToTerabytes_2() throws {
+		let result = DataStorage.Pebibytes.toTerabytes(64.0)
+		XCTAssertEqual(72057.59403793, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToTerabytes_3() throws {
+		let result = DataStorage.Pebibytes.toTerabytes(6.7)
+		XCTAssertEqual(7543.529375846, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToTebibytes_1() throws {
+		let result = DataStorage.Pebibytes.toTebibytes(7.89)
+		XCTAssertEqual(8079.36, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToTebibytes_2() throws {
+		let result = DataStorage.Pebibytes.toTebibytes(0.7)
+		XCTAssertEqual(716.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToTebibytes_3() throws {
+		let result = DataStorage.Pebibytes.toTebibytes(333.0)
+		XCTAssertEqual(340992.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToPetabytes_1() throws {
+		let result = DataStorage.Pebibytes.toPetabytes(333.0)
+		XCTAssertEqual(374.9246689786, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToPetabytes_2() throws {
+		let result = DataStorage.Pebibytes.toPetabytes(4.5)
+		XCTAssertEqual(5.066549580792, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesToPetabytes_3() throws {
+		let result = DataStorage.Pebibytes.toPetabytes(17.0)
+		XCTAssertEqual(19.14029841632, result, accuracy: 0.01)
+	}
+
+}
+
+final class PetabitsTests: XCTestCase {
+	func testConvertKnownPetabitsToBits_1() throws {
+		let result = DataStorage.Petabits.toBits(5.08e-10)
+		XCTAssertEqual(508000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToBits_2() throws {
+		let result = DataStorage.Petabits.toBits(4.2195e-10)
+		XCTAssertEqual(421950.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToBits_3() throws {
+		let result = DataStorage.Petabits.toBits(1.5e-10)
+		XCTAssertEqual(150000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToKilobits_1() throws {
+		let result = DataStorage.Petabits.toKilobits(1.1e-7)
+		XCTAssertEqual(110000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToKilobits_2() throws {
+		let result = DataStorage.Petabits.toKilobits(8.1e-7)
+		XCTAssertEqual(810000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToKilobits_3() throws {
+		let result = DataStorage.Petabits.toKilobits(5.555e-7)
+		XCTAssertEqual(555500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToKibibits_1() throws {
+		let result = DataStorage.Petabits.toKibibits(3.33e-7)
+		XCTAssertEqual(325195.3125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToKibibits_2() throws {
+		let result = DataStorage.Petabits.toKibibits(9.876e-7)
+		XCTAssertEqual(964453.125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToKibibits_3() throws {
+		let result = DataStorage.Petabits.toKibibits(3.3e-7)
+		XCTAssertEqual(322265.625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToMegabits_1() throws {
+		let result = DataStorage.Petabits.toMegabits(0.00025)
+		XCTAssertEqual(250000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToMegabits_2() throws {
+		let result = DataStorage.Petabits.toMegabits(0.00081)
+		XCTAssertEqual(810000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToMegabits_3() throws {
+		let result = DataStorage.Petabits.toMegabits(0.00017)
+		XCTAssertEqual(170000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToMebibits_1() throws {
+		let result = DataStorage.Petabits.toMebibits(0.0001234)
+		XCTAssertEqual(117683.4106445, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToMebibits_2() throws {
+		let result = DataStorage.Petabits.toMebibits(0.00025)
+		XCTAssertEqual(238418.5791016, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToMebibits_3() throws {
+		let result = DataStorage.Petabits.toMebibits(0.000333)
+		XCTAssertEqual(317573.5473633, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToGigabits_1() throws {
+		let result = DataStorage.Petabits.toGigabits(0.909)
+		XCTAssertEqual(909000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToGigabits_2() throws {
+		let result = DataStorage.Petabits.toGigabits(0.33)
+		XCTAssertEqual(330000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToGigabits_3() throws {
+		let result = DataStorage.Petabits.toGigabits(0.1999)
+		XCTAssertEqual(199900.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToGibibits_1() throws {
+		let result = DataStorage.Petabits.toGibibits(0.1234)
+		XCTAssertEqual(114925.2057076, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToGibibits_2() throws {
+		let result = DataStorage.Petabits.toGibibits(0.333)
+		XCTAssertEqual(310130.417347, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToGibibits_3() throws {
+		let result = DataStorage.Petabits.toGibibits(0.42195)
+		XCTAssertEqual(392971.560359, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToTerabits_1() throws {
+		let result = DataStorage.Petabits.toTerabits(0.7)
+		XCTAssertEqual(700.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToTerabits_2() throws {
+		let result = DataStorage.Petabits.toTerabits(71.3)
+		XCTAssertEqual(71300.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToTerabits_3() throws {
+		let result = DataStorage.Petabits.toTerabits(55.55)
+		XCTAssertEqual(55550.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToTebibits_1() throws {
+		let result = DataStorage.Petabits.toTebibits(71.3)
+		XCTAssertEqual(64846.97223641, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToTebibits_2() throws {
+		let result = DataStorage.Petabits.toTebibits(90.9)
+		XCTAssertEqual(82673.06839116, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToTebibits_3() throws {
+		let result = DataStorage.Petabits.toTebibits(12.0)
+		XCTAssertEqual(10913.93642128, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToPebibits_1() throws {
+		let result = DataStorage.Petabits.toPebibits(333.0)
+		XCTAssertEqual(295.7634137601, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToPebibits_2() throws {
+		let result = DataStorage.Petabits.toPebibits(4.5)
+		XCTAssertEqual(3.996802888651, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToPebibits_3() throws {
+		let result = DataStorage.Petabits.toPebibits(98.76)
+		XCTAssertEqual(87.71650072958, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToBytes_1() throws {
+		let result = DataStorage.Petabits.toBytes(3.33e-9)
+		XCTAssertEqual(416250.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToBytes_2() throws {
+		let result = DataStorage.Petabits.toBytes(1.7e-9)
+		XCTAssertEqual(212500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToBytes_3() throws {
+		let result = DataStorage.Petabits.toBytes(3.3e-9)
+		XCTAssertEqual(412500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToKilobytes_1() throws {
+		let result = DataStorage.Petabits.toKilobytes(0.00000366)
+		XCTAssertEqual(457500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToKilobytes_2() throws {
+		let result = DataStorage.Petabits.toKilobytes(0.0000015)
+		XCTAssertEqual(187500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToKilobytes_3() throws {
+		let result = DataStorage.Petabits.toKilobytes(0.0000067)
+		XCTAssertEqual(837500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToKibibytes_1() throws {
+		let result = DataStorage.Petabits.toKibibytes(0.0000081)
+		XCTAssertEqual(988769.53125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToKibibytes_2() throws {
+		let result = DataStorage.Petabits.toKibibytes(0.0000017)
+		XCTAssertEqual(207519.53125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToKibibytes_3() throws {
+		let result = DataStorage.Petabits.toKibibytes(9.09e-7)
+		XCTAssertEqual(110961.9140625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToMegabytes_1() throws {
+		let result = DataStorage.Petabits.toMegabytes(0.0025)
+		XCTAssertEqual(312500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToMegabytes_2() throws {
+		let result = DataStorage.Petabits.toMegabytes(0.007)
+		XCTAssertEqual(875000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToMegabytes_3() throws {
+		let result = DataStorage.Petabits.toMegabytes(0.0042195)
+		XCTAssertEqual(527437.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToMebibytes_1() throws {
+		let result = DataStorage.Petabits.toMebibytes(0.001234)
+		XCTAssertEqual(147104.2633057, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToMebibytes_2() throws {
+		let result = DataStorage.Petabits.toMebibytes(0.0009876)
+		XCTAssertEqual(117731.0943604, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToMebibytes_3() throws {
+		let result = DataStorage.Petabits.toMebibytes(0.0081)
+		XCTAssertEqual(965595.2453613, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToGigabytes_1() throws {
+		let result = DataStorage.Petabits.toGigabytes(0.81)
+		XCTAssertEqual(101250.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToGigabytes_2() throws {
+		let result = DataStorage.Petabits.toGigabytes(1.2)
+		XCTAssertEqual(150000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToGigabytes_3() throws {
+		let result = DataStorage.Petabits.toGigabytes(4.5)
+		XCTAssertEqual(562500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToGibibytes_1() throws {
+		let result = DataStorage.Petabits.toGibibytes(5.08)
+		XCTAssertEqual(591389.8348808, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToGibibytes_2() throws {
+		let result = DataStorage.Petabits.toGibibytes(2.5)
+		XCTAssertEqual(291038.3045673, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToGibibytes_3() throws {
+		let result = DataStorage.Petabits.toGibibytes(1.999)
+		XCTAssertEqual(232714.228332, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToTerabytes_1() throws {
+		let result = DataStorage.Petabits.toTerabytes(19.99)
+		XCTAssertEqual(2498.75, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToTerabytes_2() throws {
+		let result = DataStorage.Petabits.toTerabytes(150.0)
+		XCTAssertEqual(18750.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToTerabytes_3() throws {
+		let result = DataStorage.Petabits.toTerabytes(17.0)
+		XCTAssertEqual(2125.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToTebibytes_1() throws {
+		let result = DataStorage.Petabits.toTebibytes(0.7)
+		XCTAssertEqual(79.58078640513, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToTebibytes_2() throws {
+		let result = DataStorage.Petabits.toTebibytes(7.89)
+		XCTAssertEqual(896.9891496236, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToTebibytes_3() throws {
+		let result = DataStorage.Petabits.toTebibytes(1.1)
+		XCTAssertEqual(125.0555214938, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToPetabytes_1() throws {
+		let result = DataStorage.Petabits.toPetabytes(19.99)
+		XCTAssertEqual(2.49875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToPetabytes_2() throws {
+		let result = DataStorage.Petabits.toPetabytes(333.0)
+		XCTAssertEqual(41.625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToPetabytes_3() throws {
+		let result = DataStorage.Petabits.toPetabytes(71.3)
+		XCTAssertEqual(8.9125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToPebibytes_1() throws {
+		let result = DataStorage.Petabits.toPebibytes(90.9)
+		XCTAssertEqual(10.09192729384, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToPebibytes_2() throws {
+		let result = DataStorage.Petabits.toPebibytes(70.0)
+		XCTAssertEqual(7.771561172376, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabitsToPebibytes_3() throws {
+		let result = DataStorage.Petabits.toPebibytes(17.0)
+		XCTAssertEqual(1.887379141863, result, accuracy: 0.01)
+	}
+
+}
+
+final class PetabytesTests: XCTestCase {
+	func testConvertKnownPetabytesToBits_1() throws {
+		let result = DataStorage.Petabytes.toBits(1.1e-10)
+		XCTAssertEqual(880000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToBits_2() throws {
+		let result = DataStorage.Petabytes.toBits(8.125e-11)
+		XCTAssertEqual(650000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToBits_3() throws {
+		let result = DataStorage.Petabytes.toBits(3.33e-11)
+		XCTAssertEqual(266400.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToKilobits_1() throws {
+		let result = DataStorage.Petabytes.toKilobits(9.876e-8)
+		XCTAssertEqual(790080.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToKilobits_2() throws {
+		let result = DataStorage.Petabytes.toKilobits(7.0e-8)
+		XCTAssertEqual(560000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToKilobits_3() throws {
+		let result = DataStorage.Petabytes.toKilobits(8.125e-8)
+		XCTAssertEqual(650000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToKibibits_1() throws {
+		let result = DataStorage.Petabytes.toKibibits(3.66e-8)
+		XCTAssertEqual(285937.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToKibibits_2() throws {
+		let result = DataStorage.Petabytes.toKibibits(6.4e-8)
+		XCTAssertEqual(500000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToKibibits_3() throws {
+		let result = DataStorage.Petabytes.toKibibits(2.5e-8)
+		XCTAssertEqual(195312.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToMegabits_1() throws {
+		let result = DataStorage.Petabytes.toMegabits(0.00011)
+		XCTAssertEqual(880000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToMegabits_2() throws {
+		let result = DataStorage.Petabytes.toMegabits(0.0000333)
+		XCTAssertEqual(266400.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToMegabits_3() throws {
+		let result = DataStorage.Petabytes.toMegabits(0.000025)
+		XCTAssertEqual(200000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToMebibits_1() throws {
+		let result = DataStorage.Petabytes.toMebibits(0.00005555)
+		XCTAssertEqual(423812.8662109, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToMebibits_2() throws {
+		let result = DataStorage.Petabytes.toMebibits(0.000017)
+		XCTAssertEqual(129699.7070313, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToMebibits_3() throws {
+		let result = DataStorage.Petabytes.toMebibits(0.0000713)
+		XCTAssertEqual(543975.8300781, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToGigabits_1() throws {
+		let result = DataStorage.Petabytes.toGigabits(0.12)
+		XCTAssertEqual(960000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToGigabits_2() throws {
+		let result = DataStorage.Petabytes.toGigabits(0.081)
+		XCTAssertEqual(648000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToGigabits_3() throws {
+		let result = DataStorage.Petabytes.toGigabits(0.042195)
+		XCTAssertEqual(337560.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToGibibits_1() throws {
+		let result = DataStorage.Petabytes.toGibibits(0.081)
+		XCTAssertEqual(603497.0283508, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToGibibits_2() throws {
+		let result = DataStorage.Petabytes.toGibibits(0.045)
+		XCTAssertEqual(335276.1268616, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToGibibits_3() throws {
+		let result = DataStorage.Petabytes.toGibibits(0.017)
+		XCTAssertEqual(126659.8701477, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToTerabits_1() throws {
+		let result = DataStorage.Petabytes.toTerabits(8.1)
+		XCTAssertEqual(64800.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToTerabits_2() throws {
+		let result = DataStorage.Petabytes.toTerabits(5.08)
+		XCTAssertEqual(40640.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToTerabits_3() throws {
+		let result = DataStorage.Petabytes.toTerabits(7.89)
+		XCTAssertEqual(63120.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToTebibits_1() throws {
+		let result = DataStorage.Petabytes.toTebibits(12.0)
+		XCTAssertEqual(87311.4913702, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToTebibits_2() throws {
+		let result = DataStorage.Petabytes.toTebibits(0.7)
+		XCTAssertEqual(5093.170329928, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToTebibits_3() throws {
+		let result = DataStorage.Petabytes.toTebibits(55.55)
+		XCTAssertEqual(404179.4454679, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToPetabits_1() throws {
+		let result = DataStorage.Petabytes.toPetabits(0.7)
+		XCTAssertEqual(5.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToPetabits_2() throws {
+		let result = DataStorage.Petabytes.toPetabits(333.0)
+		XCTAssertEqual(2664.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToPetabits_3() throws {
+		let result = DataStorage.Petabytes.toPetabits(98.76)
+		XCTAssertEqual(790.08, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToPebibits_1() throws {
+		let result = DataStorage.Petabytes.toPebibits(98.76)
+		XCTAssertEqual(701.7320058367, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToPebibits_2() throws {
+		let result = DataStorage.Petabytes.toPebibits(812.5)
+		XCTAssertEqual(5773.159728051, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToPebibits_3() throws {
+		let result = DataStorage.Petabytes.toPebibits(17.0)
+		XCTAssertEqual(120.7922650792, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToBytes_1() throws {
+		let result = DataStorage.Petabytes.toBytes(1.999e-10)
+		XCTAssertEqual(199900.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToBytes_2() throws {
+		let result = DataStorage.Petabytes.toBytes(7.0e-10)
+		XCTAssertEqual(700000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToBytes_3() throws {
+		let result = DataStorage.Petabytes.toBytes(3.3e-10)
+		XCTAssertEqual(330000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToKilobytes_1() throws {
+		let result = DataStorage.Petabytes.toKilobytes(8.125e-7)
+		XCTAssertEqual(812500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToKilobytes_2() throws {
+		let result = DataStorage.Petabytes.toKilobytes(6.4e-7)
+		XCTAssertEqual(640000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToKilobytes_3() throws {
+		let result = DataStorage.Petabytes.toKilobytes(3.33e-7)
+		XCTAssertEqual(333000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToKibibytes_1() throws {
+		let result = DataStorage.Petabytes.toKibibytes(7.89e-7)
+		XCTAssertEqual(770507.8125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToKibibytes_2() throws {
+		let result = DataStorage.Petabytes.toKibibytes(1.999e-7)
+		XCTAssertEqual(195214.84375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToKibibytes_3() throws {
+		let result = DataStorage.Petabytes.toKibibytes(8.125e-7)
+		XCTAssertEqual(793457.03125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToMegabytes_1() throws {
+		let result = DataStorage.Petabytes.toMegabytes(0.0001999)
+		XCTAssertEqual(199900.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToMegabytes_2() throws {
+		let result = DataStorage.Petabytes.toMegabytes(0.000333)
+		XCTAssertEqual(333000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToMegabytes_3() throws {
+		let result = DataStorage.Petabytes.toMegabytes(0.0008125)
+		XCTAssertEqual(812500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToMebibytes_1() throws {
+		let result = DataStorage.Petabytes.toMebibytes(0.00045)
+		XCTAssertEqual(429153.4423828, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToMebibytes_2() throws {
+		let result = DataStorage.Petabytes.toMebibytes(0.000366)
+		XCTAssertEqual(349044.7998047, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToMebibytes_3() throws {
+		let result = DataStorage.Petabytes.toMebibytes(0.00033)
+		XCTAssertEqual(314712.5244141, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToGigabytes_1() throws {
+		let result = DataStorage.Petabytes.toGigabytes(0.11)
+		XCTAssertEqual(110000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToGigabytes_2() throws {
+		let result = DataStorage.Petabytes.toGigabytes(0.789)
+		XCTAssertEqual(789000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToGigabytes_3() throws {
+		let result = DataStorage.Petabytes.toGigabytes(0.366)
+		XCTAssertEqual(366000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToGibibytes_1() throws {
+		let result = DataStorage.Petabytes.toGibibytes(0.366)
+		XCTAssertEqual(340864.0623093, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToGibibytes_2() throws {
+		let result = DataStorage.Petabytes.toGibibytes(0.8125)
+		XCTAssertEqual(756699.5918751, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToGibibytes_3() throws {
+		let result = DataStorage.Petabytes.toGibibytes(0.909)
+		XCTAssertEqual(846572.2203255, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToTerabytes_1() throws {
+		let result = DataStorage.Petabytes.toTerabytes(2.5)
+		XCTAssertEqual(2500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToTerabytes_2() throws {
+		let result = DataStorage.Petabytes.toTerabytes(8.1)
+		XCTAssertEqual(8100.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToTerabytes_3() throws {
+		let result = DataStorage.Petabytes.toTerabytes(90.9)
+		XCTAssertEqual(90900.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToTebibytes_1() throws {
+		let result = DataStorage.Petabytes.toTebibytes(98.76)
+		XCTAssertEqual(89821.69674709, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToTebibytes_2() throws {
+		let result = DataStorage.Petabytes.toTebibytes(4.5)
+		XCTAssertEqual(4092.726157978, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToTebibytes_3() throws {
+		let result = DataStorage.Petabytes.toTebibytes(1.1)
+		XCTAssertEqual(1000.44417195, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToPebibytes_1() throws {
+		let result = DataStorage.Petabytes.toPebibytes(333.0)
+		XCTAssertEqual(295.7634137601, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToPebibytes_2() throws {
+		let result = DataStorage.Petabytes.toPebibytes(5.08)
+		XCTAssertEqual(4.511946372077, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetabytesToPebibytes_3() throws {
+		let result = DataStorage.Petabytes.toPebibytes(55.55)
+		XCTAssertEqual(49.33831121434, result, accuracy: 0.01)
+	}
+
+}
+
+final class TebibitsTests: XCTestCase {
+	func testConvertKnownTebibitsToBits_1() throws {
+		let result = DataStorage.Tebibits.toBits(0.0917687439132351)
+		XCTAssertEqual(100900800999.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToBits_2() throws {
+		let result = DataStorage.Tebibits.toBits(0.00001)
+		XCTAssertEqual(10995116.28, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToBits_3() throws {
+		let result = DataStorage.Tebibits.toBits(0.455293685081415)
+		XCTAssertEqual(500600700800.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToKilobits_1() throws {
+		let result = DataStorage.Tebibits.toKilobits(0.0006)
+		XCTAssertEqual(659706.977, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToKilobits_2() throws {
+		let result = DataStorage.Tebibits.toKilobits(0.000333)
+		XCTAssertEqual(366137.3720494, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToKilobits_3() throws {
+		let result = DataStorage.Tebibits.toKilobits(0.0001999)
+		XCTAssertEqual(219792.3743924, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToKibibits_1() throws {
+		let result = DataStorage.Tebibits.toKibibits(0.00123)
+		XCTAssertEqual(1320702.444, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToKibibits_2() throws {
+		let result = DataStorage.Tebibits.toKibibits(0.0006)
+		XCTAssertEqual(644245.094, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToKibibits_3() throws {
+		let result = DataStorage.Tebibits.toKibibits(0.00012)
+		XCTAssertEqual(128849.01888, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToMegabits_1() throws {
+		let result = DataStorage.Tebibits.toMegabits(0.07)
+		XCTAssertEqual(76965.81, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToMegabits_2() throws {
+		let result = DataStorage.Tebibits.toMegabits(0.0023)
+		XCTAssertEqual(2528.87674, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToMegabits_3() throws {
+		let result = DataStorage.Tebibits.toMegabits(0.1234)
+		XCTAssertEqual(135679.7348676, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToMebibits_1() throws {
+		let result = DataStorage.Tebibits.toMebibits(0.09)
+		XCTAssertEqual(94371.84, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToMebibits_2() throws {
+		let result = DataStorage.Tebibits.toMebibits(0.333)
+		XCTAssertEqual(349175.808, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToMebibits_3() throws {
+		let result = DataStorage.Tebibits.toMebibits(0.909)
+		XCTAssertEqual(953155.584, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToGigabits_1() throws {
+		let result = DataStorage.Tebibits.toGigabits(0.3)
+		XCTAssertEqual(329.853, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToGigabits_2() throws {
+		let result = DataStorage.Tebibits.toGigabits(0.01)
+		XCTAssertEqual(10.99512, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToGigabits_3() throws {
+		let result = DataStorage.Tebibits.toGigabits(2.3)
+		XCTAssertEqual(2528.88, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToGibibits_1() throws {
+		let result = DataStorage.Tebibits.toGibibits(5.6)
+		XCTAssertEqual(5734.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToGibibits_2() throws {
+		let result = DataStorage.Tebibits.toGibibits(0.8)
+		XCTAssertEqual(819.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToGibibits_3() throws {
+		let result = DataStorage.Tebibits.toGibibits(12.4)
+		XCTAssertEqual(12697.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToTerabits_1() throws {
+		let result = DataStorage.Tebibits.toTerabits(23.0)
+		XCTAssertEqual(25.2888, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToTerabits_2() throws {
+		let result = DataStorage.Tebibits.toTerabits(1.9)
+		XCTAssertEqual(2.08907, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToTerabits_3() throws {
+		let result = DataStorage.Tebibits.toTerabits(2090.8)
+		XCTAssertEqual(2298.85891, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToPetabits_1() throws {
+		let result = DataStorage.Tebibits.toPetabits(6700.0)
+		XCTAssertEqual(7.366728, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToPetabits_2() throws {
+		let result = DataStorage.Tebibits.toPetabits(1234.5)
+		XCTAssertEqual(1.3573471, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToPetabits_3() throws {
+		let result = DataStorage.Tebibits.toPetabits(900.900)
+		XCTAssertEqual(0.99055003, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToPebibits_1() throws {
+		let result = DataStorage.Tebibits.toPebibits(100.0)
+		XCTAssertEqual(0.0976563, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToPebibits_2() throws {
+		let result = DataStorage.Tebibits.toPebibits(2048.0)
+		XCTAssertEqual(2.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToPebibits_3() throws {
+		let result = DataStorage.Tebibits.toPebibits(199.3)
+		XCTAssertEqual(0.19462891, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToBytes_1() throws {
+		let result = DataStorage.Tebibits.toBytes(0.0000011)
+		XCTAssertEqual(151182.8488192, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToBytes_2() throws {
+		let result = DataStorage.Tebibits.toBytes(9.09e-7)
+		XCTAssertEqual(124932.008706, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToBytes_3() throws {
+		let result = DataStorage.Tebibits.toBytes(0.0000025)
+		XCTAssertEqual(343597.38368, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToKilobytes_1() throws {
+		let result = DataStorage.Tebibits.toKilobytes(0.001)
+		XCTAssertEqual(137438.95, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToKilobytes_2() throws {
+		let result = DataStorage.Tebibits.toKilobytes(0.0078)
+		XCTAssertEqual(1072023.84, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToKilobytes_3() throws {
+		let result = DataStorage.Tebibits.toKilobytes(0.00988)
+		XCTAssertEqual(1357896.86, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToKibibytes_1() throws {
+		let result = DataStorage.Tebibits.toKibibytes(0.001234)
+		XCTAssertEqual(165624.676352, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToKibibytes_2() throws {
+		let result = DataStorage.Tebibits.toKibibytes(0.00366)
+		XCTAssertEqual(491236.88448, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToKibibytes_3() throws {
+		let result = DataStorage.Tebibits.toKibibytes(0.0011)
+		XCTAssertEqual(147639.5008, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToMegabytes_1() throws {
+		let result = DataStorage.Tebibits.toMegabytes(1.234)
+		XCTAssertEqual(169599.6685844, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToMegabytes_2() throws {
+		let result = DataStorage.Tebibits.toMegabytes(0.81)
+		XCTAssertEqual(111325.5523123, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToMegabytes_3() throws {
+		let result = DataStorage.Tebibits.toMegabytes(6.7)
+		XCTAssertEqual(920840.9882624, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToMebibytes_1() throws {
+		let result = DataStorage.Tebibits.toMebibytes(0.08)
+		XCTAssertEqual(10485.76, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToMebibytes_2() throws {
+		let result = DataStorage.Tebibits.toMebibytes(0.0002)
+		XCTAssertEqual(26.2144, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToMebibytes_3() throws {
+		let result = DataStorage.Tebibits.toMebibytes(2.5)
+		XCTAssertEqual(327680.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToGigabytes_1() throws {
+		let result = DataStorage.Tebibits.toGigabytes(0.0002)
+		XCTAssertEqual(0.0274877907, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToGigabytes_2() throws {
+		let result = DataStorage.Tebibits.toGigabytes(3.4)
+		XCTAssertEqual(467.292, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToGigabytes_3() throws {
+		let result = DataStorage.Tebibits.toGigabytes(1.9)
+		XCTAssertEqual(261.134, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToGibibytes_1() throws {
+		let result = DataStorage.Tebibits.toGibibytes(12.0)
+		XCTAssertEqual(1536.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToGibibytes_2() throws {
+		let result = DataStorage.Tebibits.toGibibytes(900.1)
+		XCTAssertEqual(115212.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToGibibytes_3() throws {
+		let result = DataStorage.Tebibits.toGibibytes(78.3)
+		XCTAssertEqual(10022.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToTerabytes_1() throws {
+		let result = DataStorage.Tebibits.toTerabytes(78.3)
+		XCTAssertEqual(10.76147, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToTerabytes_2() throws {
+		let result = DataStorage.Tebibits.toTerabytes(7.1)
+		XCTAssertEqual(0.975817, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToTerabytes_3() throws {
+		let result = DataStorage.Tebibits.toTerabytes(12.9)
+		XCTAssertEqual(1.772962, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToTebibytes_1() throws {
+		let result = DataStorage.Tebibits.toTebibytes(233.0)
+		XCTAssertEqual(29.125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToTebibytes_2() throws {
+		let result = DataStorage.Tebibits.toTebibytes(9.1)
+		XCTAssertEqual(1.1375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToTebibytes_3() throws {
+		let result = DataStorage.Tebibits.toTebibytes(17.92)
+		XCTAssertEqual(2.24, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToPetabytes_1() throws {
+		let result = DataStorage.Tebibits.toPetabytes(178.0)
+		XCTAssertEqual(0.0244641, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToPetabytes_2() throws {
+		let result = DataStorage.Tebibits.toPetabytes(100.8)
+		XCTAssertEqual(0.013853847, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToPetabytes_3() throws {
+		let result = DataStorage.Tebibits.toPetabytes(90000.7)
+		XCTAssertEqual(12.36960202, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToPebibytes_1() throws {
+		let result = DataStorage.Tebibits.toPebibytes(900.1)
+		XCTAssertEqual(0.10987549, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToPebibytes_2() throws {
+		let result = DataStorage.Tebibits.toPebibytes(56000.0)
+		XCTAssertEqual(6.8359375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsToPebibytes_3() throws {
+		let result = DataStorage.Tebibits.toPebibytes(1234.56)
+		XCTAssertEqual(0.150703125, result, accuracy: 0.01)
+	}
+
+}
+
+final class TebibytesTests: XCTestCase {
+	func testConvertKnownTebibytesToBits_1() throws {
+		let result = DataStorage.Tebibytes.toBits(7.89e-8)
+		XCTAssertEqual(694011.7394522, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToBits_2() throws {
+		let result = DataStorage.Tebibytes.toBits(7.0e-8)
+		XCTAssertEqual(615726.5115546, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToBits_3() throws {
+		let result = DataStorage.Tebibytes.toBits(5.08e-8)
+		XCTAssertEqual(446841.5255282, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToKilobits_1() throws {
+		let result = DataStorage.Tebibytes.toKilobits(0.00001234)
+		XCTAssertEqual(108543.787894, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToKilobits_2() throws {
+		let result = DataStorage.Tebibytes.toKilobits(0.000012)
+		XCTAssertEqual(105553.1162665, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToKilobits_3() throws {
+		let result = DataStorage.Tebibytes.toKilobits(0.0000713)
+		XCTAssertEqual(627161.4324834, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToKibibits_1() throws {
+		let result = DataStorage.Tebibytes.toKibibits(0.000012)
+		XCTAssertEqual(103079.215104, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToKibibits_2() throws {
+		let result = DataStorage.Tebibytes.toKibibits(0.00001234)
+		XCTAssertEqual(105999.7928653, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToKibibits_3() throws {
+		let result = DataStorage.Tebibytes.toKibibits(0.0000333)
+		XCTAssertEqual(286044.8219136, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToMegabits_1() throws {
+		let result = DataStorage.Tebibytes.toMegabits(0.045)
+		XCTAssertEqual(395824.1859994, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToMegabits_2() throws {
+		let result = DataStorage.Tebibytes.toMegabits(0.07)
+		XCTAssertEqual(615726.5115546, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToMegabits_3() throws {
+		let result = DataStorage.Tebibytes.toMegabits(0.081)
+		XCTAssertEqual(712483.5347988, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToMebibits_1() throws {
+		let result = DataStorage.Tebibytes.toMebibits(0.0909)
+		XCTAssertEqual(762524.4672, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToMebibits_2() throws {
+		let result = DataStorage.Tebibytes.toMebibits(0.01234)
+		XCTAssertEqual(103515.42272, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToMebibits_3() throws {
+		let result = DataStorage.Tebibytes.toMebibits(0.0789)
+		XCTAssertEqual(661861.1712, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToGigabits_1() throws {
+		let result = DataStorage.Tebibytes.toGigabits(4.5)
+		XCTAssertEqual(39582.41859994, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToGigabits_2() throws {
+		let result = DataStorage.Tebibytes.toGigabits(71.3)
+		XCTAssertEqual(627161.4324834, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToGigabits_3() throws {
+		let result = DataStorage.Tebibytes.toGigabits(55.55)
+		XCTAssertEqual(488622.9673837, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToGibibits_1() throws {
+		let result = DataStorage.Tebibytes.toGibibits(55.55)
+		XCTAssertEqual(455065.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToGibibits_2() throws {
+		let result = DataStorage.Tebibytes.toGibibits(81.25)
+		XCTAssertEqual(665600.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToGibibits_3() throws {
+		let result = DataStorage.Tebibytes.toGibibits(0.7)
+		XCTAssertEqual(5734.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToTerabits_1() throws {
+		let result = DataStorage.Tebibytes.toTerabits(0.7)
+		XCTAssertEqual(6.157265115546, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToTerabits_2() throws {
+		let result = DataStorage.Tebibytes.toTerabits(98.76)
+		XCTAssertEqual(868.7021468733, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToTerabits_3() throws {
+		let result = DataStorage.Tebibytes.toTerabits(12.0)
+		XCTAssertEqual(105.5531162665, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToTebibits_1() throws {
+		let result = DataStorage.Tebibytes.toTebibits(333.0)
+		XCTAssertEqual(2664.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToTebibits_2() throws {
+		let result = DataStorage.Tebibytes.toTebibits(5.08)
+		XCTAssertEqual(40.64, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToTebibits_3() throws {
+		let result = DataStorage.Tebibytes.toTebibits(6.7)
+		XCTAssertEqual(53.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToPetabits_1() throws {
+		let result = DataStorage.Tebibytes.toPetabits(987.6)
+		XCTAssertEqual(8.687021468733, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToPetabits_2() throws {
+		let result = DataStorage.Tebibytes.toPetabits(713.0)
+		XCTAssertEqual(6.271614324834, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToPetabits_3() throws {
+		let result = DataStorage.Tebibytes.toPetabits(199.9)
+		XCTAssertEqual(1.758338995139, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToPebibits_1() throws {
+		let result = DataStorage.Tebibytes.toPebibits(670.0)
+		XCTAssertEqual(5.234375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToPebibits_2() throws {
+		let result = DataStorage.Tebibytes.toPebibits(1234.0)
+		XCTAssertEqual(9.640625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToPebibits_3() throws {
+		let result = DataStorage.Tebibytes.toPebibits(250.0)
+		XCTAssertEqual(1.953125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToBytes_1() throws {
+		let result = DataStorage.Tebibytes.toBytes(2.5e-7)
+		XCTAssertEqual(274877.906944, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToBytes_2() throws {
+		let result = DataStorage.Tebibytes.toBytes(7.0e-7)
+		XCTAssertEqual(769658.1394432, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToBytes_3() throws {
+		let result = DataStorage.Tebibytes.toBytes(9.09e-7)
+		XCTAssertEqual(999456.0696484, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToKilobytes_1() throws {
+		let result = DataStorage.Tebibytes.toKilobytes(0.000909)
+		XCTAssertEqual(999456.0696484, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToKilobytes_2() throws {
+		let result = DataStorage.Tebibytes.toKilobytes(0.00015)
+		XCTAssertEqual(164926.7441664, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToKilobytes_3() throws {
+		let result = DataStorage.Tebibytes.toKilobytes(0.000713)
+		XCTAssertEqual(783951.7906043, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToKibibytes_1() throws {
+		let result = DataStorage.Tebibytes.toKibibytes(0.00012)
+		XCTAssertEqual(128849.01888, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToKibibytes_2() throws {
+		let result = DataStorage.Tebibytes.toKibibytes(0.0001234)
+		XCTAssertEqual(132499.7410816, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToKibibytes_3() throws {
+		let result = DataStorage.Tebibytes.toKibibytes(0.00067)
+		XCTAssertEqual(719407.02208, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToMegabytes_1() throws {
+		let result = DataStorage.Tebibytes.toMegabytes(0.366)
+		XCTAssertEqual(402421.255766, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToMegabytes_2() throws {
+		let result = DataStorage.Tebibytes.toMegabytes(0.67)
+		XCTAssertEqual(736672.7906099, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToMegabytes_3() throws {
+		let result = DataStorage.Tebibytes.toMegabytes(0.25)
+		XCTAssertEqual(274877.906944, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToMebibytes_1() throws {
+		let result = DataStorage.Tebibytes.toMebibytes(0.7)
+		XCTAssertEqual(734003.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToMebibytes_2() throws {
+		let result = DataStorage.Tebibytes.toMebibytes(0.25)
+		XCTAssertEqual(262144.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToMebibytes_3() throws {
+		let result = DataStorage.Tebibytes.toMebibytes(0.909)
+		XCTAssertEqual(953155.584, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToGigabytes_1() throws {
+		let result = DataStorage.Tebibytes.toGigabytes(55.55)
+		XCTAssertEqual(61077.87092296, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToGigabytes_2() throws {
+		let result = DataStorage.Tebibytes.toGigabytes(812.5)
+		XCTAssertEqual(893353.197568, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToGigabytes_3() throws {
+		let result = DataStorage.Tebibytes.toGigabytes(333.0)
+		XCTAssertEqual(366137.3720494, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToGibibytes_1() throws {
+		let result = DataStorage.Tebibytes.toGibibytes(71.3)
+		XCTAssertEqual(73011.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToGibibytes_2() throws {
+		let result = DataStorage.Tebibytes.toGibibytes(7.89)
+		XCTAssertEqual(8079.36, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToGibibytes_3() throws {
+		let result = DataStorage.Tebibytes.toGibibytes(123.4)
+		XCTAssertEqual(126361.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToTerabytes_1() throws {
+		let result = DataStorage.Tebibytes.toTerabytes(42.195)
+		XCTAssertEqual(46.39389313401, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToTerabytes_2() throws {
+		let result = DataStorage.Tebibytes.toTerabytes(6.7)
+		XCTAssertEqual(7.366727906099, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToTerabytes_3() throws {
+		let result = DataStorage.Tebibytes.toTerabytes(17.0)
+		XCTAssertEqual(18.69169767219, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToPetabytes_1() throws {
+		let result = DataStorage.Tebibytes.toPetabytes(6700.0)
+		XCTAssertEqual(7.366727906099, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToPetabytes_2() throws {
+		let result = DataStorage.Tebibytes.toPetabytes(3660.0)
+		XCTAssertEqual(4.02421255766, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToPetabytes_3() throws {
+		let result = DataStorage.Tebibytes.toPetabytes(7890.0)
+		XCTAssertEqual(8.675146743153, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToPebibytes_1() throws {
+		let result = DataStorage.Tebibytes.toPebibytes(9090.0)
+		XCTAssertEqual(8.876953125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToPebibytes_2() throws {
+		let result = DataStorage.Tebibytes.toPebibytes(7130.0)
+		XCTAssertEqual(6.962890625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesToPebibytes_3() throws {
+		let result = DataStorage.Tebibytes.toPebibytes(1100.0)
+		XCTAssertEqual(1.07421875, result, accuracy: 0.01)
 	}
 
 }
@@ -1415,6 +6403,21 @@ final class TerabitsTests: XCTestCase {
 		XCTAssertEqual(90000.0, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownTerabitsToKibibits_1() throws {
+		let result = DataStorage.Terabits.toKibibits(0.0009)
+		XCTAssertEqual(878906.25, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToKibibits_2() throws {
+		let result = DataStorage.Terabits.toKibibits(6.1e-6)
+		XCTAssertEqual(5957.031, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToKibibits_3() throws {
+		let result = DataStorage.Terabits.toKibibits(12.0e-9)
+		XCTAssertEqual(11.71875, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownTerabitsToMegabits_1() throws {
 		let result = DataStorage.Terabits.toMegabits(0.09)
 		XCTAssertEqual(90000.0, result, accuracy: 0.01)
@@ -1428,6 +6431,21 @@ final class TerabitsTests: XCTestCase {
 	func testConvertKnownTerabitsToMegabits_3() throws {
 		let result = DataStorage.Terabits.toMegabits(0.0123)
 		XCTAssertEqual(12300.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToMebibits_1() throws {
+		let result = DataStorage.Terabits.toMebibits(4.6e-3)
+		XCTAssertEqual(4386.9, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToMebibits_2() throws {
+		let result = DataStorage.Terabits.toMebibits(0.00123)
+		XCTAssertEqual(1173.0194092, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToMebibits_3() throws {
+		let result = DataStorage.Terabits.toMebibits(0.1234)
+		XCTAssertEqual(117683.4106445, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownTerabitsToGigabits_1() throws {
@@ -1445,6 +6463,81 @@ final class TerabitsTests: XCTestCase {
 		XCTAssertEqual(8190.0, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownTerabitsToGibibits_1() throws {
+		let result = DataStorage.Terabits.toGibibits(812.5)
+		XCTAssertEqual(756699.5918751, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToGibibits_2() throws {
+		let result = DataStorage.Terabits.toGibibits(333.0)
+		XCTAssertEqual(310130.417347, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToGibibits_3() throws {
+		let result = DataStorage.Terabits.toGibibits(123.4)
+		XCTAssertEqual(114925.2057076, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToTebibits_1() throws {
+		let result = DataStorage.Terabits.toTebibits(8.1)
+		XCTAssertEqual(7.366907084361, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToTebibits_2() throws {
+		let result = DataStorage.Terabits.toTebibits(36.6)
+		XCTAssertEqual(33.28750608489, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToTebibits_3() throws {
+		let result = DataStorage.Terabits.toTebibits(150.0)
+		XCTAssertEqual(136.4242052659, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToPetabits_1() throws {
+		let result = DataStorage.Terabits.toPetabits(5080.0)
+		XCTAssertEqual(5.08, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToPetabits_2() throws {
+		let result = DataStorage.Terabits.toPetabits(7130.0)
+		XCTAssertEqual(7.13, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToPetabits_3() throws {
+		let result = DataStorage.Terabits.toPetabits(3660.0)
+		XCTAssertEqual(3.66, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToPebibits_1() throws {
+		let result = DataStorage.Terabits.toPebibits(7130.0)
+		XCTAssertEqual(6.332712132462, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToPebibits_2() throws {
+		let result = DataStorage.Terabits.toPebibits(3660.0)
+		XCTAssertEqual(3.250733016102, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToPebibits_3() throws {
+		let result = DataStorage.Terabits.toPebibits(1200.0)
+		XCTAssertEqual(1.06581410364, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToBytes_1() throws {
+		let result = DataStorage.Terabits.toBytes(0.000005555)
+		XCTAssertEqual(694375.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToBytes_2() throws {
+		let result = DataStorage.Terabits.toBytes(0.00000333)
+		XCTAssertEqual(416250.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToBytes_3() throws {
+		let result = DataStorage.Terabits.toBytes(0.0000045)
+		XCTAssertEqual(562500.0, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownTerabitsToKilobytes_1() throws {
 		let result = DataStorage.Terabits.toKilobytes(0.0009)
 		XCTAssertEqual(112500.0, result, accuracy: 0.01)
@@ -1458,6 +6551,21 @@ final class TerabitsTests: XCTestCase {
 	func testConvertKnownTerabitsToKilobytes_3() throws {
 		let result = DataStorage.Terabits.toKilobytes(0.001)
 		XCTAssertEqual(125000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToKibibytes_1() throws {
+		let result = DataStorage.Terabits.toKibibytes(0.001234)
+		XCTAssertEqual(150634.765625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToKibibytes_2() throws {
+		let result = DataStorage.Terabits.toKibibytes(0.0042195)
+		XCTAssertEqual(515075.6835938, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToKibibytes_3() throws {
+		let result = DataStorage.Terabits.toKibibytes(0.0017)
+		XCTAssertEqual(207519.53125, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownTerabitsToMegabytes_1() throws {
@@ -1475,6 +6583,21 @@ final class TerabitsTests: XCTestCase {
 		XCTAssertEqual(875.0, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownTerabitsToMebibytes_1() throws {
+		let result = DataStorage.Terabits.toMebibytes(0.9876)
+		XCTAssertEqual(117731.0943604, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToMebibytes_2() throws {
+		let result = DataStorage.Terabits.toMebibytes(3.33)
+		XCTAssertEqual(396966.9342041, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToMebibytes_3() throws {
+		let result = DataStorage.Terabits.toMebibytes(1.999)
+		XCTAssertEqual(238299.369812, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownTerabitsToGigabytes_1() throws {
 		let result = DataStorage.Terabits.toGigabytes(0.009)
 		XCTAssertEqual(1.125, result, accuracy: 0.01)
@@ -1488,6 +6611,21 @@ final class TerabitsTests: XCTestCase {
 	func testConvertKnownTerabitsToGigabytes_3() throws {
 		let result = DataStorage.Terabits.toGigabytes(8.1e-3)
 		XCTAssertEqual(1.0125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToGibibytes_1() throws {
+		let result = DataStorage.Terabits.toGibibytes(6.7)
+		XCTAssertEqual(779.9826562405, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToGibibytes_2() throws {
+		let result = DataStorage.Terabits.toGibibytes(19.99)
+		XCTAssertEqual(2327.14228332, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToGibibytes_3() throws {
+		let result = DataStorage.Terabits.toGibibytes(90.9)
+		XCTAssertEqual(10582.15275407, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownTerabitsToTerabytes_1() throws {
@@ -1505,34 +6643,49 @@ final class TerabitsTests: XCTestCase {
 		XCTAssertEqual(0.1, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownTerabitsToKibibits_1() throws {
-		let result = DataStorage.Terabits.toKibibits(0.0009)
-		XCTAssertEqual(878906.25, result, accuracy: 0.01)
+	func testConvertKnownTerabitsToTebibytes_1() throws {
+		let result = DataStorage.Terabits.toTebibytes(50.8)
+		XCTAssertEqual(5.775291356258, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownTerabitsToKibibits_2() throws {
-		let result = DataStorage.Terabits.toKibibits(6.1e-6)
-		XCTAssertEqual(5957.031, result, accuracy: 0.01)
+	func testConvertKnownTerabitsToTebibytes_2() throws {
+		let result = DataStorage.Terabits.toTebibytes(42.195)
+		XCTAssertEqual(4.797016117664, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownTerabitsToKibibits_3() throws {
-		let result = DataStorage.Terabits.toKibibits(12e-9)
-		XCTAssertEqual(11.71875, result, accuracy: 0.01)
+	func testConvertKnownTerabitsToTebibytes_3() throws {
+		let result = DataStorage.Terabits.toTebibytes(36.6)
+		XCTAssertEqual(4.160938260611, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownTerabitsToMebibits_1() throws {
-		let result = DataStorage.Terabits.toMebibits(0.9)
-		XCTAssertEqual(858306.59999, result, accuracy: 0.01)
+	func testConvertKnownTerabitsToPetabytes_1() throws {
+		let result = DataStorage.Terabits.toPetabytes(78900.0)
+		XCTAssertEqual(9.8625, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownTerabitsToMebibits_2() throws {
-		let result = DataStorage.Terabits.toMebibits(4.6e-3)
-		XCTAssertEqual(4386.9, result, accuracy: 0.01)
+	func testConvertKnownTerabitsToPetabytes_2() throws {
+		let result = DataStorage.Terabits.toPetabytes(9876.0)
+		XCTAssertEqual(1.2345, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownTerabitsToMebibits_3() throws {
-		let result = DataStorage.Terabits.toMebibits(0.00123)
-		XCTAssertEqual(1173.0194092, result, accuracy: 0.01)
+	func testConvertKnownTerabitsToPetabytes_3() throws {
+		let result = DataStorage.Terabits.toPetabytes(25000.0)
+		XCTAssertEqual(3.125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToPebibytes_1() throws {
+		let result = DataStorage.Terabits.toPebibytes(12340.0)
+		XCTAssertEqual(1.370015212387, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToPebibytes_2() throws {
+		let result = DataStorage.Terabits.toPebibytes(64000.0)
+		XCTAssertEqual(7.105427357601, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabitsToPebibytes_3() throws {
+		let result = DataStorage.Terabits.toPebibytes(81250.0)
+		XCTAssertEqual(9.020562075079, result, accuracy: 0.01)
 	}
 
 }
@@ -1568,6 +6721,21 @@ final class TerabytesTests: XCTestCase {
 		XCTAssertEqual(488000.0, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownTerabytesToKibibits_1() throws {
+		let result = DataStorage.Terabytes.toKibibits(0.0009)
+		XCTAssertEqual(7031250.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabytesToKibibits_2() throws {
+		let result = DataStorage.Terabytes.toKibibits(1.23e-5)
+		XCTAssertEqual(96093.75, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabytesToKibibits_3() throws {
+		let result = DataStorage.Terabytes.toKibibits(0.0001)
+		XCTAssertEqual(781250.0, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownTerabytesToMegabits_1() throws {
 		let result = DataStorage.Terabytes.toMegabits(0.005)
 		XCTAssertEqual(40000.0, result, accuracy: 0.01)
@@ -1583,19 +6751,49 @@ final class TerabytesTests: XCTestCase {
 		XCTAssertEqual(480.0, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownTerabytesToMebibits_1() throws {
+		let result = DataStorage.Terabytes.toMebibits(0.008)
+		XCTAssertEqual(61035.156, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabytesToMebibits_2() throws {
+		let result = DataStorage.Terabytes.toMebibits(2.0)
+		XCTAssertEqual(15258789.0625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabytesToMebibits_3() throws {
+		let result = DataStorage.Terabytes.toMebibits(0.067)
+		XCTAssertEqual(511169.4335938, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownTerabytesToGigabits_1() throws {
 		let result = DataStorage.Terabytes.toGigabits(0.008)
 		XCTAssertEqual(64.0, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownTerabytesToGigabits_2() throws {
-		let result = DataStorage.Terabytes.toGigabits(3e-7)
+		let result = DataStorage.Terabytes.toGigabits(3.0e-7)
 		XCTAssertEqual(0.0024, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownTerabytesToGigabits_3() throws {
 		let result = DataStorage.Terabytes.toGigabits(0.00023)
 		XCTAssertEqual(1.84, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabytesToGibibits_1() throws {
+		let result = DataStorage.Terabytes.toGibibits(3.3)
+		XCTAssertEqual(24586.91596985, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabytesToGibibits_2() throws {
+		let result = DataStorage.Terabytes.toGibibits(12.0)
+		XCTAssertEqual(89406.96716309, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabytesToGibibits_3() throws {
+		let result = DataStorage.Terabytes.toGibibits(2.5)
+		XCTAssertEqual(18626.45149231, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownTerabytesToTerabits_1() throws {
@@ -1613,6 +6811,66 @@ final class TerabytesTests: XCTestCase {
 		XCTAssertEqual(6400.0, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownTerabytesToTebibits_1() throws {
+		let result = DataStorage.Terabytes.toTebibits(4.5)
+		XCTAssertEqual(32.74180926383, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabytesToTebibits_2() throws {
+		let result = DataStorage.Terabytes.toTebibits(3.3)
+		XCTAssertEqual(24.01066012681, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabytesToTebibits_3() throws {
+		let result = DataStorage.Terabytes.toTebibits(0.7)
+		XCTAssertEqual(5.093170329928, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabytesToPetabits_1() throws {
+		let result = DataStorage.Terabytes.toPetabits(1200.0)
+		XCTAssertEqual(9.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabytesToPetabits_2() throws {
+		let result = DataStorage.Terabytes.toPetabits(812.5)
+		XCTAssertEqual(6.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabytesToPetabits_3() throws {
+		let result = DataStorage.Terabytes.toPetabits(987.6)
+		XCTAssertEqual(7.9008, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabytesToPebibits_1() throws {
+		let result = DataStorage.Terabytes.toPebibits(640.0)
+		XCTAssertEqual(4.547473508865, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabytesToPebibits_2() throws {
+		let result = DataStorage.Terabytes.toPebibits(1234.0)
+		XCTAssertEqual(8.76809735928, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabytesToPebibits_3() throws {
+		let result = DataStorage.Terabytes.toPebibits(199.9)
+		XCTAssertEqual(1.420374928784, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabytesToBytes_1() throws {
+		let result = DataStorage.Terabytes.toBytes(7.13e-7)
+		XCTAssertEqual(713000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabytesToBytes_2() throws {
+		let result = DataStorage.Terabytes.toBytes(4.5e-7)
+		XCTAssertEqual(450000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabytesToBytes_3() throws {
+		let result = DataStorage.Terabytes.toBytes(2.5e-7)
+		XCTAssertEqual(250000.0, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownTerabytesToKilobytes_1() throws {
 		let result = DataStorage.Terabytes.toKilobytes(0.0009)
 		XCTAssertEqual(900000.0, result, accuracy: 0.01)
@@ -1628,6 +6886,21 @@ final class TerabytesTests: XCTestCase {
 		XCTAssertEqual(630000.0, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownTerabytesToKibibytes_1() throws {
+		let result = DataStorage.Terabytes.toKibibytes(0.0001999)
+		XCTAssertEqual(195214.84375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabytesToKibibytes_2() throws {
+		let result = DataStorage.Terabytes.toKibibytes(0.0001234)
+		XCTAssertEqual(120507.8125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabytesToKibibytes_3() throws {
+		let result = DataStorage.Terabytes.toKibibytes(0.000789)
+		XCTAssertEqual(770507.8125, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownTerabytesToMegabytes_1() throws {
 		let result = DataStorage.Terabytes.toMegabytes(0.009)
 		XCTAssertEqual(9000.0, result, accuracy: 0.01)
@@ -1640,7 +6913,22 @@ final class TerabytesTests: XCTestCase {
 
 	func testConvertKnownTerabytesToMegabytes_3() throws {
 		let result = DataStorage.Terabytes.toMegabytes(2.0)
-		XCTAssertEqual(2e+6, result, accuracy: 0.01)
+		XCTAssertEqual(2.0e+6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabytesToMebibytes_1() throws {
+		let result = DataStorage.Terabytes.toMebibytes(0.25)
+		XCTAssertEqual(238418.5791016, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabytesToMebibytes_2() throws {
+		let result = DataStorage.Terabytes.toMebibytes(0.11)
+		XCTAssertEqual(104904.1748047, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabytesToMebibytes_3() throws {
+		let result = DataStorage.Terabytes.toMebibytes(0.909)
+		XCTAssertEqual(866889.9536133, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownTerabytesToGigabytes_1() throws {
@@ -1658,34 +6946,64 @@ final class TerabytesTests: XCTestCase {
 		XCTAssertEqual(12.3, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownTerabytesToKibibits_1() throws {
-		let result = DataStorage.Terabytes.toKibibits(0.0009)
-		XCTAssertEqual(7031250.0, result, accuracy: 0.01)
+	func testConvertKnownTerabytesToGibibytes_1() throws {
+		let result = DataStorage.Terabytes.toGibibytes(123.4)
+		XCTAssertEqual(114925.2057076, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownTerabytesToKibibits_2() throws {
-		let result = DataStorage.Terabytes.toKibibits(1.23e-5)
-		XCTAssertEqual(96093.75, result, accuracy: 0.01)
+	func testConvertKnownTerabytesToGibibytes_2() throws {
+		let result = DataStorage.Terabytes.toGibibytes(98.76)
+		XCTAssertEqual(91977.41746902, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownTerabytesToKibibits_3() throws {
-		let result = DataStorage.Terabytes.toKibibits(0.0001)
-		XCTAssertEqual(781250.0, result, accuracy: 0.01)
+	func testConvertKnownTerabytesToGibibytes_3() throws {
+		let result = DataStorage.Terabytes.toGibibytes(8.1)
+		XCTAssertEqual(7543.712854385, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownTerabytesToMebibits_1() throws {
-		let result = DataStorage.Terabytes.toMebibits(0.01)
-		XCTAssertEqual(76293.95, result, accuracy: 0.01)
+	func testConvertKnownTerabytesToTebibytes_1() throws {
+		let result = DataStorage.Terabytes.toTebibytes(12.0)
+		XCTAssertEqual(10.91393642128, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownTerabytesToMebibits_2() throws {
-		let result = DataStorage.Terabytes.toMebibits(0.008)
-		XCTAssertEqual(61035.156, result, accuracy: 0.01)
+	func testConvertKnownTerabytesToTebibytes_2() throws {
+		let result = DataStorage.Terabytes.toTebibytes(5.08)
+		XCTAssertEqual(4.620233085006, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownTerabytesToMebibits_3() throws {
-		let result = DataStorage.Terabytes.toMebibits(2.0)
-		XCTAssertEqual(15258789.0625, result, accuracy: 0.01)
+	func testConvertKnownTerabytesToTebibytes_3() throws {
+		let result = DataStorage.Terabytes.toTebibytes(7.0)
+		XCTAssertEqual(6.36646291241, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabytesToPetabytes_1() throws {
+		let result = DataStorage.Terabytes.toPetabytes(9090.0)
+		XCTAssertEqual(9.09, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabytesToPetabytes_2() throws {
+		let result = DataStorage.Terabytes.toPetabytes(2500.0)
+		XCTAssertEqual(2.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabytesToPetabytes_3() throws {
+		let result = DataStorage.Terabytes.toPetabytes(3660.0)
+		XCTAssertEqual(3.66, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabytesToPebibytes_1() throws {
+		let result = DataStorage.Terabytes.toPebibytes(4500.0)
+		XCTAssertEqual(3.996802888651, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabytesToPebibytes_2() throws {
+		let result = DataStorage.Terabytes.toPebibytes(7130.0)
+		XCTAssertEqual(6.332712132462, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTerabytesToPebibytes_3() throws {
+		let result = DataStorage.Terabytes.toPebibytes(5555.0)
+		XCTAssertEqual(4.933831121434, result, accuracy: 0.01)
 	}
 
 }

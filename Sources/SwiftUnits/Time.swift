@@ -11,16 +11,16 @@ public final class Time {
 		@available(*, unavailable) private init() {}
 
 		public static func toNanoseconds(_ value : Double) -> Double {
-			return value * 3.154e+18;
+			return value * 3.1536e+18;
 		}
 		public static func toMicroseconds(_ value : Double) -> Double {
-			return value * 3.154e+15;
+			return value * 3153600000000000.0;
 		}
 		public static func toMilliseconds(_ value : Double) -> Double {
-			return value * 3.154e+12;
+			return value * 3153600000000.0;
 		}
 		public static func toSeconds(_ value : Double) -> Double {
-			return value * 3.154e+9;
+			return value * 3153600000.0;
 		}
 		public static func toMinutes(_ value : Double) -> Double {
 			return value * 5.256e+7;
@@ -32,7 +32,7 @@ public final class Time {
 			return value * 36500.0;
 		}
 		public static func toWeeks(_ value : Double) -> Double {
-			return value * 5214.29;
+			return value * 5214.2857142857143;
 		}
 		public static func toMonths(_ value : Double) -> Double {
 			return value * 1200.0;
@@ -70,7 +70,7 @@ public final class Time {
 			return value / 7.0;
 		}
 		public static func toMonths(_ value : Double) -> Double {
-			return value / 30.4167;
+			return value / 30.416666666666667;
 		}
 		public static func toYears(_ value : Double) -> Double {
 			return value / 365.0;
@@ -87,16 +87,16 @@ public final class Time {
 		@available(*, unavailable) private init() {}
 
 		public static func toNanoseconds(_ value : Double) -> Double {
-			return value * 3.154e+17;
+			return value * 315360000000000000.0;
 		}
 		public static func toMicroseconds(_ value : Double) -> Double {
-			return value * 3.154e+14;
+			return value * 315360000000000.0;
 		}
 		public static func toMilliseconds(_ value : Double) -> Double {
-			return value * 3.154e+11;
+			return value * 315360000000.0;
 		}
 		public static func toSeconds(_ value : Double) -> Double {
-			return value * 3.154e+8;
+			return value * 315360000.0;
 		}
 		public static func toMinutes(_ value : Double) -> Double {
 			return value * 5.256e+6;
@@ -108,7 +108,7 @@ public final class Time {
 			return value * 3650.0;
 		}
 		public static func toWeeks(_ value : Double) -> Double {
-			return value * 521.429;
+			return value * 521.42857142857143;
 		}
 		public static func toMonths(_ value : Double) -> Double {
 			return value * 120.0;
@@ -146,7 +146,7 @@ public final class Time {
 			return value / 168.0;
 		}
 		public static func toMonths(_ value : Double) -> Double {
-			return value / 730.001;
+			return value / 730.0;
 		}
 		public static func toYears(_ value : Double) -> Double {
 			return value / 8760.0;
@@ -169,10 +169,10 @@ public final class Time {
 			return value / 1000.0;
 		}
 		public static func toSeconds(_ value : Double) -> Double {
-			return value / 1e+6;
+			return value / 1.0e+6;
 		}
 		public static func toMinutes(_ value : Double) -> Double {
-			return value / 6e+7;
+			return value / 6.0e+7;
 		}
 		public static func toHours(_ value : Double) -> Double {
 			return value / 3.6e+9;
@@ -184,16 +184,16 @@ public final class Time {
 			return value / 6.048e+11;
 		}
 		public static func toMonths(_ value : Double) -> Double {
-			return value / 2629746000000.0;
+			return value / 2.628e+12;
 		}
 		public static func toYears(_ value : Double) -> Double {
-			return value / 3.154e+13;
+			return value / 31536000000000.0;
 		}
 		public static func toDecades(_ value : Double) -> Double {
-			return value / 3.154e+14;
+			return value / 315360000000000.0;
 		}
 		public static func toCenturies(_ value : Double) -> Double {
-			return value / 3.154e+15;
+			return value / 3153600000000000.0;
 		}
 	}
 
@@ -201,7 +201,7 @@ public final class Time {
 		@available(*, unavailable) private init() {}
 
 		public static func toNanoseconds(_ value : Double) -> Double {
-			return value * 1e+6;
+			return value * 1.0e+6;
 		}
 		public static func toMicroseconds(_ value : Double) -> Double {
 			return value * 1000.0;
@@ -222,16 +222,16 @@ public final class Time {
 			return value / 6.048e+8;
 		}
 		public static func toMonths(_ value : Double) -> Double {
-			return value / 2629746000.0;
+			return value / 2.628e+9;
 		}
 		public static func toYears(_ value : Double) -> Double {
-			return value / 31556952000.0;
+			return value / 31536000000.0;
 		}
 		public static func toDecades(_ value : Double) -> Double {
-			return value / 3.154e+11;
+			return value / 315360000000.0;
 		}
 		public static func toCenturies(_ value : Double) -> Double {
-			return value / 3.154e+12;
+			return value / 3153600000000.0;
 		}
 	}
 
@@ -239,10 +239,10 @@ public final class Time {
 		@available(*, unavailable) private init() {}
 
 		public static func toNanoseconds(_ value : Double) -> Double {
-			return value * 6e+10;
+			return value * 6.0e+10;
 		}
 		public static func toMicroseconds(_ value : Double) -> Double {
-			return value * 6e+7;
+			return value * 6.0e+7;
 		}
 		public static func toMilliseconds(_ value : Double) -> Double {
 			return value * 60000.0;
@@ -277,13 +277,13 @@ public final class Time {
 		@available(*, unavailable) private init() {}
 
 		public static func toNanoseconds(_ value : Double) -> Double {
-			return value * 2629746000000000.0;
+			return value * 2.628e+15;
 		}
 		public static func toMicroseconds(_ value : Double) -> Double {
-			return value * 2629746000000.0;
+			return value * 2.628e+12;
 		}
 		public static func toMilliseconds(_ value : Double) -> Double {
-			return value * 2629746000.0;
+			return value * 2.628e+9;
 		}
 		public static func toSeconds(_ value : Double) -> Double {
 			return value * 2.628e+6;
@@ -292,13 +292,13 @@ public final class Time {
 			return value * 43800.0;
 		}
 		public static func toHours(_ value : Double) -> Double {
-			return value * 730.001;
+			return value * 730.0;
 		}
 		public static func toDays(_ value : Double) -> Double {
-			return value * 30.4167;
+			return value * 30.416666666666667;
 		}
 		public static func toWeeks(_ value : Double) -> Double {
-			return value * 4.34524;
+			return value * 4.3452380952380952;
 		}
 		public static func toYears(_ value : Double) -> Double {
 			return value / 12.0;
@@ -318,13 +318,13 @@ public final class Time {
 			return value / 1000.0;
 		}
 		public static func toMilliseconds(_ value : Double) -> Double {
-			return value / 1e+6;
+			return value / 1.0e+6;
 		}
 		public static func toSeconds(_ value : Double) -> Double {
-			return value / 1e+9;
+			return value / 1.0e+9;
 		}
 		public static func toMinutes(_ value : Double) -> Double {
-			return value / 6e+10;
+			return value / 6.0e+10;
 		}
 		public static func toHours(_ value : Double) -> Double {
 			return value / 3.6e+12;
@@ -336,16 +336,16 @@ public final class Time {
 			return value / 6.048e+14;
 		}
 		public static func toMonths(_ value : Double) -> Double {
-			return value / 2629746000000000.0;
+			return value / 2.628e+15;
 		}
 		public static func toYears(_ value : Double) -> Double {
-			return value / 3.154e+16;
+			return value / 31536000000000000.0;
 		}
 		public static func toDecades(_ value : Double) -> Double {
-			return value / 3.154e+17;
+			return value / 315360000000000000.0;
 		}
 		public static func toCenturies(_ value : Double) -> Double {
-			return value / 3.154e+18;
+			return value / 3.1536e+18;
 		}
 	}
 
@@ -353,10 +353,10 @@ public final class Time {
 		@available(*, unavailable) private init() {}
 
 		public static func toNanoseconds(_ value : Double) -> Double {
-			return value * 1e+9;
+			return value * 1.0e+9;
 		}
 		public static func toMicroseconds(_ value : Double) -> Double {
-			return value * 1e+6;
+			return value * 1.0e+6;
 		}
 		public static func toMilliseconds(_ value : Double) -> Double {
 			return value * 1000.0;
@@ -380,10 +380,10 @@ public final class Time {
 			return value / 3.1536e+7;
 		}
 		public static func toDecades(_ value : Double) -> Double {
-			return value / 3.154e+8;
+			return value / 315360000.0;
 		}
 		public static func toCenturies(_ value : Double) -> Double {
-			return value / 3.154e+9;
+			return value / 3153600000.0;
 		}
 	}
 
@@ -412,16 +412,16 @@ public final class Time {
 			return value * 7.0;
 		}
 		public static func toMonths(_ value : Double) -> Double {
-			return value / 4.34524;
+			return value / 4.3452380952380952;
 		}
 		public static func toYears(_ value : Double) -> Double {
-			return value / 52.143;
+			return value / 52.142857142857143;
 		}
 		public static func toDecades(_ value : Double) -> Double {
-			return value / 521.429;
+			return value / 521.42857142857143;
 		}
 		public static func toCenturies(_ value : Double) -> Double {
-			return value / 5214.29;
+			return value / 5214.2857142857143;
 		}
 	}
 
@@ -429,13 +429,13 @@ public final class Time {
 		@available(*, unavailable) private init() {}
 
 		public static func toNanoseconds(_ value : Double) -> Double {
-			return value * 3.154e+16;
+			return value * 31536000000000000.0;
 		}
 		public static func toMicroseconds(_ value : Double) -> Double {
-			return value * 3.154e+13;
+			return value * 31536000000000.0;
 		}
 		public static func toMilliseconds(_ value : Double) -> Double {
-			return value * 31556952000.0;
+			return value * 31536000000.0;
 		}
 		public static func toSeconds(_ value : Double) -> Double {
 			return value * 3.1536e+7;
@@ -450,7 +450,7 @@ public final class Time {
 			return value * 365.0;
 		}
 		public static func toWeeks(_ value : Double) -> Double {
-			return value * 52.143;
+			return value * 52.142857142857143;
 		}
 		public static func toMonths(_ value : Double) -> Double {
 			return value * 12.0;

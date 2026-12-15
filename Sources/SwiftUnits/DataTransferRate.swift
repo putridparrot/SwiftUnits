@@ -14,30 +14,190 @@ public final class DataTransferRate {
 			return value / 1000.0;
 		}
 		public static func toMegaBitsPerSecond(_ value : Double) -> Double {
-			return value / 1e+6;
+			return value / 1.0e+6;
 		}
 		public static func toGigaBitsPerSecond(_ value : Double) -> Double {
-			return value / 1e+9;
+			return value / 1.0e+9;
 		}
 		public static func toTeraBitsPerSecond(_ value : Double) -> Double {
-			return value / 1e+12;
+			return value / 1.0e+12;
+		}
+		public static func toPetaBitsPerSecond(_ value : Double) -> Double {
+			return value / 1.0e+15;
 		}
 		public static func toKiloBytesPerSecond(_ value : Double) -> Double {
 			return value / 8000.0;
 		}
 		public static func toMegaBytesPerSecond(_ value : Double) -> Double {
-			return value / 8e+6;
+			return value / 8.0e+6;
 		}
 		public static func toGigaBytesPerSecond(_ value : Double) -> Double {
-			return value / 8e+9;
+			return value / 8.0e+9;
 		}
 		public static func toTeraBytesPerSecond(_ value : Double) -> Double {
-			return value / 8e+12;
+			return value / 8.0e+12;
+		}
+		public static func toPetaBytesPerSecond(_ value : Double) -> Double {
+			return value / 8.0e+15;
 		}
 		public static func toKibibitsPerSecond(_ value : Double) -> Double {
 			return value / 1024.0;
 		}
 		public static func toMebibitsPerSecond(_ value : Double) -> Double {
+			return value / 1048576.0;
+		}
+		public static func toGibibitsPerSecond(_ value : Double) -> Double {
+			return value / 1073741824.0;
+		}
+		public static func toTebibitsPerSecond(_ value : Double) -> Double {
+			return value / 1099511627776.0;
+		}
+		public static func toPebibitsPerSecond(_ value : Double) -> Double {
+			return value / 1125899906842624.0;
+		}
+		public static func toKibibytesPerSecond(_ value : Double) -> Double {
+			return value / 8192.0;
+		}
+		public static func toMebibytesPerSecond(_ value : Double) -> Double {
+			return value / 8388608.0;
+		}
+		public static func toGibibytesPerSecond(_ value : Double) -> Double {
+			return value / 8589934592.0;
+		}
+		public static func toTebibytesPerSecond(_ value : Double) -> Double {
+			return value / 8796093022208.0;
+		}
+		public static func toPebibytesPerSecond(_ value : Double) -> Double {
+			return value / 9007199254740992.0;
+		}
+	}
+
+	public final class GibibitsPerSecond {
+		@available(*, unavailable) private init() {}
+
+		public static func toBitsPerSecond(_ value : Double) -> Double {
+			return value * 1073741824.0;
+		}
+		public static func toKiloBitsPerSecond(_ value : Double) -> Double {
+			return value * 1073741.824;
+		}
+		public static func toMegaBitsPerSecond(_ value : Double) -> Double {
+			return value * 1073.741824;
+		}
+		public static func toGigaBitsPerSecond(_ value : Double) -> Double {
+			return value * 1.073741824;
+		}
+		public static func toTeraBitsPerSecond(_ value : Double) -> Double {
+			return value * 0.001073741824;
+		}
+		public static func toPetaBitsPerSecond(_ value : Double) -> Double {
+			return value * 0.000001073741824;
+		}
+		public static func toKiloBytesPerSecond(_ value : Double) -> Double {
+			return value * 134217.728;
+		}
+		public static func toMegaBytesPerSecond(_ value : Double) -> Double {
+			return value * 134.217728;
+		}
+		public static func toGigaBytesPerSecond(_ value : Double) -> Double {
+			return value * 0.134217728;
+		}
+		public static func toTeraBytesPerSecond(_ value : Double) -> Double {
+			return value * 0.000134217728;
+		}
+		public static func toPetaBytesPerSecond(_ value : Double) -> Double {
+			return value * 1.34217728e-7;
+		}
+		public static func toKibibitsPerSecond(_ value : Double) -> Double {
+			return value * 1048576.0;
+		}
+		public static func toMebibitsPerSecond(_ value : Double) -> Double {
+			return value * 1024.0;
+		}
+		public static func toTebibitsPerSecond(_ value : Double) -> Double {
+			return value / 1024.0;
+		}
+		public static func toPebibitsPerSecond(_ value : Double) -> Double {
+			return value / 1048576.0;
+		}
+		public static func toKibibytesPerSecond(_ value : Double) -> Double {
+			return value * 131072.0;
+		}
+		public static func toMebibytesPerSecond(_ value : Double) -> Double {
+			return value * 128.0;
+		}
+		public static func toGibibytesPerSecond(_ value : Double) -> Double {
+			return value / 8.0;
+		}
+		public static func toTebibytesPerSecond(_ value : Double) -> Double {
+			return value / 8192.0;
+		}
+		public static func toPebibytesPerSecond(_ value : Double) -> Double {
+			return value / 8388608.0;
+		}
+	}
+
+	public final class GibibytesPerSecond {
+		@available(*, unavailable) private init() {}
+
+		public static func toBitsPerSecond(_ value : Double) -> Double {
+			return value * 8589934592.0;
+		}
+		public static func toKiloBitsPerSecond(_ value : Double) -> Double {
+			return value * 8589934.592;
+		}
+		public static func toMegaBitsPerSecond(_ value : Double) -> Double {
+			return value * 8589.934592;
+		}
+		public static func toGigaBitsPerSecond(_ value : Double) -> Double {
+			return value * 8.589934592;
+		}
+		public static func toTeraBitsPerSecond(_ value : Double) -> Double {
+			return value * 0.008589934592;
+		}
+		public static func toPetaBitsPerSecond(_ value : Double) -> Double {
+			return value * 0.000008589934592;
+		}
+		public static func toKiloBytesPerSecond(_ value : Double) -> Double {
+			return value * 1073741.824;
+		}
+		public static func toMegaBytesPerSecond(_ value : Double) -> Double {
+			return value * 1073.741824;
+		}
+		public static func toGigaBytesPerSecond(_ value : Double) -> Double {
+			return value * 1.073741824;
+		}
+		public static func toTeraBytesPerSecond(_ value : Double) -> Double {
+			return value * 0.001073741824;
+		}
+		public static func toPetaBytesPerSecond(_ value : Double) -> Double {
+			return value * 0.000001073741824;
+		}
+		public static func toKibibitsPerSecond(_ value : Double) -> Double {
+			return value * 8388608.0;
+		}
+		public static func toMebibitsPerSecond(_ value : Double) -> Double {
+			return value * 8192.0;
+		}
+		public static func toGibibitsPerSecond(_ value : Double) -> Double {
+			return value * 8.0;
+		}
+		public static func toTebibitsPerSecond(_ value : Double) -> Double {
+			return value / 128.0;
+		}
+		public static func toPebibitsPerSecond(_ value : Double) -> Double {
+			return value / 131072.0;
+		}
+		public static func toKibibytesPerSecond(_ value : Double) -> Double {
+			return value * 1048576.0;
+		}
+		public static func toMebibytesPerSecond(_ value : Double) -> Double {
+			return value * 1024.0;
+		}
+		public static func toTebibytesPerSecond(_ value : Double) -> Double {
+			return value / 1024.0;
+		}
+		public static func toPebibytesPerSecond(_ value : Double) -> Double {
 			return value / 1048576.0;
 		}
 	}
@@ -46,16 +206,19 @@ public final class DataTransferRate {
 		@available(*, unavailable) private init() {}
 
 		public static func toBitsPerSecond(_ value : Double) -> Double {
-			return value * 1e+9;
+			return value * 1.0e+9;
 		}
 		public static func toKiloBitsPerSecond(_ value : Double) -> Double {
-			return value * 1e+6;
+			return value * 1.0e+6;
 		}
 		public static func toMegaBitsPerSecond(_ value : Double) -> Double {
 			return value * 1000.0;
 		}
 		public static func toTeraBitsPerSecond(_ value : Double) -> Double {
 			return value / 1000.0;
+		}
+		public static func toPetaBitsPerSecond(_ value : Double) -> Double {
+			return value / 1.0e+6;
 		}
 		public static func toKiloBytesPerSecond(_ value : Double) -> Double {
 			return value * 125000.0;
@@ -69,11 +232,38 @@ public final class DataTransferRate {
 		public static func toTeraBytesPerSecond(_ value : Double) -> Double {
 			return value / 8000.0;
 		}
+		public static func toPetaBytesPerSecond(_ value : Double) -> Double {
+			return value / 8.0e+6;
+		}
 		public static func toKibibitsPerSecond(_ value : Double) -> Double {
 			return value * 976562.5;
 		}
 		public static func toMebibitsPerSecond(_ value : Double) -> Double {
-			return value * 953.67431640625;
+			return value / 0.001048576;
+		}
+		public static func toGibibitsPerSecond(_ value : Double) -> Double {
+			return value / 1.073741824;
+		}
+		public static func toTebibitsPerSecond(_ value : Double) -> Double {
+			return value / 1099.511627776;
+		}
+		public static func toPebibitsPerSecond(_ value : Double) -> Double {
+			return value / 1125899.906842624;
+		}
+		public static func toKibibytesPerSecond(_ value : Double) -> Double {
+			return value / 0.000008192;
+		}
+		public static func toMebibytesPerSecond(_ value : Double) -> Double {
+			return value / 0.008388608;
+		}
+		public static func toGibibytesPerSecond(_ value : Double) -> Double {
+			return value / 8.589934592;
+		}
+		public static func toTebibytesPerSecond(_ value : Double) -> Double {
+			return value / 8796.093022208;
+		}
+		public static func toPebibytesPerSecond(_ value : Double) -> Double {
+			return value / 9007199.254740992;
 		}
 	}
 
@@ -81,10 +271,10 @@ public final class DataTransferRate {
 		@available(*, unavailable) private init() {}
 
 		public static func toBitsPerSecond(_ value : Double) -> Double {
-			return value * 8e+9;
+			return value * 8.0e+9;
 		}
 		public static func toKiloBitsPerSecond(_ value : Double) -> Double {
-			return value * 8e+6;
+			return value * 8.0e+6;
 		}
 		public static func toMegaBitsPerSecond(_ value : Double) -> Double {
 			return value * 8000.0;
@@ -95,8 +285,11 @@ public final class DataTransferRate {
 		public static func toTeraBitsPerSecond(_ value : Double) -> Double {
 			return value / 125.0;
 		}
+		public static func toPetaBitsPerSecond(_ value : Double) -> Double {
+			return value / 125000.0;
+		}
 		public static func toKiloBytesPerSecond(_ value : Double) -> Double {
-			return value * 1e+6;
+			return value * 1.0e+6;
 		}
 		public static func toMegaBytesPerSecond(_ value : Double) -> Double {
 			return value * 1000.0;
@@ -104,11 +297,38 @@ public final class DataTransferRate {
 		public static func toTeraBytesPerSecond(_ value : Double) -> Double {
 			return value / 1000.0;
 		}
+		public static func toPetaBytesPerSecond(_ value : Double) -> Double {
+			return value / 1.0e+6;
+		}
 		public static func toKibibitsPerSecond(_ value : Double) -> Double {
 			return value * 7812500.0;
 		}
 		public static func toMebibitsPerSecond(_ value : Double) -> Double {
-			return value * 7629.39;
+			return value / 0.000131072;
+		}
+		public static func toGibibitsPerSecond(_ value : Double) -> Double {
+			return value / 0.134217728;
+		}
+		public static func toTebibitsPerSecond(_ value : Double) -> Double {
+			return value / 137.438953472;
+		}
+		public static func toPebibitsPerSecond(_ value : Double) -> Double {
+			return value / 140737.488355328;
+		}
+		public static func toKibibytesPerSecond(_ value : Double) -> Double {
+			return value / 0.000001024;
+		}
+		public static func toMebibytesPerSecond(_ value : Double) -> Double {
+			return value / 0.001048576;
+		}
+		public static func toGibibytesPerSecond(_ value : Double) -> Double {
+			return value / 1.073741824;
+		}
+		public static func toTebibytesPerSecond(_ value : Double) -> Double {
+			return value / 1099.511627776;
+		}
+		public static func toPebibytesPerSecond(_ value : Double) -> Double {
+			return value / 1125899.906842624;
 		}
 	}
 
@@ -122,13 +342,16 @@ public final class DataTransferRate {
 			return value * 1.024;
 		}
 		public static func toMegaBitsPerSecond(_ value : Double) -> Double {
-			return value / 976.563;
+			return value * 0.001024;
 		}
 		public static func toGigaBitsPerSecond(_ value : Double) -> Double {
 			return value / 976562.5;
 		}
 		public static func toTeraBitsPerSecond(_ value : Double) -> Double {
 			return value / 976562500.0;
+		}
+		public static func toPetaBitsPerSecond(_ value : Double) -> Double {
+			return value / 976562500000.0;
 		}
 		public static func toKiloBytesPerSecond(_ value : Double) -> Double {
 			return value / 7.8125;
@@ -142,8 +365,100 @@ public final class DataTransferRate {
 		public static func toTeraBytesPerSecond(_ value : Double) -> Double {
 			return value / 7812500000.0;
 		}
+		public static func toPetaBytesPerSecond(_ value : Double) -> Double {
+			return value / 7812500000000.0;
+		}
 		public static func toMebibitsPerSecond(_ value : Double) -> Double {
 			return value / 1024.0;
+		}
+		public static func toGibibitsPerSecond(_ value : Double) -> Double {
+			return value / 1048576.0;
+		}
+		public static func toTebibitsPerSecond(_ value : Double) -> Double {
+			return value / 1073741824.0;
+		}
+		public static func toPebibitsPerSecond(_ value : Double) -> Double {
+			return value / 1099511627776.0;
+		}
+		public static func toKibibytesPerSecond(_ value : Double) -> Double {
+			return value / 8.0;
+		}
+		public static func toMebibytesPerSecond(_ value : Double) -> Double {
+			return value / 8192.0;
+		}
+		public static func toGibibytesPerSecond(_ value : Double) -> Double {
+			return value / 8388608.0;
+		}
+		public static func toTebibytesPerSecond(_ value : Double) -> Double {
+			return value / 8589934592.0;
+		}
+		public static func toPebibytesPerSecond(_ value : Double) -> Double {
+			return value / 8796093022208.0;
+		}
+	}
+
+	public final class KibibytesPerSecond {
+		@available(*, unavailable) private init() {}
+
+		public static func toBitsPerSecond(_ value : Double) -> Double {
+			return value * 8192.0;
+		}
+		public static func toKiloBitsPerSecond(_ value : Double) -> Double {
+			return value * 8.192;
+		}
+		public static func toMegaBitsPerSecond(_ value : Double) -> Double {
+			return value * 0.008192;
+		}
+		public static func toGigaBitsPerSecond(_ value : Double) -> Double {
+			return value * 0.000008192;
+		}
+		public static func toTeraBitsPerSecond(_ value : Double) -> Double {
+			return value * 8.192e-9;
+		}
+		public static func toPetaBitsPerSecond(_ value : Double) -> Double {
+			return value / 122070312500.0;
+		}
+		public static func toKiloBytesPerSecond(_ value : Double) -> Double {
+			return value * 1.024;
+		}
+		public static func toMegaBytesPerSecond(_ value : Double) -> Double {
+			return value * 0.001024;
+		}
+		public static func toGigaBytesPerSecond(_ value : Double) -> Double {
+			return value * 0.000001024;
+		}
+		public static func toTeraBytesPerSecond(_ value : Double) -> Double {
+			return value / 976562500.0;
+		}
+		public static func toPetaBytesPerSecond(_ value : Double) -> Double {
+			return value / 976562500000.0;
+		}
+		public static func toKibibitsPerSecond(_ value : Double) -> Double {
+			return value * 8.0;
+		}
+		public static func toMebibitsPerSecond(_ value : Double) -> Double {
+			return value / 128.0;
+		}
+		public static func toGibibitsPerSecond(_ value : Double) -> Double {
+			return value / 131072.0;
+		}
+		public static func toTebibitsPerSecond(_ value : Double) -> Double {
+			return value / 134217728.0;
+		}
+		public static func toPebibitsPerSecond(_ value : Double) -> Double {
+			return value / 137438953472.0;
+		}
+		public static func toMebibytesPerSecond(_ value : Double) -> Double {
+			return value / 1024.0;
+		}
+		public static func toGibibytesPerSecond(_ value : Double) -> Double {
+			return value / 1048576.0;
+		}
+		public static func toTebibytesPerSecond(_ value : Double) -> Double {
+			return value / 1073741824.0;
+		}
+		public static func toPebibytesPerSecond(_ value : Double) -> Double {
+			return value / 1099511627776.0;
 		}
 	}
 
@@ -157,10 +472,13 @@ public final class DataTransferRate {
 			return value / 1000.0;
 		}
 		public static func toGigaBitsPerSecond(_ value : Double) -> Double {
-			return value / 1e+6;
+			return value / 1.0e+6;
 		}
 		public static func toTeraBitsPerSecond(_ value : Double) -> Double {
-			return value / 1e+9;
+			return value / 1.0e+9;
+		}
+		public static func toPetaBitsPerSecond(_ value : Double) -> Double {
+			return value / 1.0e+12;
 		}
 		public static func toKiloBytesPerSecond(_ value : Double) -> Double {
 			return value / 8.0;
@@ -169,16 +487,43 @@ public final class DataTransferRate {
 			return value / 8000.0;
 		}
 		public static func toGigaBytesPerSecond(_ value : Double) -> Double {
-			return value / 8e+6;
+			return value / 8.0e+6;
 		}
 		public static func toTeraBytesPerSecond(_ value : Double) -> Double {
-			return value / 8e+9;
+			return value / 8.0e+9;
+		}
+		public static func toPetaBytesPerSecond(_ value : Double) -> Double {
+			return value / 8.0e+12;
 		}
 		public static func toKibibitsPerSecond(_ value : Double) -> Double {
 			return value / 1.024;
 		}
 		public static func toMebibitsPerSecond(_ value : Double) -> Double {
-			return value / 1048.58;
+			return value / 1048.576;
+		}
+		public static func toGibibitsPerSecond(_ value : Double) -> Double {
+			return value / 1073741.824;
+		}
+		public static func toTebibitsPerSecond(_ value : Double) -> Double {
+			return value / 1099511627.776;
+		}
+		public static func toPebibitsPerSecond(_ value : Double) -> Double {
+			return value / 1125899906842.624;
+		}
+		public static func toKibibytesPerSecond(_ value : Double) -> Double {
+			return value / 8.192;
+		}
+		public static func toMebibytesPerSecond(_ value : Double) -> Double {
+			return value / 8388.608;
+		}
+		public static func toGibibytesPerSecond(_ value : Double) -> Double {
+			return value / 8589934.592;
+		}
+		public static func toTebibytesPerSecond(_ value : Double) -> Double {
+			return value / 8796093022.208;
+		}
+		public static func toPebibytesPerSecond(_ value : Double) -> Double {
+			return value / 9007199254740.992;
 		}
 	}
 
@@ -200,20 +545,50 @@ public final class DataTransferRate {
 		public static func toTeraBitsPerSecond(_ value : Double) -> Double {
 			return value / 1.25e+8;
 		}
+		public static func toPetaBitsPerSecond(_ value : Double) -> Double {
+			return value / 1.25e+11;
+		}
 		public static func toMegaBytesPerSecond(_ value : Double) -> Double {
 			return value / 1000.0;
 		}
 		public static func toGigaBytesPerSecond(_ value : Double) -> Double {
-			return value / 1e+6;
+			return value / 1.0e+6;
 		}
 		public static func toTeraBytesPerSecond(_ value : Double) -> Double {
-			return value / 1e+9;
+			return value / 1.0e+9;
+		}
+		public static func toPetaBytesPerSecond(_ value : Double) -> Double {
+			return value / 1.0e+12;
 		}
 		public static func toKibibitsPerSecond(_ value : Double) -> Double {
 			return value * 7.8125;
 		}
 		public static func toMebibitsPerSecond(_ value : Double) -> Double {
-			return value * 0.00762939;
+			return value / 131.072;
+		}
+		public static func toGibibitsPerSecond(_ value : Double) -> Double {
+			return value / 134217.728;
+		}
+		public static func toTebibitsPerSecond(_ value : Double) -> Double {
+			return value / 137438953.472;
+		}
+		public static func toPebibitsPerSecond(_ value : Double) -> Double {
+			return value / 140737488355.328;
+		}
+		public static func toKibibytesPerSecond(_ value : Double) -> Double {
+			return value / 1.024;
+		}
+		public static func toMebibytesPerSecond(_ value : Double) -> Double {
+			return value / 1048.576;
+		}
+		public static func toGibibytesPerSecond(_ value : Double) -> Double {
+			return value / 1073741.824;
+		}
+		public static func toTebibytesPerSecond(_ value : Double) -> Double {
+			return value / 1099511627.776;
+		}
+		public static func toPebibytesPerSecond(_ value : Double) -> Double {
+			return value / 1125899906842.624;
 		}
 	}
 
@@ -224,31 +599,126 @@ public final class DataTransferRate {
 			return value * 1048576.0;
 		}
 		public static func toKiloBitsPerSecond(_ value : Double) -> Double {
-			return value * 1048.58;
+			return value * 1048.576;
 		}
 		public static func toMegaBitsPerSecond(_ value : Double) -> Double {
-			return value * 1.04858;
+			return value * 1.048576;
 		}
 		public static func toGigaBitsPerSecond(_ value : Double) -> Double {
-			return value / 953.67431640625;
+			return value * 0.001048576;
 		}
 		public static func toTeraBitsPerSecond(_ value : Double) -> Double {
-			return value / 953674.0;
+			return value * 0.000001048576;
+		}
+		public static func toPetaBitsPerSecond(_ value : Double) -> Double {
+			return value * 1.048576e-9;
 		}
 		public static func toKiloBytesPerSecond(_ value : Double) -> Double {
-			return value / 0.00762939;
+			return value * 131.072;
 		}
 		public static func toMegaBytesPerSecond(_ value : Double) -> Double {
-			return value / 7.62939;
+			return value * 0.131072;
 		}
 		public static func toGigaBytesPerSecond(_ value : Double) -> Double {
-			return value / 7629.39;
+			return value * 0.000131072;
 		}
 		public static func toTeraBytesPerSecond(_ value : Double) -> Double {
-			return value * 0.000000131072;
+			return value * 1.31072e-7;
+		}
+		public static func toPetaBytesPerSecond(_ value : Double) -> Double {
+			return value * 1.31072e-10;
 		}
 		public static func toKibibitsPerSecond(_ value : Double) -> Double {
 			return value * 1024.0;
+		}
+		public static func toGibibitsPerSecond(_ value : Double) -> Double {
+			return value / 1024.0;
+		}
+		public static func toTebibitsPerSecond(_ value : Double) -> Double {
+			return value / 1048576.0;
+		}
+		public static func toPebibitsPerSecond(_ value : Double) -> Double {
+			return value / 1073741824.0;
+		}
+		public static func toKibibytesPerSecond(_ value : Double) -> Double {
+			return value * 128.0;
+		}
+		public static func toMebibytesPerSecond(_ value : Double) -> Double {
+			return value / 8.0;
+		}
+		public static func toGibibytesPerSecond(_ value : Double) -> Double {
+			return value / 8192.0;
+		}
+		public static func toTebibytesPerSecond(_ value : Double) -> Double {
+			return value / 8388608.0;
+		}
+		public static func toPebibytesPerSecond(_ value : Double) -> Double {
+			return value / 8589934592.0;
+		}
+	}
+
+	public final class MebibytesPerSecond {
+		@available(*, unavailable) private init() {}
+
+		public static func toBitsPerSecond(_ value : Double) -> Double {
+			return value * 8388608.0;
+		}
+		public static func toKiloBitsPerSecond(_ value : Double) -> Double {
+			return value * 8388.608;
+		}
+		public static func toMegaBitsPerSecond(_ value : Double) -> Double {
+			return value * 8.388608;
+		}
+		public static func toGigaBitsPerSecond(_ value : Double) -> Double {
+			return value * 0.008388608;
+		}
+		public static func toTeraBitsPerSecond(_ value : Double) -> Double {
+			return value * 0.000008388608;
+		}
+		public static func toPetaBitsPerSecond(_ value : Double) -> Double {
+			return value * 8.388608e-9;
+		}
+		public static func toKiloBytesPerSecond(_ value : Double) -> Double {
+			return value * 1048.576;
+		}
+		public static func toMegaBytesPerSecond(_ value : Double) -> Double {
+			return value * 1.048576;
+		}
+		public static func toGigaBytesPerSecond(_ value : Double) -> Double {
+			return value * 0.001048576;
+		}
+		public static func toTeraBytesPerSecond(_ value : Double) -> Double {
+			return value * 0.000001048576;
+		}
+		public static func toPetaBytesPerSecond(_ value : Double) -> Double {
+			return value * 1.048576e-9;
+		}
+		public static func toKibibitsPerSecond(_ value : Double) -> Double {
+			return value * 8192.0;
+		}
+		public static func toMebibitsPerSecond(_ value : Double) -> Double {
+			return value * 8.0;
+		}
+		public static func toGibibitsPerSecond(_ value : Double) -> Double {
+			return value / 128.0;
+		}
+		public static func toTebibitsPerSecond(_ value : Double) -> Double {
+			return value / 131072.0;
+		}
+		public static func toPebibitsPerSecond(_ value : Double) -> Double {
+			return value / 134217728.0;
+		}
+		public static func toKibibytesPerSecond(_ value : Double) -> Double {
+			return value * 1024.0;
+		}
+		public static func toGibibytesPerSecond(_ value : Double) -> Double {
+			return value / 1024.0;
+		}
+		public static func toTebibytesPerSecond(_ value : Double) -> Double {
+			return value / 1048576.0;
+		}
+		public static func toPebibytesPerSecond(_ value : Double) -> Double {
+			return value / 1073741824.0;
 		}
 	}
 
@@ -256,7 +726,7 @@ public final class DataTransferRate {
 		@available(*, unavailable) private init() {}
 
 		public static func toBitsPerSecond(_ value : Double) -> Double {
-			return value * 1e+6;
+			return value * 1.0e+6;
 		}
 		public static func toKiloBitsPerSecond(_ value : Double) -> Double {
 			return value * 1000.0;
@@ -265,7 +735,10 @@ public final class DataTransferRate {
 			return value / 1000.0;
 		}
 		public static func toTeraBitsPerSecond(_ value : Double) -> Double {
-			return value / 1e+6;
+			return value / 1.0e+6;
+		}
+		public static func toPetaBitsPerSecond(_ value : Double) -> Double {
+			return value / 1.0e+9;
 		}
 		public static func toKiloBytesPerSecond(_ value : Double) -> Double {
 			return value * 125.0;
@@ -277,13 +750,40 @@ public final class DataTransferRate {
 			return value / 8000.0;
 		}
 		public static func toTeraBytesPerSecond(_ value : Double) -> Double {
-			return value / 8e+6;
+			return value / 8.0e+6;
+		}
+		public static func toPetaBytesPerSecond(_ value : Double) -> Double {
+			return value / 8.0e+9;
 		}
 		public static func toKibibitsPerSecond(_ value : Double) -> Double {
-			return value * 976.563;
+			return value / 0.001024;
 		}
 		public static func toMebibitsPerSecond(_ value : Double) -> Double {
-			return value / 1.04858;
+			return value / 1.048576;
+		}
+		public static func toGibibitsPerSecond(_ value : Double) -> Double {
+			return value / 1073.741824;
+		}
+		public static func toTebibitsPerSecond(_ value : Double) -> Double {
+			return value / 1099511.627776;
+		}
+		public static func toPebibitsPerSecond(_ value : Double) -> Double {
+			return value / 1125899906.842624;
+		}
+		public static func toKibibytesPerSecond(_ value : Double) -> Double {
+			return value / 0.008192;
+		}
+		public static func toMebibytesPerSecond(_ value : Double) -> Double {
+			return value / 8.388608;
+		}
+		public static func toGibibytesPerSecond(_ value : Double) -> Double {
+			return value / 8589.934592;
+		}
+		public static func toTebibytesPerSecond(_ value : Double) -> Double {
+			return value / 8796093.022208;
+		}
+		public static func toPebibytesPerSecond(_ value : Double) -> Double {
+			return value / 9007199254.740992;
 		}
 	}
 
@@ -291,7 +791,7 @@ public final class DataTransferRate {
 		@available(*, unavailable) private init() {}
 
 		public static func toBitsPerSecond(_ value : Double) -> Double {
-			return value * 8e+6;
+			return value * 8.0e+6;
 		}
 		public static func toKiloBitsPerSecond(_ value : Double) -> Double {
 			return value * 8000.0;
@@ -305,6 +805,9 @@ public final class DataTransferRate {
 		public static func toTeraBitsPerSecond(_ value : Double) -> Double {
 			return value / 125000.0;
 		}
+		public static func toPetaBitsPerSecond(_ value : Double) -> Double {
+			return value / 1.25e+8;
+		}
 		public static func toKiloBytesPerSecond(_ value : Double) -> Double {
 			return value * 1000.0;
 		}
@@ -312,13 +815,430 @@ public final class DataTransferRate {
 			return value / 1000.0;
 		}
 		public static func toTeraBytesPerSecond(_ value : Double) -> Double {
-			return value / 1e+6;
+			return value / 1.0e+6;
+		}
+		public static func toPetaBytesPerSecond(_ value : Double) -> Double {
+			return value / 1.0e+9;
 		}
 		public static func toKibibitsPerSecond(_ value : Double) -> Double {
 			return value * 7812.5;
 		}
 		public static func toMebibitsPerSecond(_ value : Double) -> Double {
-			return value * 7.62939;
+			return value / 0.131072;
+		}
+		public static func toGibibitsPerSecond(_ value : Double) -> Double {
+			return value / 134.217728;
+		}
+		public static func toTebibitsPerSecond(_ value : Double) -> Double {
+			return value / 137438.953472;
+		}
+		public static func toPebibitsPerSecond(_ value : Double) -> Double {
+			return value / 140737488.355328;
+		}
+		public static func toKibibytesPerSecond(_ value : Double) -> Double {
+			return value / 0.001024;
+		}
+		public static func toMebibytesPerSecond(_ value : Double) -> Double {
+			return value / 1.048576;
+		}
+		public static func toGibibytesPerSecond(_ value : Double) -> Double {
+			return value / 1073.741824;
+		}
+		public static func toTebibytesPerSecond(_ value : Double) -> Double {
+			return value / 1099511.627776;
+		}
+		public static func toPebibytesPerSecond(_ value : Double) -> Double {
+			return value / 1125899906.842624;
+		}
+	}
+
+	public final class PebibitsPerSecond {
+		@available(*, unavailable) private init() {}
+
+		public static func toBitsPerSecond(_ value : Double) -> Double {
+			return value * 1125899906842624.0;
+		}
+		public static func toKiloBitsPerSecond(_ value : Double) -> Double {
+			return value * 1125899906842.624;
+		}
+		public static func toMegaBitsPerSecond(_ value : Double) -> Double {
+			return value * 1125899906.842624;
+		}
+		public static func toGigaBitsPerSecond(_ value : Double) -> Double {
+			return value * 1125899.906842624;
+		}
+		public static func toTeraBitsPerSecond(_ value : Double) -> Double {
+			return value * 1125.899906842624;
+		}
+		public static func toPetaBitsPerSecond(_ value : Double) -> Double {
+			return value * 1.125899906842624;
+		}
+		public static func toKiloBytesPerSecond(_ value : Double) -> Double {
+			return value * 140737488355.328;
+		}
+		public static func toMegaBytesPerSecond(_ value : Double) -> Double {
+			return value * 140737488.355328;
+		}
+		public static func toGigaBytesPerSecond(_ value : Double) -> Double {
+			return value * 140737.488355328;
+		}
+		public static func toTeraBytesPerSecond(_ value : Double) -> Double {
+			return value * 140.737488355328;
+		}
+		public static func toPetaBytesPerSecond(_ value : Double) -> Double {
+			return value * 0.140737488355328;
+		}
+		public static func toKibibitsPerSecond(_ value : Double) -> Double {
+			return value * 1099511627776.0;
+		}
+		public static func toMebibitsPerSecond(_ value : Double) -> Double {
+			return value * 1073741824.0;
+		}
+		public static func toGibibitsPerSecond(_ value : Double) -> Double {
+			return value * 1048576.0;
+		}
+		public static func toTebibitsPerSecond(_ value : Double) -> Double {
+			return value * 1024.0;
+		}
+		public static func toKibibytesPerSecond(_ value : Double) -> Double {
+			return value * 137438953472.0;
+		}
+		public static func toMebibytesPerSecond(_ value : Double) -> Double {
+			return value * 134217728.0;
+		}
+		public static func toGibibytesPerSecond(_ value : Double) -> Double {
+			return value * 131072.0;
+		}
+		public static func toTebibytesPerSecond(_ value : Double) -> Double {
+			return value * 128.0;
+		}
+		public static func toPebibytesPerSecond(_ value : Double) -> Double {
+			return value / 8.0;
+		}
+	}
+
+	public final class PebibytesPerSecond {
+		@available(*, unavailable) private init() {}
+
+		public static func toBitsPerSecond(_ value : Double) -> Double {
+			return value * 9007199254740992.0;
+		}
+		public static func toKiloBitsPerSecond(_ value : Double) -> Double {
+			return value * 9007199254740.992;
+		}
+		public static func toMegaBitsPerSecond(_ value : Double) -> Double {
+			return value * 9007199254.740992;
+		}
+		public static func toGigaBitsPerSecond(_ value : Double) -> Double {
+			return value * 9007199.254740992;
+		}
+		public static func toTeraBitsPerSecond(_ value : Double) -> Double {
+			return value * 9007.199254740992;
+		}
+		public static func toPetaBitsPerSecond(_ value : Double) -> Double {
+			return value * 9.007199254740992;
+		}
+		public static func toKiloBytesPerSecond(_ value : Double) -> Double {
+			return value * 1125899906842.624;
+		}
+		public static func toMegaBytesPerSecond(_ value : Double) -> Double {
+			return value * 1125899906.842624;
+		}
+		public static func toGigaBytesPerSecond(_ value : Double) -> Double {
+			return value * 1125899.906842624;
+		}
+		public static func toTeraBytesPerSecond(_ value : Double) -> Double {
+			return value * 1125.899906842624;
+		}
+		public static func toPetaBytesPerSecond(_ value : Double) -> Double {
+			return value * 1.125899906842624;
+		}
+		public static func toKibibitsPerSecond(_ value : Double) -> Double {
+			return value * 8796093022208.0;
+		}
+		public static func toMebibitsPerSecond(_ value : Double) -> Double {
+			return value * 8589934592.0;
+		}
+		public static func toGibibitsPerSecond(_ value : Double) -> Double {
+			return value * 8388608.0;
+		}
+		public static func toTebibitsPerSecond(_ value : Double) -> Double {
+			return value * 8192.0;
+		}
+		public static func toPebibitsPerSecond(_ value : Double) -> Double {
+			return value * 8.0;
+		}
+		public static func toKibibytesPerSecond(_ value : Double) -> Double {
+			return value * 1099511627776.0;
+		}
+		public static func toMebibytesPerSecond(_ value : Double) -> Double {
+			return value * 1073741824.0;
+		}
+		public static func toGibibytesPerSecond(_ value : Double) -> Double {
+			return value * 1048576.0;
+		}
+		public static func toTebibytesPerSecond(_ value : Double) -> Double {
+			return value * 1024.0;
+		}
+	}
+
+	public final class PetaBitsPerSecond {
+		@available(*, unavailable) private init() {}
+
+		public static func toBitsPerSecond(_ value : Double) -> Double {
+			return value * 1.0e+15;
+		}
+		public static func toKiloBitsPerSecond(_ value : Double) -> Double {
+			return value * 1.0e+12;
+		}
+		public static func toMegaBitsPerSecond(_ value : Double) -> Double {
+			return value * 1.0e+9;
+		}
+		public static func toGigaBitsPerSecond(_ value : Double) -> Double {
+			return value * 1.0e+6;
+		}
+		public static func toTeraBitsPerSecond(_ value : Double) -> Double {
+			return value * 1000.0;
+		}
+		public static func toKiloBytesPerSecond(_ value : Double) -> Double {
+			return value * 1.25e+11;
+		}
+		public static func toMegaBytesPerSecond(_ value : Double) -> Double {
+			return value * 1.25e+8;
+		}
+		public static func toGigaBytesPerSecond(_ value : Double) -> Double {
+			return value * 125000.0;
+		}
+		public static func toTeraBytesPerSecond(_ value : Double) -> Double {
+			return value * 125.0;
+		}
+		public static func toPetaBytesPerSecond(_ value : Double) -> Double {
+			return value / 8.0;
+		}
+		public static func toKibibitsPerSecond(_ value : Double) -> Double {
+			return value * 976562500000.0;
+		}
+		public static func toMebibitsPerSecond(_ value : Double) -> Double {
+			return value / 1.048576e-9;
+		}
+		public static func toGibibitsPerSecond(_ value : Double) -> Double {
+			return value / 0.000001073741824;
+		}
+		public static func toTebibitsPerSecond(_ value : Double) -> Double {
+			return value / 0.001099511627776;
+		}
+		public static func toPebibitsPerSecond(_ value : Double) -> Double {
+			return value / 1.125899906842624;
+		}
+		public static func toKibibytesPerSecond(_ value : Double) -> Double {
+			return value * 122070312500.0;
+		}
+		public static func toMebibytesPerSecond(_ value : Double) -> Double {
+			return value / 8.388608e-9;
+		}
+		public static func toGibibytesPerSecond(_ value : Double) -> Double {
+			return value / 0.000008589934592;
+		}
+		public static func toTebibytesPerSecond(_ value : Double) -> Double {
+			return value / 0.008796093022208;
+		}
+		public static func toPebibytesPerSecond(_ value : Double) -> Double {
+			return value / 9.007199254740992;
+		}
+	}
+
+	public final class PetaBytesPerSecond {
+		@available(*, unavailable) private init() {}
+
+		public static func toBitsPerSecond(_ value : Double) -> Double {
+			return value * 8.0e+15;
+		}
+		public static func toKiloBitsPerSecond(_ value : Double) -> Double {
+			return value * 8.0e+12;
+		}
+		public static func toMegaBitsPerSecond(_ value : Double) -> Double {
+			return value * 8.0e+9;
+		}
+		public static func toGigaBitsPerSecond(_ value : Double) -> Double {
+			return value * 8.0e+6;
+		}
+		public static func toTeraBitsPerSecond(_ value : Double) -> Double {
+			return value * 8000.0;
+		}
+		public static func toPetaBitsPerSecond(_ value : Double) -> Double {
+			return value * 8.0;
+		}
+		public static func toKiloBytesPerSecond(_ value : Double) -> Double {
+			return value * 1.0e+12;
+		}
+		public static func toMegaBytesPerSecond(_ value : Double) -> Double {
+			return value * 1.0e+9;
+		}
+		public static func toGigaBytesPerSecond(_ value : Double) -> Double {
+			return value * 1.0e+6;
+		}
+		public static func toTeraBytesPerSecond(_ value : Double) -> Double {
+			return value * 1000.0;
+		}
+		public static func toKibibitsPerSecond(_ value : Double) -> Double {
+			return value * 7812500000000.0;
+		}
+		public static func toMebibitsPerSecond(_ value : Double) -> Double {
+			return value / 1.31072e-10;
+		}
+		public static func toGibibitsPerSecond(_ value : Double) -> Double {
+			return value / 1.34217728e-7;
+		}
+		public static func toTebibitsPerSecond(_ value : Double) -> Double {
+			return value / 0.000137438953472;
+		}
+		public static func toPebibitsPerSecond(_ value : Double) -> Double {
+			return value / 0.140737488355328;
+		}
+		public static func toKibibytesPerSecond(_ value : Double) -> Double {
+			return value * 976562500000.0;
+		}
+		public static func toMebibytesPerSecond(_ value : Double) -> Double {
+			return value / 1.048576e-9;
+		}
+		public static func toGibibytesPerSecond(_ value : Double) -> Double {
+			return value / 0.000001073741824;
+		}
+		public static func toTebibytesPerSecond(_ value : Double) -> Double {
+			return value / 0.001099511627776;
+		}
+		public static func toPebibytesPerSecond(_ value : Double) -> Double {
+			return value / 1.125899906842624;
+		}
+	}
+
+	public final class TebibitsPerSecond {
+		@available(*, unavailable) private init() {}
+
+		public static func toBitsPerSecond(_ value : Double) -> Double {
+			return value * 1099511627776.0;
+		}
+		public static func toKiloBitsPerSecond(_ value : Double) -> Double {
+			return value * 1099511627.776;
+		}
+		public static func toMegaBitsPerSecond(_ value : Double) -> Double {
+			return value * 1099511.627776;
+		}
+		public static func toGigaBitsPerSecond(_ value : Double) -> Double {
+			return value * 1099.511627776;
+		}
+		public static func toTeraBitsPerSecond(_ value : Double) -> Double {
+			return value * 1.099511627776;
+		}
+		public static func toPetaBitsPerSecond(_ value : Double) -> Double {
+			return value * 0.001099511627776;
+		}
+		public static func toKiloBytesPerSecond(_ value : Double) -> Double {
+			return value * 137438953.472;
+		}
+		public static func toMegaBytesPerSecond(_ value : Double) -> Double {
+			return value * 137438.953472;
+		}
+		public static func toGigaBytesPerSecond(_ value : Double) -> Double {
+			return value * 137.438953472;
+		}
+		public static func toTeraBytesPerSecond(_ value : Double) -> Double {
+			return value * 0.137438953472;
+		}
+		public static func toPetaBytesPerSecond(_ value : Double) -> Double {
+			return value * 0.000137438953472;
+		}
+		public static func toKibibitsPerSecond(_ value : Double) -> Double {
+			return value * 1073741824.0;
+		}
+		public static func toMebibitsPerSecond(_ value : Double) -> Double {
+			return value * 1048576.0;
+		}
+		public static func toGibibitsPerSecond(_ value : Double) -> Double {
+			return value * 1024.0;
+		}
+		public static func toPebibitsPerSecond(_ value : Double) -> Double {
+			return value / 1024.0;
+		}
+		public static func toKibibytesPerSecond(_ value : Double) -> Double {
+			return value * 134217728.0;
+		}
+		public static func toMebibytesPerSecond(_ value : Double) -> Double {
+			return value * 131072.0;
+		}
+		public static func toGibibytesPerSecond(_ value : Double) -> Double {
+			return value * 128.0;
+		}
+		public static func toTebibytesPerSecond(_ value : Double) -> Double {
+			return value / 8.0;
+		}
+		public static func toPebibytesPerSecond(_ value : Double) -> Double {
+			return value / 8192.0;
+		}
+	}
+
+	public final class TebibytesPerSecond {
+		@available(*, unavailable) private init() {}
+
+		public static func toBitsPerSecond(_ value : Double) -> Double {
+			return value * 8796093022208.0;
+		}
+		public static func toKiloBitsPerSecond(_ value : Double) -> Double {
+			return value * 8796093022.208;
+		}
+		public static func toMegaBitsPerSecond(_ value : Double) -> Double {
+			return value * 8796093.022208;
+		}
+		public static func toGigaBitsPerSecond(_ value : Double) -> Double {
+			return value * 8796.093022208;
+		}
+		public static func toTeraBitsPerSecond(_ value : Double) -> Double {
+			return value * 8.796093022208;
+		}
+		public static func toPetaBitsPerSecond(_ value : Double) -> Double {
+			return value * 0.008796093022208;
+		}
+		public static func toKiloBytesPerSecond(_ value : Double) -> Double {
+			return value * 1099511627.776;
+		}
+		public static func toMegaBytesPerSecond(_ value : Double) -> Double {
+			return value * 1099511.627776;
+		}
+		public static func toGigaBytesPerSecond(_ value : Double) -> Double {
+			return value * 1099.511627776;
+		}
+		public static func toTeraBytesPerSecond(_ value : Double) -> Double {
+			return value * 1.099511627776;
+		}
+		public static func toPetaBytesPerSecond(_ value : Double) -> Double {
+			return value * 0.001099511627776;
+		}
+		public static func toKibibitsPerSecond(_ value : Double) -> Double {
+			return value * 8589934592.0;
+		}
+		public static func toMebibitsPerSecond(_ value : Double) -> Double {
+			return value * 8388608.0;
+		}
+		public static func toGibibitsPerSecond(_ value : Double) -> Double {
+			return value * 8192.0;
+		}
+		public static func toTebibitsPerSecond(_ value : Double) -> Double {
+			return value * 8.0;
+		}
+		public static func toPebibitsPerSecond(_ value : Double) -> Double {
+			return value / 128.0;
+		}
+		public static func toKibibytesPerSecond(_ value : Double) -> Double {
+			return value * 1073741824.0;
+		}
+		public static func toMebibytesPerSecond(_ value : Double) -> Double {
+			return value * 1048576.0;
+		}
+		public static func toGibibytesPerSecond(_ value : Double) -> Double {
+			return value * 1024.0;
+		}
+		public static func toPebibytesPerSecond(_ value : Double) -> Double {
+			return value / 1024.0;
 		}
 	}
 
@@ -326,16 +1246,19 @@ public final class DataTransferRate {
 		@available(*, unavailable) private init() {}
 
 		public static func toBitsPerSecond(_ value : Double) -> Double {
-			return value * 1e+12;
+			return value * 1.0e+12;
 		}
 		public static func toKiloBitsPerSecond(_ value : Double) -> Double {
-			return value * 1e+9;
+			return value * 1.0e+9;
 		}
 		public static func toMegaBitsPerSecond(_ value : Double) -> Double {
-			return value * 1e+6;
+			return value * 1.0e+6;
 		}
 		public static func toGigaBitsPerSecond(_ value : Double) -> Double {
 			return value * 1000.0;
+		}
+		public static func toPetaBitsPerSecond(_ value : Double) -> Double {
+			return value / 1000.0;
 		}
 		public static func toKiloBytesPerSecond(_ value : Double) -> Double {
 			return value * 1.25e+8;
@@ -349,11 +1272,38 @@ public final class DataTransferRate {
 		public static func toTeraBytesPerSecond(_ value : Double) -> Double {
 			return value / 8.0;
 		}
+		public static func toPetaBytesPerSecond(_ value : Double) -> Double {
+			return value / 8000.0;
+		}
 		public static func toKibibitsPerSecond(_ value : Double) -> Double {
 			return value * 976562500.0;
 		}
 		public static func toMebibitsPerSecond(_ value : Double) -> Double {
-			return value * 953674.0;
+			return value / 0.000001048576;
+		}
+		public static func toGibibitsPerSecond(_ value : Double) -> Double {
+			return value / 0.001073741824;
+		}
+		public static func toTebibitsPerSecond(_ value : Double) -> Double {
+			return value / 1.099511627776;
+		}
+		public static func toPebibitsPerSecond(_ value : Double) -> Double {
+			return value / 1125.899906842624;
+		}
+		public static func toKibibytesPerSecond(_ value : Double) -> Double {
+			return value / 8.192e-9;
+		}
+		public static func toMebibytesPerSecond(_ value : Double) -> Double {
+			return value / 0.000008388608;
+		}
+		public static func toGibibytesPerSecond(_ value : Double) -> Double {
+			return value / 0.008589934592;
+		}
+		public static func toTebibytesPerSecond(_ value : Double) -> Double {
+			return value / 8.796093022208;
+		}
+		public static func toPebibytesPerSecond(_ value : Double) -> Double {
+			return value / 9007.199254740992;
 		}
 	}
 
@@ -361,13 +1311,13 @@ public final class DataTransferRate {
 		@available(*, unavailable) private init() {}
 
 		public static func toBitsPerSecond(_ value : Double) -> Double {
-			return value * 8e+12;
+			return value * 8.0e+12;
 		}
 		public static func toKiloBitsPerSecond(_ value : Double) -> Double {
-			return value * 8e+9;
+			return value * 8.0e+9;
 		}
 		public static func toMegaBitsPerSecond(_ value : Double) -> Double {
-			return value * 8e+6;
+			return value * 8.0e+6;
 		}
 		public static func toGigaBitsPerSecond(_ value : Double) -> Double {
 			return value * 8000.0;
@@ -375,20 +1325,50 @@ public final class DataTransferRate {
 		public static func toTeraBitsPerSecond(_ value : Double) -> Double {
 			return value * 8.0;
 		}
+		public static func toPetaBitsPerSecond(_ value : Double) -> Double {
+			return value / 125.0;
+		}
 		public static func toKiloBytesPerSecond(_ value : Double) -> Double {
-			return value * 1e+9;
+			return value * 1.0e+9;
 		}
 		public static func toMegaBytesPerSecond(_ value : Double) -> Double {
-			return value * 1e+6;
+			return value * 1.0e+6;
 		}
 		public static func toGigaBytesPerSecond(_ value : Double) -> Double {
 			return value * 1000.0;
+		}
+		public static func toPetaBytesPerSecond(_ value : Double) -> Double {
+			return value / 1000.0;
 		}
 		public static func toKibibitsPerSecond(_ value : Double) -> Double {
 			return value * 7812500000.0;
 		}
 		public static func toMebibitsPerSecond(_ value : Double) -> Double {
-			return value / 0.000000131072;
+			return value / 1.31072e-7;
+		}
+		public static func toGibibitsPerSecond(_ value : Double) -> Double {
+			return value / 0.000134217728;
+		}
+		public static func toTebibitsPerSecond(_ value : Double) -> Double {
+			return value / 0.137438953472;
+		}
+		public static func toPebibitsPerSecond(_ value : Double) -> Double {
+			return value / 140.737488355328;
+		}
+		public static func toKibibytesPerSecond(_ value : Double) -> Double {
+			return value * 976562500.0;
+		}
+		public static func toMebibytesPerSecond(_ value : Double) -> Double {
+			return value / 0.000001048576;
+		}
+		public static func toGibibytesPerSecond(_ value : Double) -> Double {
+			return value / 0.001073741824;
+		}
+		public static func toTebibytesPerSecond(_ value : Double) -> Double {
+			return value / 1.099511627776;
+		}
+		public static func toPebibytesPerSecond(_ value : Double) -> Double {
+			return value / 1125.899906842624;
 		}
 	}
 }

@@ -22,6 +22,21 @@ public final class Pressure {
 		public static func toPsi(_ value : Double) -> Double {
 			return value * 14.69596432068;
 		}
+		public static func toKilopascals(_ value : Double) -> Double {
+			return value * 101.325;
+		}
+		public static func toHectopascals(_ value : Double) -> Double {
+			return value * 1013.25;
+		}
+		public static func toMegapascals(_ value : Double) -> Double {
+			return value * 0.101325;
+		}
+		public static func toMillimetresOfMercury(_ value : Double) -> Double {
+			return value * 759.99989172561128;
+		}
+		public static func toInchesOfMercury(_ value : Double) -> Double {
+			return value * 29.921255579748476;
+		}
 	}
 
 	public final class Bars {
@@ -38,6 +53,181 @@ public final class Pressure {
 		}
 		public static func toPsi(_ value : Double) -> Double {
 			return value * 14.50378911491;
+		}
+		public static func toKilopascals(_ value : Double) -> Double {
+			return value * 100.0;
+		}
+		public static func toHectopascals(_ value : Double) -> Double {
+			return value * 1000.0;
+		}
+		public static func toMegapascals(_ value : Double) -> Double {
+			return value / 10.0;
+		}
+		public static func toMillimetresOfMercury(_ value : Double) -> Double {
+			return value / 0.00133322387415;
+		}
+		public static func toInchesOfMercury(_ value : Double) -> Double {
+			return value / 0.03386388640341;
+		}
+	}
+
+	public final class Hectopascals {
+		@available(*, unavailable) private init() {}
+
+		public static func toPascals(_ value : Double) -> Double {
+			return value * 100.0;
+		}
+		public static func toBars(_ value : Double) -> Double {
+			return value / 1000.0;
+		}
+		public static func toAtmospheres(_ value : Double) -> Double {
+			return value / 1013.25;
+		}
+		public static func toTorrs(_ value : Double) -> Double {
+			return value / 1.3332236842105263;
+		}
+		public static func toPsi(_ value : Double) -> Double {
+			return value / 68.947572931683613;
+		}
+		public static func toKilopascals(_ value : Double) -> Double {
+			return value / 10.0;
+		}
+		public static func toMegapascals(_ value : Double) -> Double {
+			return value / 10000.0;
+		}
+		public static func toMillimetresOfMercury(_ value : Double) -> Double {
+			return value / 1.33322387415;
+		}
+		public static func toInchesOfMercury(_ value : Double) -> Double {
+			return value / 33.86388640341;
+		}
+	}
+
+	public final class InchesOfMercury {
+		@available(*, unavailable) private init() {}
+
+		public static func toPascals(_ value : Double) -> Double {
+			return value * 3386.388640341;
+		}
+		public static func toBars(_ value : Double) -> Double {
+			return value * 0.03386388640341;
+		}
+		public static func toAtmospheres(_ value : Double) -> Double {
+			return value / 29.921255579748476;
+		}
+		public static func toTorrs(_ value : Double) -> Double {
+			return value * 25.40000361864456;
+		}
+		public static func toPsi(_ value : Double) -> Double {
+			return value / 2.0360206773177925;
+		}
+		public static func toKilopascals(_ value : Double) -> Double {
+			return value * 3.386388640341;
+		}
+		public static func toHectopascals(_ value : Double) -> Double {
+			return value * 33.86388640341;
+		}
+		public static func toMegapascals(_ value : Double) -> Double {
+			return value * 0.003386388640341;
+		}
+		public static func toMillimetresOfMercury(_ value : Double) -> Double {
+			return value * 25.4;
+		}
+	}
+
+	public final class Kilopascals {
+		@available(*, unavailable) private init() {}
+
+		public static func toPascals(_ value : Double) -> Double {
+			return value * 1000.0;
+		}
+		public static func toBars(_ value : Double) -> Double {
+			return value / 100.0;
+		}
+		public static func toAtmospheres(_ value : Double) -> Double {
+			return value / 101.325;
+		}
+		public static func toTorrs(_ value : Double) -> Double {
+			return value * 7.5006168270416975;
+		}
+		public static func toPsi(_ value : Double) -> Double {
+			return value / 6.8947572931683613;
+		}
+		public static func toHectopascals(_ value : Double) -> Double {
+			return value * 10.0;
+		}
+		public static func toMegapascals(_ value : Double) -> Double {
+			return value / 1000.0;
+		}
+		public static func toMillimetresOfMercury(_ value : Double) -> Double {
+			return value / 0.133322387415;
+		}
+		public static func toInchesOfMercury(_ value : Double) -> Double {
+			return value / 3.386388640341;
+		}
+	}
+
+	public final class Megapascals {
+		@available(*, unavailable) private init() {}
+
+		public static func toPascals(_ value : Double) -> Double {
+			return value * 1.0e+6;
+		}
+		public static func toBars(_ value : Double) -> Double {
+			return value * 10.0;
+		}
+		public static func toAtmospheres(_ value : Double) -> Double {
+			return value / 0.101325;
+		}
+		public static func toTorrs(_ value : Double) -> Double {
+			return value * 7500.6168270416975;
+		}
+		public static func toPsi(_ value : Double) -> Double {
+			return value * 145.03773773020922;
+		}
+		public static func toKilopascals(_ value : Double) -> Double {
+			return value * 1000.0;
+		}
+		public static func toHectopascals(_ value : Double) -> Double {
+			return value * 10000.0;
+		}
+		public static func toMillimetresOfMercury(_ value : Double) -> Double {
+			return value / 0.000133322387415;
+		}
+		public static func toInchesOfMercury(_ value : Double) -> Double {
+			return value / 0.003386388640341;
+		}
+	}
+
+	public final class MillimetresOfMercury {
+		@available(*, unavailable) private init() {}
+
+		public static func toPascals(_ value : Double) -> Double {
+			return value * 133.322387415;
+		}
+		public static func toBars(_ value : Double) -> Double {
+			return value * 0.00133322387415;
+		}
+		public static func toAtmospheres(_ value : Double) -> Double {
+			return value / 759.99989172561128;
+		}
+		public static func toTorrs(_ value : Double) -> Double {
+			return value * 1.0000001424663212;
+		}
+		public static func toPsi(_ value : Double) -> Double {
+			return value / 51.71492520387193;
+		}
+		public static func toKilopascals(_ value : Double) -> Double {
+			return value * 0.133322387415;
+		}
+		public static func toHectopascals(_ value : Double) -> Double {
+			return value * 1.33322387415;
+		}
+		public static func toMegapascals(_ value : Double) -> Double {
+			return value * 0.000133322387415;
+		}
+		public static func toInchesOfMercury(_ value : Double) -> Double {
+			return value / 25.4;
 		}
 	}
 
@@ -56,6 +246,21 @@ public final class Pressure {
 		public static func toPsi(_ value : Double) -> Double {
 			return value * 0.0001450378911491;
 		}
+		public static func toKilopascals(_ value : Double) -> Double {
+			return value / 1000.0;
+		}
+		public static func toHectopascals(_ value : Double) -> Double {
+			return value / 100.0;
+		}
+		public static func toMegapascals(_ value : Double) -> Double {
+			return value / 1.0e+6;
+		}
+		public static func toMillimetresOfMercury(_ value : Double) -> Double {
+			return value / 133.322387415;
+		}
+		public static func toInchesOfMercury(_ value : Double) -> Double {
+			return value / 3386.388640341;
+		}
 	}
 
 	public final class Psi {
@@ -73,6 +278,21 @@ public final class Pressure {
 		public static func toTorrs(_ value : Double) -> Double {
 			return value / 0.01933679515879;
 		}
+		public static func toKilopascals(_ value : Double) -> Double {
+			return value * 6.8947572931683613;
+		}
+		public static func toHectopascals(_ value : Double) -> Double {
+			return value * 68.947572931683613;
+		}
+		public static func toMegapascals(_ value : Double) -> Double {
+			return value / 145.03773773020922;
+		}
+		public static func toMillimetresOfMercury(_ value : Double) -> Double {
+			return value * 51.71492520387193;
+		}
+		public static func toInchesOfMercury(_ value : Double) -> Double {
+			return value * 2.0360206773177925;
+		}
 	}
 
 	public final class Torrs {
@@ -89,6 +309,21 @@ public final class Pressure {
 		}
 		public static func toPsi(_ value : Double) -> Double {
 			return value * 0.01933679515879;
+		}
+		public static func toKilopascals(_ value : Double) -> Double {
+			return value / 7.5006168270416975;
+		}
+		public static func toHectopascals(_ value : Double) -> Double {
+			return value * 1.3332236842105263;
+		}
+		public static func toMegapascals(_ value : Double) -> Double {
+			return value / 7500.6168270416975;
+		}
+		public static func toMillimetresOfMercury(_ value : Double) -> Double {
+			return value / 1.0000001424663212;
+		}
+		public static func toInchesOfMercury(_ value : Double) -> Double {
+			return value / 25.40000361864456;
 		}
 	}
 }

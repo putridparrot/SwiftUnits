@@ -34,6 +34,12 @@ public final class Length {
 		public static func toNauticalMiles(_ value : Double) -> Double {
 			return value / 185200.0;
 		}
+		public static func toMicrometres(_ value : Double) -> Double {
+			return value * 10000.0;
+		}
+		public static func toNanometres(_ value : Double) -> Double {
+			return value * 1.0e+7;
+		}
 	}
 
 	public final class Feet {
@@ -62,6 +68,12 @@ public final class Length {
 		}
 		public static func toNauticalMiles(_ value : Double) -> Double {
 			return value / 6076.12;
+		}
+		public static func toMicrometres(_ value : Double) -> Double {
+			return value * 304800.0;
+		}
+		public static func toNanometres(_ value : Double) -> Double {
+			return value * 3.048e+8;
 		}
 	}
 
@@ -92,6 +104,12 @@ public final class Length {
 		public static func toNauticalMiles(_ value : Double) -> Double {
 			return value / 72913.4;
 		}
+		public static func toMicrometres(_ value : Double) -> Double {
+			return value * 25400.0;
+		}
+		public static func toNanometres(_ value : Double) -> Double {
+			return value * 2.54e+7;
+		}
 	}
 
 	public final class Kilometres {
@@ -120,6 +138,12 @@ public final class Length {
 		}
 		public static func toNauticalMiles(_ value : Double) -> Double {
 			return value / 1.85200;
+		}
+		public static func toMicrometres(_ value : Double) -> Double {
+			return value * 1.0e+9;
+		}
+		public static func toNanometres(_ value : Double) -> Double {
+			return value * 1.0e+12;
 		}
 	}
 
@@ -150,6 +174,47 @@ public final class Length {
 		public static func toNauticalMiles(_ value : Double) -> Double {
 			return value / 1852.0;
 		}
+		public static func toMicrometres(_ value : Double) -> Double {
+			return value * 1.0e+6;
+		}
+		public static func toNanometres(_ value : Double) -> Double {
+			return value * 1.0e+9;
+		}
+	}
+
+	public final class Micrometres {
+		@available(*, unavailable) private init() {}
+
+		public static func toMillimetres(_ value : Double) -> Double {
+			return value / 1000.0;
+		}
+		public static func toCentimetres(_ value : Double) -> Double {
+			return value / 10000.0;
+		}
+		public static func toMetres(_ value : Double) -> Double {
+			return value / 1.0e+6;
+		}
+		public static func toKilometres(_ value : Double) -> Double {
+			return value / 1.0e+9;
+		}
+		public static func toInches(_ value : Double) -> Double {
+			return value / 25400.0;
+		}
+		public static func toFeet(_ value : Double) -> Double {
+			return value / 304800.0;
+		}
+		public static func toYards(_ value : Double) -> Double {
+			return value / 914400.0;
+		}
+		public static func toMiles(_ value : Double) -> Double {
+			return value / 1609344000.0;
+		}
+		public static func toNauticalMiles(_ value : Double) -> Double {
+			return value / 1.852e+9;
+		}
+		public static func toNanometres(_ value : Double) -> Double {
+			return value * 1000.0;
+		}
 	}
 
 	public final class Miles {
@@ -178,6 +243,12 @@ public final class Length {
 		}
 		public static func toNauticalMiles(_ value : Double) -> Double {
 			return value / 1.15078;
+		}
+		public static func toMicrometres(_ value : Double) -> Double {
+			return value * 1609344000.0;
+		}
+		public static func toNanometres(_ value : Double) -> Double {
+			return value * 1609344000000.0;
 		}
 	}
 
@@ -208,6 +279,47 @@ public final class Length {
 		public static func toNauticalMiles(_ value : Double) -> Double {
 			return value / 1852000.0;
 		}
+		public static func toMicrometres(_ value : Double) -> Double {
+			return value * 1000.0;
+		}
+		public static func toNanometres(_ value : Double) -> Double {
+			return value * 1.0e+6;
+		}
+	}
+
+	public final class Nanometres {
+		@available(*, unavailable) private init() {}
+
+		public static func toMillimetres(_ value : Double) -> Double {
+			return value / 1.0e+6;
+		}
+		public static func toCentimetres(_ value : Double) -> Double {
+			return value / 1.0e+7;
+		}
+		public static func toMetres(_ value : Double) -> Double {
+			return value / 1.0e+9;
+		}
+		public static func toKilometres(_ value : Double) -> Double {
+			return value / 1.0e+12;
+		}
+		public static func toInches(_ value : Double) -> Double {
+			return value / 2.54e+7;
+		}
+		public static func toFeet(_ value : Double) -> Double {
+			return value / 3.048e+8;
+		}
+		public static func toYards(_ value : Double) -> Double {
+			return value / 9.144e+8;
+		}
+		public static func toMiles(_ value : Double) -> Double {
+			return value / 1609344000000.0;
+		}
+		public static func toNauticalMiles(_ value : Double) -> Double {
+			return value / 1.852e+12;
+		}
+		public static func toMicrometres(_ value : Double) -> Double {
+			return value / 1000.0;
+		}
 	}
 
 	public final class NauticalMiles {
@@ -237,6 +349,12 @@ public final class Length {
 		public static func toMiles(_ value : Double) -> Double {
 			return value * 1.15078;
 		}
+		public static func toMicrometres(_ value : Double) -> Double {
+			return value * 1.852e+9;
+		}
+		public static func toNanometres(_ value : Double) -> Double {
+			return value * 1.852e+12;
+		}
 	}
 
 	public final class Yards {
@@ -265,6 +383,12 @@ public final class Length {
 		}
 		public static func toNauticalMiles(_ value : Double) -> Double {
 			return value / 2025.37;
+		}
+		public static func toMicrometres(_ value : Double) -> Double {
+			return value * 914400.0;
+		}
+		public static func toNanometres(_ value : Double) -> Double {
+			return value * 9.144e+8;
 		}
 	}
 }

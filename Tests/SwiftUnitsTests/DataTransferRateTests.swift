@@ -68,6 +68,21 @@ final class BitsPerSecondTests: XCTestCase {
 		XCTAssertEqual(999.888777666555029, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownBitsPerSecondToPetaBitsPerSecond_1() throws {
+		let result = DataTransferRate.BitsPerSecond.toPetaBitsPerSecond(1.2e+15)
+		XCTAssertEqual(1.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsPerSecondToPetaBitsPerSecond_2() throws {
+		let result = DataTransferRate.BitsPerSecond.toPetaBitsPerSecond(7.13e+15)
+		XCTAssertEqual(7.13, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsPerSecondToPetaBitsPerSecond_3() throws {
+		let result = DataTransferRate.BitsPerSecond.toPetaBitsPerSecond(1.999e+15)
+		XCTAssertEqual(1.999, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownBitsPerSecondToKiloBytesPerSecond_1() throws {
 		let result = DataTransferRate.BitsPerSecond.toKiloBytesPerSecond(900.0)
 		XCTAssertEqual(0.1125, result, accuracy: 0.01)
@@ -128,6 +143,21 @@ final class BitsPerSecondTests: XCTestCase {
 		XCTAssertEqual(13.9999028610416243, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownBitsPerSecondToPetaBytesPerSecond_1() throws {
+		let result = DataTransferRate.BitsPerSecond.toPetaBytesPerSecond(3.66e+16)
+		XCTAssertEqual(4.575, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsPerSecondToPetaBytesPerSecond_2() throws {
+		let result = DataTransferRate.BitsPerSecond.toPetaBytesPerSecond(9.09e+15)
+		XCTAssertEqual(1.13625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsPerSecondToPetaBytesPerSecond_3() throws {
+		let result = DataTransferRate.BitsPerSecond.toPetaBytesPerSecond(1.5e+16)
+		XCTAssertEqual(1.875, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownBitsPerSecondToKibibitsPerSecond_1() throws {
 		let result = DataTransferRate.BitsPerSecond.toKibibitsPerSecond(1800.0)
 		XCTAssertEqual(1.757813, result, accuracy: 0.01)
@@ -156,6 +186,732 @@ final class BitsPerSecondTests: XCTestCase {
 	func testConvertKnownBitsPerSecondToMebibitsPerSecond_3() throws {
 		let result = DataTransferRate.BitsPerSecond.toMebibitsPerSecond(900800.0)
 		XCTAssertEqual(0.859069824, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsPerSecondToGibibitsPerSecond_1() throws {
+		let result = DataTransferRate.BitsPerSecond.toGibibitsPerSecond(7.13e+9)
+		XCTAssertEqual(6.640329957008, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsPerSecondToGibibitsPerSecond_2() throws {
+		let result = DataTransferRate.BitsPerSecond.toGibibitsPerSecond(3.66e+9)
+		XCTAssertEqual(3.408640623093, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsPerSecondToGibibitsPerSecond_3() throws {
+		let result = DataTransferRate.BitsPerSecond.toGibibitsPerSecond(3.33e+9)
+		XCTAssertEqual(3.10130417347, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsPerSecondToTebibitsPerSecond_1() throws {
+		let result = DataTransferRate.BitsPerSecond.toTebibitsPerSecond(2.5e+12)
+		XCTAssertEqual(2.273736754432, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsPerSecondToTebibitsPerSecond_2() throws {
+		let result = DataTransferRate.BitsPerSecond.toTebibitsPerSecond(3.66e+12)
+		XCTAssertEqual(3.328750608489, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsPerSecondToTebibitsPerSecond_3() throws {
+		let result = DataTransferRate.BitsPerSecond.toTebibitsPerSecond(1.1e+12)
+		XCTAssertEqual(1.00044417195, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsPerSecondToPebibitsPerSecond_1() throws {
+		let result = DataTransferRate.BitsPerSecond.toPebibitsPerSecond(7.0e+15)
+		XCTAssertEqual(6.217248937901, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsPerSecondToPebibitsPerSecond_2() throws {
+		let result = DataTransferRate.BitsPerSecond.toPebibitsPerSecond(2.5e+15)
+		XCTAssertEqual(2.22044604925, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsPerSecondToPebibitsPerSecond_3() throws {
+		let result = DataTransferRate.BitsPerSecond.toPebibitsPerSecond(8.125e+15)
+		XCTAssertEqual(7.216449660064, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsPerSecondToKibibytesPerSecond_1() throws {
+		let result = DataTransferRate.BitsPerSecond.toKibibytesPerSecond(19990.0)
+		XCTAssertEqual(2.440185546875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsPerSecondToKibibytesPerSecond_2() throws {
+		let result = DataTransferRate.BitsPerSecond.toKibibytesPerSecond(70000.0)
+		XCTAssertEqual(8.544921875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsPerSecondToKibibytesPerSecond_3() throws {
+		let result = DataTransferRate.BitsPerSecond.toKibibytesPerSecond(67000.0)
+		XCTAssertEqual(8.1787109375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsPerSecondToMebibytesPerSecond_1() throws {
+		let result = DataTransferRate.BitsPerSecond.toMebibytesPerSecond(4.5e+7)
+		XCTAssertEqual(5.364418029785, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsPerSecondToMebibytesPerSecond_2() throws {
+		let result = DataTransferRate.BitsPerSecond.toMebibytesPerSecond(8.1e+7)
+		XCTAssertEqual(9.655952453613, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsPerSecondToMebibytesPerSecond_3() throws {
+		let result = DataTransferRate.BitsPerSecond.toMebibytesPerSecond(7.0e+7)
+		XCTAssertEqual(8.344650268555, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsPerSecondToGibibytesPerSecond_1() throws {
+		let result = DataTransferRate.BitsPerSecond.toGibibytesPerSecond(1.2e+10)
+		XCTAssertEqual(1.396983861923, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsPerSecondToGibibytesPerSecond_2() throws {
+		let result = DataTransferRate.BitsPerSecond.toGibibytesPerSecond(2.5e+10)
+		XCTAssertEqual(2.910383045673, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsPerSecondToGibibytesPerSecond_3() throws {
+		let result = DataTransferRate.BitsPerSecond.toGibibytesPerSecond(8.125e+10)
+		XCTAssertEqual(9.458744898438, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsPerSecondToTebibytesPerSecond_1() throws {
+		let result = DataTransferRate.BitsPerSecond.toTebibytesPerSecond(42195000000000.0)
+		XCTAssertEqual(4.797016117664, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsPerSecondToTebibytesPerSecond_2() throws {
+		let result = DataTransferRate.BitsPerSecond.toTebibytesPerSecond(5.08e+13)
+		XCTAssertEqual(5.775291356258, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsPerSecondToTebibytesPerSecond_3() throws {
+		let result = DataTransferRate.BitsPerSecond.toTebibytesPerSecond(3.33e+13)
+		XCTAssertEqual(3.78577169613, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsPerSecondToPebibytesPerSecond_1() throws {
+		let result = DataTransferRate.BitsPerSecond.toPebibytesPerSecond(1.5e+16)
+		XCTAssertEqual(1.665334536938, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsPerSecondToPebibytesPerSecond_2() throws {
+		let result = DataTransferRate.BitsPerSecond.toPebibytesPerSecond(2.5e+16)
+		XCTAssertEqual(2.775557561563, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownBitsPerSecondToPebibytesPerSecond_3() throws {
+		let result = DataTransferRate.BitsPerSecond.toPebibytesPerSecond(7.13e+16)
+		XCTAssertEqual(7.915890165577, result, accuracy: 0.01)
+	}
+
+}
+
+final class GibibitsPerSecondTests: XCTestCase {
+	func testConvertKnownGibibitsPerSecondToBitsPerSecond_1() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toBitsPerSecond(0.00012)
+		XCTAssertEqual(128849.01888, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToBitsPerSecond_2() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toBitsPerSecond(0.000366)
+		XCTAssertEqual(392989.507584, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToBitsPerSecond_3() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toBitsPerSecond(0.000508)
+		XCTAssertEqual(545460.846592, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToKiloBitsPerSecond_1() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toKiloBitsPerSecond(0.42195)
+		XCTAssertEqual(453065.3626368, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToKiloBitsPerSecond_2() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toKiloBitsPerSecond(0.8125)
+		XCTAssertEqual(872415.232, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToKiloBitsPerSecond_3() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toKiloBitsPerSecond(0.25)
+		XCTAssertEqual(268435.456, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToMegaBitsPerSecond_1() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toMegaBitsPerSecond(3.3)
+		XCTAssertEqual(3543.3480192, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToMegaBitsPerSecond_2() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toMegaBitsPerSecond(36.6)
+		XCTAssertEqual(39298.9507584, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToMegaBitsPerSecond_3() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toMegaBitsPerSecond(12.0)
+		XCTAssertEqual(12884.901888, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToGigaBitsPerSecond_1() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toGigaBitsPerSecond(25.0)
+		XCTAssertEqual(26.8435456, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToGigaBitsPerSecond_2() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toGigaBitsPerSecond(8.1)
+		XCTAssertEqual(8.6973087744, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToGigaBitsPerSecond_3() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toGigaBitsPerSecond(7.89)
+		XCTAssertEqual(8.47182299136, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToTeraBitsPerSecond_1() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toTeraBitsPerSecond(3660.0)
+		XCTAssertEqual(3.92989507584, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToTeraBitsPerSecond_2() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toTeraBitsPerSecond(5555.0)
+		XCTAssertEqual(5.96463583232, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToTeraBitsPerSecond_3() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toTeraBitsPerSecond(3300.0)
+		XCTAssertEqual(3.5433480192, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToPetaBitsPerSecond_1() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toPetaBitsPerSecond(6.7e+6)
+		XCTAssertEqual(7.1940702208, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToPetaBitsPerSecond_2() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toPetaBitsPerSecond(7.13e+6)
+		XCTAssertEqual(7.65577920512, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToPetaBitsPerSecond_3() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toPetaBitsPerSecond(6.4e+6)
+		XCTAssertEqual(6.8719476736, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToKiloBytesPerSecond_1() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toKiloBytesPerSecond(2.5)
+		XCTAssertEqual(335544.32, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToKiloBytesPerSecond_2() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toKiloBytesPerSecond(3.33)
+		XCTAssertEqual(446945.03424, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToKiloBytesPerSecond_3() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toKiloBytesPerSecond(6.4)
+		XCTAssertEqual(858993.4592, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToMegaBytesPerSecond_1() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toMegaBytesPerSecond(0.7)
+		XCTAssertEqual(93.9524096, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToMegaBytesPerSecond_2() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toMegaBytesPerSecond(6.7)
+		XCTAssertEqual(899.2587776, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToMegaBytesPerSecond_3() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toMegaBytesPerSecond(8.1)
+		XCTAssertEqual(1087.1635968, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToGigaBytesPerSecond_1() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toGigaBytesPerSecond(71.3)
+		XCTAssertEqual(9.5697240064, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToGigaBytesPerSecond_2() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toGigaBytesPerSecond(50.8)
+		XCTAssertEqual(6.8182605824, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToGigaBytesPerSecond_3() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toGigaBytesPerSecond(55.55)
+		XCTAssertEqual(7.4557947904, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToTeraBytesPerSecond_1() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toTeraBytesPerSecond(9876.0)
+		XCTAssertEqual(1.325534281728, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToTeraBytesPerSecond_2() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toTeraBytesPerSecond(17000.0)
+		XCTAssertEqual(2.281701376, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToTeraBytesPerSecond_3() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toTeraBytesPerSecond(67000.0)
+		XCTAssertEqual(8.992587776, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToPetaBytesPerSecond_1() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toPetaBytesPerSecond(5.08e+7)
+		XCTAssertEqual(6.8182605824, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToPetaBytesPerSecond_2() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toPetaBytesPerSecond(1.5e+7)
+		XCTAssertEqual(2.01326592, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToPetaBytesPerSecond_3() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toPetaBytesPerSecond(6.4e+7)
+		XCTAssertEqual(8.589934592, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToKibibitsPerSecond_1() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toKibibitsPerSecond(0.11)
+		XCTAssertEqual(115343.36, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToKibibitsPerSecond_2() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toKibibitsPerSecond(0.09876)
+		XCTAssertEqual(103557.36576, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToKibibitsPerSecond_3() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toKibibitsPerSecond(0.909)
+		XCTAssertEqual(953155.584, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToMebibitsPerSecond_1() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toMebibitsPerSecond(64.0)
+		XCTAssertEqual(65536.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToMebibitsPerSecond_2() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toMebibitsPerSecond(7.89)
+		XCTAssertEqual(8079.36, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToMebibitsPerSecond_3() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toMebibitsPerSecond(90.9)
+		XCTAssertEqual(93081.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToTebibitsPerSecond_1() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toTebibitsPerSecond(5080.0)
+		XCTAssertEqual(4.9609375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToTebibitsPerSecond_2() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toTebibitsPerSecond(7130.0)
+		XCTAssertEqual(6.962890625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToTebibitsPerSecond_3() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toTebibitsPerSecond(1200.0)
+		XCTAssertEqual(1.171875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToPebibitsPerSecond_1() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toPebibitsPerSecond(1.999e+6)
+		XCTAssertEqual(1.906394958496, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToPebibitsPerSecond_2() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toPebibitsPerSecond(3.33e+6)
+		XCTAssertEqual(3.175735473633, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToPebibitsPerSecond_3() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toPebibitsPerSecond(3.3e+6)
+		XCTAssertEqual(3.147125244141, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToKibibytesPerSecond_1() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toKibibytesPerSecond(6.7)
+		XCTAssertEqual(878182.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToKibibytesPerSecond_2() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toKibibytesPerSecond(3.33)
+		XCTAssertEqual(436469.76, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToKibibytesPerSecond_3() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toKibibytesPerSecond(0.789)
+		XCTAssertEqual(103415.808, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToMebibytesPerSecond_1() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toMebibytesPerSecond(5.08)
+		XCTAssertEqual(650.24, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToMebibytesPerSecond_2() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toMebibytesPerSecond(0.7)
+		XCTAssertEqual(89.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToMebibytesPerSecond_3() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toMebibytesPerSecond(812.5)
+		XCTAssertEqual(104000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToGibibytesPerSecond_1() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toGibibytesPerSecond(36.6)
+		XCTAssertEqual(4.575, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToGibibytesPerSecond_2() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toGibibytesPerSecond(42.195)
+		XCTAssertEqual(5.274375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToGibibytesPerSecond_3() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toGibibytesPerSecond(25.0)
+		XCTAssertEqual(3.125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToTebibytesPerSecond_1() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toTebibytesPerSecond(71300.0)
+		XCTAssertEqual(8.70361328125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToTebibytesPerSecond_2() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toTebibytesPerSecond(25000.0)
+		XCTAssertEqual(3.0517578125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToTebibytesPerSecond_3() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toTebibytesPerSecond(67000.0)
+		XCTAssertEqual(8.1787109375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToPebibytesPerSecond_1() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toPebibytesPerSecond(7.0e+7)
+		XCTAssertEqual(8.344650268555, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToPebibytesPerSecond_2() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toPebibytesPerSecond(8.125e+7)
+		XCTAssertEqual(9.685754776001, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibitsPerSecondToPebibytesPerSecond_3() throws {
+		let result = DataTransferRate.GibibitsPerSecond.toPebibytesPerSecond(2.5e+7)
+		XCTAssertEqual(2.98023223877, result, accuracy: 0.01)
+	}
+
+}
+
+final class GibibytesPerSecondTests: XCTestCase {
+	func testConvertKnownGibibytesPerSecondToBitsPerSecond_1() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toBitsPerSecond(0.0000789)
+		XCTAssertEqual(677745.8393088, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToBitsPerSecond_2() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toBitsPerSecond(0.000067)
+		XCTAssertEqual(575525.617664, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToBitsPerSecond_3() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toBitsPerSecond(0.0000508)
+		XCTAssertEqual(436368.6772736, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToKiloBitsPerSecond_1() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toKiloBitsPerSecond(0.064)
+		XCTAssertEqual(549755.813888, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToKiloBitsPerSecond_2() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toKiloBitsPerSecond(0.025)
+		XCTAssertEqual(214748.3648, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToKiloBitsPerSecond_3() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toKiloBitsPerSecond(0.05555)
+		XCTAssertEqual(477170.8665856, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToMegaBitsPerSecond_1() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toMegaBitsPerSecond(71.3)
+		XCTAssertEqual(612462.3364096, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToMegaBitsPerSecond_2() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toMegaBitsPerSecond(25.0)
+		XCTAssertEqual(214748.3648, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToMegaBitsPerSecond_3() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toMegaBitsPerSecond(36.6)
+		XCTAssertEqual(314391.6060672, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToGigaBitsPerSecond_1() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toGigaBitsPerSecond(17.0)
+		XCTAssertEqual(146.028888064, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToGigaBitsPerSecond_2() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toGigaBitsPerSecond(7.89)
+		XCTAssertEqual(67.77458393088, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToGigaBitsPerSecond_3() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toGigaBitsPerSecond(64.0)
+		XCTAssertEqual(549.755813888, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToTeraBitsPerSecond_1() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toTeraBitsPerSecond(700.0)
+		XCTAssertEqual(6.0129542144, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToTeraBitsPerSecond_2() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toTeraBitsPerSecond(450.0)
+		XCTAssertEqual(3.8654705664, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToTeraBitsPerSecond_3() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toTeraBitsPerSecond(120.0)
+		XCTAssertEqual(1.03079215104, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToPetaBitsPerSecond_1() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toPetaBitsPerSecond(1.1e+6)
+		XCTAssertEqual(9.4489280512, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToPetaBitsPerSecond_2() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toPetaBitsPerSecond(555500.0)
+		XCTAssertEqual(4.771708665856, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToPetaBitsPerSecond_3() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toPetaBitsPerSecond(812500.0)
+		XCTAssertEqual(6.979321856, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToKiloBytesPerSecond_1() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toKiloBytesPerSecond(0.1234)
+		XCTAssertEqual(132499.7410816, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToKiloBytesPerSecond_2() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toKiloBytesPerSecond(0.12)
+		XCTAssertEqual(128849.01888, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToKiloBytesPerSecond_3() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toKiloBytesPerSecond(0.508)
+		XCTAssertEqual(545460.846592, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToMegaBytesPerSecond_1() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toMegaBytesPerSecond(71.3)
+		XCTAssertEqual(76557.7920512, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToMegaBytesPerSecond_2() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toMegaBytesPerSecond(1.1)
+		XCTAssertEqual(1181.1160064, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToMegaBytesPerSecond_3() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toMegaBytesPerSecond(17.0)
+		XCTAssertEqual(18253.611008, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToGigaBytesPerSecond_1() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toGigaBytesPerSecond(812.5)
+		XCTAssertEqual(872.415232, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToGigaBytesPerSecond_2() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toGigaBytesPerSecond(4.5)
+		XCTAssertEqual(4.831838208, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToGigaBytesPerSecond_3() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toGigaBytesPerSecond(36.6)
+		XCTAssertEqual(39.2989507584, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToTeraBytesPerSecond_1() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toTeraBytesPerSecond(4500.0)
+		XCTAssertEqual(4.831838208, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToTeraBytesPerSecond_2() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toTeraBytesPerSecond(7130.0)
+		XCTAssertEqual(7.65577920512, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToTeraBytesPerSecond_3() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toTeraBytesPerSecond(6700.0)
+		XCTAssertEqual(7.1940702208, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToPetaBytesPerSecond_1() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toPetaBytesPerSecond(4219500.0)
+		XCTAssertEqual(4.530653626368, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToPetaBytesPerSecond_2() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toPetaBytesPerSecond(6.7e+6)
+		XCTAssertEqual(7.1940702208, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToPetaBytesPerSecond_3() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toPetaBytesPerSecond(1.7e+6)
+		XCTAssertEqual(1.8253611008, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToKibibitsPerSecond_1() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toKibibitsPerSecond(0.0366)
+		XCTAssertEqual(307023.0528, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToKibibitsPerSecond_2() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toKibibitsPerSecond(0.033)
+		XCTAssertEqual(276824.064, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToKibibitsPerSecond_3() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toKibibitsPerSecond(0.015)
+		XCTAssertEqual(125829.12, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToMebibitsPerSecond_1() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toMebibitsPerSecond(19.99)
+		XCTAssertEqual(163758.08, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToMebibitsPerSecond_2() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toMebibitsPerSecond(12.34)
+		XCTAssertEqual(101089.28, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToMebibitsPerSecond_3() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toMebibitsPerSecond(1.1)
+		XCTAssertEqual(9011.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToGibibitsPerSecond_1() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toGibibitsPerSecond(333.0)
+		XCTAssertEqual(2664.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToGibibitsPerSecond_2() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toGibibitsPerSecond(1.1)
+		XCTAssertEqual(8.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToGibibitsPerSecond_3() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toGibibitsPerSecond(42.195)
+		XCTAssertEqual(337.56, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToTebibitsPerSecond_1() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toTebibitsPerSecond(508.0)
+		XCTAssertEqual(3.96875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToTebibitsPerSecond_2() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toTebibitsPerSecond(700.0)
+		XCTAssertEqual(5.46875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToTebibitsPerSecond_3() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toTebibitsPerSecond(640.0)
+		XCTAssertEqual(5.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToPebibitsPerSecond_1() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toPebibitsPerSecond(170000.0)
+		XCTAssertEqual(1.296997070313, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToPebibitsPerSecond_2() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toPebibitsPerSecond(150000.0)
+		XCTAssertEqual(1.144409179688, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToPebibitsPerSecond_3() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toPebibitsPerSecond(421950.0)
+		XCTAssertEqual(3.219223022461, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToKibibytesPerSecond_1() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toKibibytesPerSecond(0.17)
+		XCTAssertEqual(178257.92, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToKibibytesPerSecond_2() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toKibibytesPerSecond(0.333)
+		XCTAssertEqual(349175.808, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToKibibytesPerSecond_3() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toKibibytesPerSecond(0.09876)
+		XCTAssertEqual(103557.36576, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToMebibytesPerSecond_1() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toMebibytesPerSecond(812.5)
+		XCTAssertEqual(832000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToMebibytesPerSecond_2() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toMebibytesPerSecond(123.4)
+		XCTAssertEqual(126361.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToMebibytesPerSecond_3() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toMebibytesPerSecond(5.08)
+		XCTAssertEqual(5201.92, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToTebibytesPerSecond_1() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toTebibytesPerSecond(5555.0)
+		XCTAssertEqual(5.4248046875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToTebibytesPerSecond_2() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toTebibytesPerSecond(8125.0)
+		XCTAssertEqual(7.9345703125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToTebibytesPerSecond_3() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toTebibytesPerSecond(1234.0)
+		XCTAssertEqual(1.205078125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToPebibytesPerSecond_1() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toPebibytesPerSecond(4.5e+6)
+		XCTAssertEqual(4.291534423828, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToPebibytesPerSecond_2() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toPebibytesPerSecond(7.89e+6)
+		XCTAssertEqual(7.524490356445, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGibibytesPerSecondToPebibytesPerSecond_3() throws {
+		let result = DataTransferRate.GibibytesPerSecond.toPebibytesPerSecond(1.234e+6)
+		XCTAssertEqual(1.176834106445, result, accuracy: 0.01)
 	}
 
 }
@@ -221,6 +977,21 @@ final class GigaBitsPerSecondTests: XCTestCase {
 		XCTAssertEqual(8.0, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownGigaBitsPerSecondToPetaBitsPerSecond_1() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toPetaBitsPerSecond(4.5e+6)
+		XCTAssertEqual(4.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBitsPerSecondToPetaBitsPerSecond_2() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toPetaBitsPerSecond(6.7e+6)
+		XCTAssertEqual(6.7, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBitsPerSecondToPetaBitsPerSecond_3() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toPetaBitsPerSecond(4219500.0)
+		XCTAssertEqual(4.2195, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownGigaBitsPerSecondToKiloBytesPerSecond_1() throws {
 		let result = DataTransferRate.GigaBitsPerSecond.toKiloBytesPerSecond(1.2)
 		XCTAssertEqual(150000.0, result, accuracy: 0.01)
@@ -281,6 +1052,21 @@ final class GigaBitsPerSecondTests: XCTestCase {
 		XCTAssertEqual(0.076625, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownGigaBitsPerSecondToPetaBytesPerSecond_1() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toPetaBytesPerSecond(6.4e+7)
+		XCTAssertEqual(8.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBitsPerSecondToPetaBytesPerSecond_2() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toPetaBytesPerSecond(1.2e+7)
+		XCTAssertEqual(1.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBitsPerSecondToPetaBytesPerSecond_3() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toPetaBytesPerSecond(8.125e+6)
+		XCTAssertEqual(1.015625, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownGigaBitsPerSecondToKibibitsPerSecond_1() throws {
 		let result = DataTransferRate.GigaBitsPerSecond.toKibibitsPerSecond(0.8)
 		XCTAssertEqual(781250.0, result, accuracy: 0.01)
@@ -311,6 +1097,126 @@ final class GigaBitsPerSecondTests: XCTestCase {
 		XCTAssertEqual(5817.413330078, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownGigaBitsPerSecondToGibibitsPerSecond_1() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toGibibitsPerSecond(2.5)
+		XCTAssertEqual(2.328306436539, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBitsPerSecondToGibibitsPerSecond_2() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toGibibitsPerSecond(6.7)
+		XCTAssertEqual(6.239861249924, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBitsPerSecondToGibibitsPerSecond_3() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toGibibitsPerSecond(12.0)
+		XCTAssertEqual(11.17587089539, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBitsPerSecondToTebibitsPerSecond_1() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toTebibitsPerSecond(1500.0)
+		XCTAssertEqual(1.364242052659, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBitsPerSecondToTebibitsPerSecond_2() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toTebibitsPerSecond(9876.0)
+		XCTAssertEqual(8.982169674709, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBitsPerSecondToTebibitsPerSecond_3() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toTebibitsPerSecond(5555.0)
+		XCTAssertEqual(5.052243068349, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBitsPerSecondToPebibitsPerSecond_1() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toPebibitsPerSecond(2.5e+6)
+		XCTAssertEqual(2.22044604925, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBitsPerSecondToPebibitsPerSecond_2() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toPebibitsPerSecond(4.5e+6)
+		XCTAssertEqual(3.996802888651, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBitsPerSecondToPebibitsPerSecond_3() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toPebibitsPerSecond(9.09e+6)
+		XCTAssertEqual(8.073541835074, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBitsPerSecondToKibibytesPerSecond_1() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toKibibytesPerSecond(2.5)
+		XCTAssertEqual(305175.78125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBitsPerSecondToKibibytesPerSecond_2() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toKibibytesPerSecond(1.5)
+		XCTAssertEqual(183105.46875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBitsPerSecondToKibibytesPerSecond_3() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toKibibytesPerSecond(5.08)
+		XCTAssertEqual(620117.1875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBitsPerSecondToMebibytesPerSecond_1() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toMebibytesPerSecond(90.9)
+		XCTAssertEqual(10836.12442017, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBitsPerSecondToMebibytesPerSecond_2() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toMebibytesPerSecond(25.0)
+		XCTAssertEqual(2980.23223877, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBitsPerSecondToMebibytesPerSecond_3() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toMebibytesPerSecond(12.0)
+		XCTAssertEqual(1430.511474609, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBitsPerSecondToGibibytesPerSecond_1() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toGibibytesPerSecond(64.0)
+		XCTAssertEqual(7.450580596924, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBitsPerSecondToGibibytesPerSecond_2() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toGibibytesPerSecond(33.0)
+		XCTAssertEqual(3.841705620289, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBitsPerSecondToGibibytesPerSecond_3() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toGibibytesPerSecond(78.9)
+		XCTAssertEqual(9.185168892145, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBitsPerSecondToTebibytesPerSecond_1() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toTebibytesPerSecond(17000.0)
+		XCTAssertEqual(1.932676241267, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBitsPerSecondToTebibytesPerSecond_2() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toTebibytesPerSecond(15000.0)
+		XCTAssertEqual(1.705302565824, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBitsPerSecondToTebibytesPerSecond_3() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toTebibytesPerSecond(9876.0)
+		XCTAssertEqual(1.122771209339, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBitsPerSecondToPebibytesPerSecond_1() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toPebibytesPerSecond(7.13e+7)
+		XCTAssertEqual(7.915890165577, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBitsPerSecondToPebibytesPerSecond_2() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toPebibytesPerSecond(7.89e+7)
+		XCTAssertEqual(8.759659664292, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBitsPerSecondToPebibytesPerSecond_3() throws {
+		let result = DataTransferRate.GigaBitsPerSecond.toPebibytesPerSecond(6.4e+7)
+		XCTAssertEqual(7.105427357601, result, accuracy: 0.01)
+	}
+
 }
 
 final class GigaBytesPerSecondTests: XCTestCase {
@@ -325,7 +1231,7 @@ final class GigaBytesPerSecondTests: XCTestCase {
 	}
 
 	func testConvertKnownGigaBytesPerSecondToBitsPerSecond_3() throws {
-		let result = DataTransferRate.GigaBytesPerSecond.toBitsPerSecond(3e-9)
+		let result = DataTransferRate.GigaBytesPerSecond.toBitsPerSecond(3.0e-9)
 		XCTAssertEqual(24.0, result, accuracy: 0.01)
 	}
 
@@ -389,6 +1295,21 @@ final class GigaBytesPerSecondTests: XCTestCase {
 		XCTAssertEqual(6144.9912, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownGigaBytesPerSecondToPetaBitsPerSecond_1() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toPetaBitsPerSecond(700000.0)
+		XCTAssertEqual(5.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBytesPerSecondToPetaBitsPerSecond_2() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toPetaBitsPerSecond(330000.0)
+		XCTAssertEqual(2.64, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBytesPerSecondToPetaBitsPerSecond_3() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toPetaBitsPerSecond(199900.0)
+		XCTAssertEqual(1.5992, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownGigaBytesPerSecondToKiloBytesPerSecond_1() throws {
 		let result = DataTransferRate.GigaBytesPerSecond.toKiloBytesPerSecond(0.2)
 		XCTAssertEqual(200000.0, result, accuracy: 0.01)
@@ -434,6 +1355,21 @@ final class GigaBytesPerSecondTests: XCTestCase {
 		XCTAssertEqual(900.1, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownGigaBytesPerSecondToPetaBytesPerSecond_1() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toPetaBytesPerSecond(9.09e+6)
+		XCTAssertEqual(9.09, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBytesPerSecondToPetaBytesPerSecond_2() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toPetaBytesPerSecond(3.33e+6)
+		XCTAssertEqual(3.33, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBytesPerSecondToPetaBytesPerSecond_3() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toPetaBytesPerSecond(1.999e+6)
+		XCTAssertEqual(1.999, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownGigaBytesPerSecondToKibibitsPerSecond_1() throws {
 		let result = DataTransferRate.GigaBytesPerSecond.toKibibitsPerSecond(0.05)
 		XCTAssertEqual(390625.0, result, accuracy: 0.01)
@@ -455,13 +1391,133 @@ final class GigaBytesPerSecondTests: XCTestCase {
 	}
 
 	func testConvertKnownGigaBytesPerSecondToMebibitsPerSecond_2() throws {
-		let result = DataTransferRate.GigaBytesPerSecond.toMebibitsPerSecond(1.2)
-		XCTAssertEqual(9155.268, result, accuracy: 0.01)
+		let result = DataTransferRate.GigaBytesPerSecond.toMebibitsPerSecond(17.0)
+		XCTAssertEqual(129699.7070313, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownGigaBytesPerSecondToMebibitsPerSecond_3() throws {
-		let result = DataTransferRate.GigaBytesPerSecond.toMebibitsPerSecond(19.2)
-		XCTAssertEqual(146484.288, result, accuracy: 0.01)
+		let result = DataTransferRate.GigaBytesPerSecond.toMebibitsPerSecond(15.0)
+		XCTAssertEqual(114440.9179688, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBytesPerSecondToGibibitsPerSecond_1() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toGibibitsPerSecond(64.0)
+		XCTAssertEqual(476.8371582031, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBytesPerSecondToGibibitsPerSecond_2() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toGibibitsPerSecond(25.0)
+		XCTAssertEqual(186.2645149231, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBytesPerSecondToGibibitsPerSecond_3() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toGibibitsPerSecond(123.4)
+		XCTAssertEqual(919.4016456604, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBytesPerSecondToTebibitsPerSecond_1() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toTebibitsPerSecond(670.0)
+		XCTAssertEqual(4.874891601503, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBytesPerSecondToTebibitsPerSecond_2() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toTebibitsPerSecond(640.0)
+		XCTAssertEqual(4.656612873077, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBytesPerSecondToTebibitsPerSecond_3() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toTebibitsPerSecond(1234.0)
+		XCTAssertEqual(8.978531695902, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBytesPerSecondToPebibitsPerSecond_1() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toPebibitsPerSecond(508000.0)
+		XCTAssertEqual(3.609557097661, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBytesPerSecondToPebibitsPerSecond_2() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toPebibitsPerSecond(250000.0)
+		XCTAssertEqual(1.7763568394, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBytesPerSecondToPebibitsPerSecond_3() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toPebibitsPerSecond(1.1e+6)
+		XCTAssertEqual(7.815970093361, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBytesPerSecondToKibibytesPerSecond_1() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toKibibytesPerSecond(0.67)
+		XCTAssertEqual(654296.875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBytesPerSecondToKibibytesPerSecond_2() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toKibibytesPerSecond(0.9876)
+		XCTAssertEqual(964453.125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBytesPerSecondToKibibytesPerSecond_3() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toKibibytesPerSecond(0.25)
+		XCTAssertEqual(244140.625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBytesPerSecondToMebibytesPerSecond_1() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toMebibytesPerSecond(71.3)
+		XCTAssertEqual(67996.97875977, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBytesPerSecondToMebibytesPerSecond_2() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toMebibytesPerSecond(150.0)
+		XCTAssertEqual(143051.1474609, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBytesPerSecondToMebibytesPerSecond_3() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toMebibytesPerSecond(4.5)
+		XCTAssertEqual(4291.534423828, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBytesPerSecondToGibibytesPerSecond_1() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toGibibytesPerSecond(150.0)
+		XCTAssertEqual(139.6983861923, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBytesPerSecondToGibibytesPerSecond_2() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toGibibytesPerSecond(2.5)
+		XCTAssertEqual(2.328306436539, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBytesPerSecondToGibibytesPerSecond_3() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toGibibytesPerSecond(4.5)
+		XCTAssertEqual(4.19095158577, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBytesPerSecondToTebibytesPerSecond_1() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toTebibytesPerSecond(4219.5)
+		XCTAssertEqual(3.837612894131, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBytesPerSecondToTebibytesPerSecond_2() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toTebibytesPerSecond(2500.0)
+		XCTAssertEqual(2.273736754432, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBytesPerSecondToTebibytesPerSecond_3() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toTebibytesPerSecond(1500.0)
+		XCTAssertEqual(1.364242052659, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBytesPerSecondToPebibytesPerSecond_1() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toPebibytesPerSecond(3.33e+6)
+		XCTAssertEqual(2.957634137601, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBytesPerSecondToPebibytesPerSecond_2() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toPebibytesPerSecond(1.234e+6)
+		XCTAssertEqual(1.09601216991, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownGigaBytesPerSecondToPebibytesPerSecond_3() throws {
+		let result = DataTransferRate.GigaBytesPerSecond.toPebibytesPerSecond(1.7e+6)
+		XCTAssertEqual(1.50990331349, result, accuracy: 0.01)
 	}
 
 }
@@ -542,6 +1598,21 @@ final class KibibitsPerSecondTests: XCTestCase {
 		XCTAssertEqual(0.01023999898, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownKibibitsPerSecondToPetaBitsPerSecond_1() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toPetaBitsPerSecond(3.33e+12)
+		XCTAssertEqual(3.40992, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsPerSecondToPetaBitsPerSecond_2() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toPetaBitsPerSecond(1.5e+12)
+		XCTAssertEqual(1.536, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsPerSecondToPetaBitsPerSecond_3() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toPetaBitsPerSecond(4219500000000.0)
+		XCTAssertEqual(4.320768, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownKibibitsPerSecondToKiloBytesPerSecond_1() throws {
 		let result = DataTransferRate.KibibitsPerSecond.toKiloBytesPerSecond(919.0)
 		XCTAssertEqual(117.632, result, accuracy: 0.01)
@@ -578,7 +1649,7 @@ final class KibibitsPerSecondTests: XCTestCase {
 	}
 
 	func testConvertKnownKibibitsPerSecondToGigaBytesPerSecond_2() throws {
-		let result = DataTransferRate.KibibitsPerSecond.toGigaBytesPerSecond(8e12)
+		let result = DataTransferRate.KibibitsPerSecond.toGigaBytesPerSecond(8.0e12)
 		XCTAssertEqual(1024000.00, result, accuracy: 0.01)
 	}
 
@@ -593,13 +1664,28 @@ final class KibibitsPerSecondTests: XCTestCase {
 	}
 
 	func testConvertKnownKibibitsPerSecondToTeraBytesPerSecond_2() throws {
-		let result = DataTransferRate.KibibitsPerSecond.toTeraBytesPerSecond(88e12)
+		let result = DataTransferRate.KibibitsPerSecond.toTeraBytesPerSecond(88.0e12)
 		XCTAssertEqual(11264.0, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownKibibitsPerSecondToTeraBytesPerSecond_3() throws {
 		let result = DataTransferRate.KibibitsPerSecond.toTeraBytesPerSecond(9000000.0)
 		XCTAssertEqual(0.001152, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsPerSecondToPetaBytesPerSecond_1() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toPetaBytesPerSecond(7.0e+13)
+		XCTAssertEqual(8.96, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsPerSecondToPetaBytesPerSecond_2() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toPetaBytesPerSecond(1.234e+13)
+		XCTAssertEqual(1.57952, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsPerSecondToPetaBytesPerSecond_3() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toPetaBytesPerSecond(3.33e+13)
+		XCTAssertEqual(4.2624, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownKibibitsPerSecondToMebibitsPerSecond_1() throws {
@@ -615,6 +1701,429 @@ final class KibibitsPerSecondTests: XCTestCase {
 	func testConvertKnownKibibitsPerSecondToMebibitsPerSecond_3() throws {
 		let result = DataTransferRate.KibibitsPerSecond.toMebibitsPerSecond(101.0)
 		XCTAssertEqual(0.0986328, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsPerSecondToGibibitsPerSecond_1() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toGibibitsPerSecond(7.13e+6)
+		XCTAssertEqual(6.799697875977, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsPerSecondToGibibitsPerSecond_2() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toGibibitsPerSecond(1.999e+6)
+		XCTAssertEqual(1.906394958496, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsPerSecondToGibibitsPerSecond_3() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toGibibitsPerSecond(7.89e+6)
+		XCTAssertEqual(7.524490356445, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsPerSecondToTebibitsPerSecond_1() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toTebibitsPerSecond(2.5e+9)
+		XCTAssertEqual(2.328306436539, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsPerSecondToTebibitsPerSecond_2() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toTebibitsPerSecond(7.13e+9)
+		XCTAssertEqual(6.640329957008, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsPerSecondToTebibitsPerSecond_3() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toTebibitsPerSecond(5.08e+9)
+		XCTAssertEqual(4.731118679047, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsPerSecondToPebibitsPerSecond_1() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toPebibitsPerSecond(1.2e+12)
+		XCTAssertEqual(1.091393642128, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsPerSecondToPebibitsPerSecond_2() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toPebibitsPerSecond(3.3e+12)
+		XCTAssertEqual(3.001332515851, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsPerSecondToPebibitsPerSecond_3() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toPebibitsPerSecond(3.66e+12)
+		XCTAssertEqual(3.328750608489, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsPerSecondToKibibytesPerSecond_1() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toKibibytesPerSecond(17.0)
+		XCTAssertEqual(2.125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsPerSecondToKibibytesPerSecond_2() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toKibibytesPerSecond(98.76)
+		XCTAssertEqual(12.345, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsPerSecondToKibibytesPerSecond_3() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toKibibytesPerSecond(55.55)
+		XCTAssertEqual(6.94375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsPerSecondToMebibytesPerSecond_1() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toMebibytesPerSecond(50800.0)
+		XCTAssertEqual(6.201171875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsPerSecondToMebibytesPerSecond_2() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toMebibytesPerSecond(25000.0)
+		XCTAssertEqual(3.0517578125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsPerSecondToMebibytesPerSecond_3() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toMebibytesPerSecond(12000.0)
+		XCTAssertEqual(1.46484375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsPerSecondToGibibytesPerSecond_1() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toGibibytesPerSecond(7.13e+7)
+		XCTAssertEqual(8.499622344971, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsPerSecondToGibibytesPerSecond_2() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toGibibytesPerSecond(2.5e+7)
+		XCTAssertEqual(2.98023223877, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsPerSecondToGibibytesPerSecond_3() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toGibibytesPerSecond(8.1e+7)
+		XCTAssertEqual(9.655952453613, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsPerSecondToTebibytesPerSecond_1() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toTebibytesPerSecond(1.999e+10)
+		XCTAssertEqual(2.32714228332, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsPerSecondToTebibytesPerSecond_2() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toTebibytesPerSecond(7.89e+10)
+		XCTAssertEqual(9.185168892145, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsPerSecondToTebibytesPerSecond_3() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toTebibytesPerSecond(42195000000.0)
+		XCTAssertEqual(4.912144504488, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsPerSecondToPebibytesPerSecond_1() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toPebibytesPerSecond(7.0e+13)
+		XCTAssertEqual(7.958078640513, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsPerSecondToPebibytesPerSecond_2() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toPebibytesPerSecond(6.4e+13)
+		XCTAssertEqual(7.275957614183, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibitsPerSecondToPebibytesPerSecond_3() throws {
+		let result = DataTransferRate.KibibitsPerSecond.toPebibytesPerSecond(9.876e+12)
+		XCTAssertEqual(1.122771209339, result, accuracy: 0.01)
+	}
+
+}
+
+final class KibibytesPerSecondTests: XCTestCase {
+	func testConvertKnownKibibytesPerSecondToBitsPerSecond_1() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toBitsPerSecond(7.89)
+		XCTAssertEqual(64634.88, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToBitsPerSecond_2() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toBitsPerSecond(64.0)
+		XCTAssertEqual(524288.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToBitsPerSecond_3() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toBitsPerSecond(12.0)
+		XCTAssertEqual(98304.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToKiloBitsPerSecond_1() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toKiloBitsPerSecond(812.5)
+		XCTAssertEqual(6656.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToKiloBitsPerSecond_2() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toKiloBitsPerSecond(150.0)
+		XCTAssertEqual(1228.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToKiloBitsPerSecond_3() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toKiloBitsPerSecond(90.9)
+		XCTAssertEqual(744.6528, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToMegaBitsPerSecond_1() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toMegaBitsPerSecond(555.5)
+		XCTAssertEqual(4.550656, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToMegaBitsPerSecond_2() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toMegaBitsPerSecond(150.0)
+		XCTAssertEqual(1.2288, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToMegaBitsPerSecond_3() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toMegaBitsPerSecond(987.6)
+		XCTAssertEqual(8.0904192, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToGigaBitsPerSecond_1() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toGigaBitsPerSecond(199900.0)
+		XCTAssertEqual(1.6375808, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToGigaBitsPerSecond_2() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toGigaBitsPerSecond(333000.0)
+		XCTAssertEqual(2.727936, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToGigaBitsPerSecond_3() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toGigaBitsPerSecond(640000.0)
+		XCTAssertEqual(5.24288, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToTeraBitsPerSecond_1() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toTeraBitsPerSecond(1.234e+8)
+		XCTAssertEqual(1.0108928, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToTeraBitsPerSecond_2() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toTeraBitsPerSecond(3.66e+8)
+		XCTAssertEqual(2.998272, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToTeraBitsPerSecond_3() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toTeraBitsPerSecond(6.7e+8)
+		XCTAssertEqual(5.48864, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToPetaBitsPerSecond_1() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toPetaBitsPerSecond(3.3e+11)
+		XCTAssertEqual(2.70336, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToPetaBitsPerSecond_2() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toPetaBitsPerSecond(1.5e+11)
+		XCTAssertEqual(1.2288, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToPetaBitsPerSecond_3() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toPetaBitsPerSecond(421950000000.0)
+		XCTAssertEqual(3.4566144, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToKiloBytesPerSecond_1() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toKiloBytesPerSecond(123.4)
+		XCTAssertEqual(126.3616, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToKiloBytesPerSecond_2() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toKiloBytesPerSecond(98.76)
+		XCTAssertEqual(101.13024, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToKiloBytesPerSecond_3() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toKiloBytesPerSecond(55.55)
+		XCTAssertEqual(56.8832, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToMegaBytesPerSecond_1() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toMegaBytesPerSecond(2500.0)
+		XCTAssertEqual(2.56, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToMegaBytesPerSecond_2() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toMegaBytesPerSecond(8125.0)
+		XCTAssertEqual(8.32, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToMegaBytesPerSecond_3() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toMegaBytesPerSecond(4219.5)
+		XCTAssertEqual(4.320768, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToGigaBytesPerSecond_1() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toGigaBytesPerSecond(5.555e+6)
+		XCTAssertEqual(5.68832, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToGigaBytesPerSecond_2() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toGigaBytesPerSecond(6.7e+6)
+		XCTAssertEqual(6.8608, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToGigaBytesPerSecond_3() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toGigaBytesPerSecond(1.7e+6)
+		XCTAssertEqual(1.7408, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToTeraBytesPerSecond_1() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toTeraBytesPerSecond(7.13e+9)
+		XCTAssertEqual(7.30112, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToTeraBytesPerSecond_2() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toTeraBytesPerSecond(1.5e+9)
+		XCTAssertEqual(1.536, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToTeraBytesPerSecond_3() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toTeraBytesPerSecond(9.876e+8)
+		XCTAssertEqual(1.0113024, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToPetaBytesPerSecond_1() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toPetaBytesPerSecond(7.0e+12)
+		XCTAssertEqual(7.168, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToPetaBytesPerSecond_2() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toPetaBytesPerSecond(1.5e+12)
+		XCTAssertEqual(1.536, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToPetaBytesPerSecond_3() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toPetaBytesPerSecond(5.08e+12)
+		XCTAssertEqual(5.20192, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToKibibitsPerSecond_1() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toKibibitsPerSecond(25.0)
+		XCTAssertEqual(200.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToKibibitsPerSecond_2() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toKibibitsPerSecond(150.0)
+		XCTAssertEqual(1200.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToKibibitsPerSecond_3() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toKibibitsPerSecond(90.9)
+		XCTAssertEqual(727.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToMebibitsPerSecond_1() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toMebibitsPerSecond(330.0)
+		XCTAssertEqual(2.578125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToMebibitsPerSecond_2() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toMebibitsPerSecond(450.0)
+		XCTAssertEqual(3.515625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToMebibitsPerSecond_3() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toMebibitsPerSecond(713.0)
+		XCTAssertEqual(5.5703125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToGibibitsPerSecond_1() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toGibibitsPerSecond(670000.0)
+		XCTAssertEqual(5.111694335938, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToGibibitsPerSecond_2() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toGibibitsPerSecond(450000.0)
+		XCTAssertEqual(3.433227539063, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToGibibitsPerSecond_3() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toGibibitsPerSecond(366000.0)
+		XCTAssertEqual(2.792358398438, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToTebibitsPerSecond_1() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toTebibitsPerSecond(7.13e+8)
+		XCTAssertEqual(5.312263965607, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToTebibitsPerSecond_2() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toTebibitsPerSecond(3.33e+8)
+		XCTAssertEqual(2.481043338776, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToTebibitsPerSecond_3() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toTebibitsPerSecond(1.2e+9)
+		XCTAssertEqual(8.940696716309, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToPebibitsPerSecond_1() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toPebibitsPerSecond(3.33e+11)
+		XCTAssertEqual(2.422893885523, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToPebibitsPerSecond_2() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toPebibitsPerSecond(3.3e+11)
+		XCTAssertEqual(2.401066012681, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToPebibitsPerSecond_3() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toPebibitsPerSecond(7.0e+11)
+		XCTAssertEqual(5.093170329928, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToMebibytesPerSecond_1() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toMebibytesPerSecond(3660.0)
+		XCTAssertEqual(3.57421875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToMebibytesPerSecond_2() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toMebibytesPerSecond(7890.0)
+		XCTAssertEqual(7.705078125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToMebibytesPerSecond_3() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toMebibytesPerSecond(6700.0)
+		XCTAssertEqual(6.54296875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToGibibytesPerSecond_1() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toGibibytesPerSecond(8.1e+6)
+		XCTAssertEqual(7.724761962891, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToGibibytesPerSecond_2() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toGibibytesPerSecond(6.7e+6)
+		XCTAssertEqual(6.389617919922, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToGibibytesPerSecond_3() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toGibibytesPerSecond(3.33e+6)
+		XCTAssertEqual(3.175735473633, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToTebibytesPerSecond_1() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toTebibytesPerSecond(3.66e+9)
+		XCTAssertEqual(3.408640623093, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToTebibytesPerSecond_2() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toTebibytesPerSecond(1.7e+9)
+		XCTAssertEqual(1.583248376846, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToTebibytesPerSecond_3() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toTebibytesPerSecond(1.234e+9)
+		XCTAssertEqual(1.149252057076, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToPebibytesPerSecond_1() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toPebibytesPerSecond(3.66e+12)
+		XCTAssertEqual(3.328750608489, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToPebibytesPerSecond_2() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toPebibytesPerSecond(6.4e+12)
+		XCTAssertEqual(5.820766091347, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKibibytesPerSecondToPebibytesPerSecond_3() throws {
+		let result = DataTransferRate.KibibytesPerSecond.toPebibytesPerSecond(4.5e+12)
+		XCTAssertEqual(4.092726157978, result, accuracy: 0.01)
 	}
 
 }
@@ -680,6 +2189,21 @@ final class KiloBitsPerSecondTests: XCTestCase {
 		XCTAssertEqual(0.123456789, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownKiloBitsPerSecondToPetaBitsPerSecond_1() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toPetaBitsPerSecond(1.2e+12)
+		XCTAssertEqual(1.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBitsPerSecondToPetaBitsPerSecond_2() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toPetaBitsPerSecond(6.7e+12)
+		XCTAssertEqual(6.7, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBitsPerSecondToPetaBitsPerSecond_3() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toPetaBitsPerSecond(8.125e+12)
+		XCTAssertEqual(8.125, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownKiloBitsPerSecondToKiloBytesPerSecond_1() throws {
 		let result = DataTransferRate.KiloBitsPerSecond.toKiloBytesPerSecond(80.0)
 		XCTAssertEqual(10.0, result, accuracy: 0.01)
@@ -740,6 +2264,21 @@ final class KiloBitsPerSecondTests: XCTestCase {
 		XCTAssertEqual(10.57729551775, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownKiloBitsPerSecondToPetaBytesPerSecond_1() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toPetaBytesPerSecond(3.33e+13)
+		XCTAssertEqual(4.1625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBitsPerSecondToPetaBytesPerSecond_2() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toPetaBytesPerSecond(6.7e+13)
+		XCTAssertEqual(8.375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBitsPerSecondToPetaBytesPerSecond_3() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toPetaBytesPerSecond(6.4e+13)
+		XCTAssertEqual(8.0, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownKiloBitsPerSecondToKibibitsPerSecond_1() throws {
 		let result = DataTransferRate.KiloBitsPerSecond.toKibibitsPerSecond(89.1)
 		XCTAssertEqual(87.01172, result, accuracy: 0.01)
@@ -768,6 +2307,126 @@ final class KiloBitsPerSecondTests: XCTestCase {
 	func testConvertKnownKiloBitsPerSecondToMebibitsPerSecond_3() throws {
 		let result = DataTransferRate.KiloBitsPerSecond.toMebibitsPerSecond(23972.0)
 		XCTAssertEqual(22.861481, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBitsPerSecondToGibibitsPerSecond_1() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toGibibitsPerSecond(4219500.0)
+		XCTAssertEqual(3.92971560359, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBitsPerSecondToGibibitsPerSecond_2() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toGibibitsPerSecond(6.7e+6)
+		XCTAssertEqual(6.239861249924, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBitsPerSecondToGibibitsPerSecond_3() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toGibibitsPerSecond(7.89e+6)
+		XCTAssertEqual(7.348135113716, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBitsPerSecondToTebibitsPerSecond_1() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toTebibitsPerSecond(1.1e+9)
+		XCTAssertEqual(1.00044417195, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBitsPerSecondToTebibitsPerSecond_2() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toTebibitsPerSecond(3.3e+9)
+		XCTAssertEqual(3.001332515851, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBitsPerSecondToTebibitsPerSecond_3() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toTebibitsPerSecond(7.89e+9)
+		XCTAssertEqual(7.175913196988, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBitsPerSecondToPebibitsPerSecond_1() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toPebibitsPerSecond(2.5e+12)
+		XCTAssertEqual(2.22044604925, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBitsPerSecondToPebibitsPerSecond_2() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toPebibitsPerSecond(1.7e+12)
+		XCTAssertEqual(1.50990331349, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBitsPerSecondToPebibitsPerSecond_3() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toPebibitsPerSecond(1.2e+12)
+		XCTAssertEqual(1.06581410364, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBitsPerSecondToKibibytesPerSecond_1() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toKibibytesPerSecond(12.0)
+		XCTAssertEqual(1.46484375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBitsPerSecondToKibibytesPerSecond_2() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toKibibytesPerSecond(55.55)
+		XCTAssertEqual(6.781005859375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBitsPerSecondToKibibytesPerSecond_3() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toKibibytesPerSecond(33.0)
+		XCTAssertEqual(4.0283203125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBitsPerSecondToMebibytesPerSecond_1() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toMebibytesPerSecond(25000.0)
+		XCTAssertEqual(2.98023223877, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBitsPerSecondToMebibytesPerSecond_2() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toMebibytesPerSecond(78900.0)
+		XCTAssertEqual(9.405612945557, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBitsPerSecondToMebibytesPerSecond_3() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toMebibytesPerSecond(42195.0)
+		XCTAssertEqual(5.030035972595, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBitsPerSecondToGibibytesPerSecond_1() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toGibibytesPerSecond(6.4e+7)
+		XCTAssertEqual(7.450580596924, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBitsPerSecondToGibibytesPerSecond_2() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toGibibytesPerSecond(7.89e+7)
+		XCTAssertEqual(9.185168892145, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBitsPerSecondToGibibytesPerSecond_3() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toGibibytesPerSecond(8.1e+7)
+		XCTAssertEqual(9.429641067982, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBitsPerSecondToTebibytesPerSecond_1() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toTebibytesPerSecond(8.1e+10)
+		XCTAssertEqual(9.208633855451, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBitsPerSecondToTebibytesPerSecond_2() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toTebibytesPerSecond(9.09e+9)
+		XCTAssertEqual(1.033413354889, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBitsPerSecondToTebibytesPerSecond_3() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toTebibytesPerSecond(1.5e+10)
+		XCTAssertEqual(1.705302565824, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBitsPerSecondToPebibytesPerSecond_1() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toPebibytesPerSecond(7.13e+13)
+		XCTAssertEqual(7.915890165577, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBitsPerSecondToPebibytesPerSecond_2() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toPebibytesPerSecond(3.3e+13)
+		XCTAssertEqual(3.663735981263, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBitsPerSecondToPebibytesPerSecond_3() throws {
+		let result = DataTransferRate.KiloBitsPerSecond.toPebibytesPerSecond(7.89e+13)
+		XCTAssertEqual(8.759659664292, result, accuracy: 0.01)
 	}
 
 }
@@ -848,6 +2507,21 @@ final class KiloBytesPerSecondTests: XCTestCase {
 		XCTAssertEqual(800.8008072, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownKiloBytesPerSecondToPetaBitsPerSecond_1() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toPetaBitsPerSecond(1.1e+12)
+		XCTAssertEqual(8.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBytesPerSecondToPetaBitsPerSecond_2() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toPetaBitsPerSecond(9.876e+11)
+		XCTAssertEqual(7.9008, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBytesPerSecondToPetaBitsPerSecond_3() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toPetaBitsPerSecond(5.08e+11)
+		XCTAssertEqual(4.064, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownKiloBytesPerSecondToMegaBytesPerSecond_1() throws {
 		let result = DataTransferRate.KiloBytesPerSecond.toMegaBytesPerSecond(1009.0)
 		XCTAssertEqual(1.009, result, accuracy: 0.01)
@@ -880,7 +2554,7 @@ final class KiloBytesPerSecondTests: XCTestCase {
 
 	func testConvertKnownKiloBytesPerSecondToTeraBytesPerSecond_1() throws {
 		let result = DataTransferRate.KiloBytesPerSecond.toTeraBytesPerSecond(0.9)
-		XCTAssertEqual(9e-10, result, accuracy: 0.01)
+		XCTAssertEqual(9.0e-10, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownKiloBytesPerSecondToTeraBytesPerSecond_2() throws {
@@ -890,7 +2564,22 @@ final class KiloBytesPerSecondTests: XCTestCase {
 
 	func testConvertKnownKiloBytesPerSecondToTeraBytesPerSecond_3() throws {
 		let result = DataTransferRate.KiloBytesPerSecond.toTeraBytesPerSecond(7.0)
-		XCTAssertEqual(7e-9, result, accuracy: 0.01)
+		XCTAssertEqual(7.0e-9, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBytesPerSecondToPetaBytesPerSecond_1() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toPetaBytesPerSecond(6.7e+12)
+		XCTAssertEqual(6.7, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBytesPerSecondToPetaBytesPerSecond_2() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toPetaBytesPerSecond(3.3e+12)
+		XCTAssertEqual(3.3, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBytesPerSecondToPetaBytesPerSecond_3() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toPetaBytesPerSecond(7.89e+12)
+		XCTAssertEqual(7.89, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownKiloBytesPerSecondToKibibitsPerSecond_1() throws {
@@ -899,7 +2588,7 @@ final class KiloBytesPerSecondTests: XCTestCase {
 	}
 
 	func testConvertKnownKiloBytesPerSecondToKibibitsPerSecond_2() throws {
-		let result = DataTransferRate.KiloBytesPerSecond.toKibibitsPerSecond(6e+3)
+		let result = DataTransferRate.KiloBytesPerSecond.toKibibitsPerSecond(6.0e+3)
 		XCTAssertEqual(46875.0, result, accuracy: 0.01)
 	}
 
@@ -921,6 +2610,126 @@ final class KiloBytesPerSecondTests: XCTestCase {
 	func testConvertKnownKiloBytesPerSecondToMebibitsPerSecond_3() throws {
 		let result = DataTransferRate.KiloBytesPerSecond.toMebibitsPerSecond(10022.0)
 		XCTAssertEqual(76.461792, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBytesPerSecondToGibibitsPerSecond_1() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toGibibitsPerSecond(987600.0)
+		XCTAssertEqual(7.358193397522, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBytesPerSecondToGibibitsPerSecond_2() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toGibibitsPerSecond(250000.0)
+		XCTAssertEqual(1.862645149231, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBytesPerSecondToGibibitsPerSecond_3() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toGibibitsPerSecond(810000.0)
+		XCTAssertEqual(6.034970283508, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBytesPerSecondToTebibitsPerSecond_1() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toTebibitsPerSecond(9.876e+8)
+		XCTAssertEqual(7.185735739768, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBytesPerSecondToTebibitsPerSecond_2() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toTebibitsPerSecond(1.7e+8)
+		XCTAssertEqual(1.236912794411, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBytesPerSecondToTebibitsPerSecond_3() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toTebibitsPerSecond(3.3e+8)
+		XCTAssertEqual(2.401066012681, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBytesPerSecondToPebibitsPerSecond_1() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toPebibitsPerSecond(3.33e+11)
+		XCTAssertEqual(2.366107310081, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBytesPerSecondToPebibitsPerSecond_2() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toPebibitsPerSecond(9.876e+11)
+		XCTAssertEqual(7.017320058367, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBytesPerSecondToPebibitsPerSecond_3() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toPebibitsPerSecond(7.89e+11)
+		XCTAssertEqual(5.606182185147, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBytesPerSecondToKibibytesPerSecond_1() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toKibibytesPerSecond(7.89)
+		XCTAssertEqual(7.705078125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBytesPerSecondToKibibytesPerSecond_2() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toKibibytesPerSecond(17.0)
+		XCTAssertEqual(16.6015625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBytesPerSecondToKibibytesPerSecond_3() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toKibibytesPerSecond(98.76)
+		XCTAssertEqual(96.4453125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBytesPerSecondToMebibytesPerSecond_1() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toMebibytesPerSecond(9876.0)
+		XCTAssertEqual(9.418487548828, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBytesPerSecondToMebibytesPerSecond_2() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toMebibytesPerSecond(7000.0)
+		XCTAssertEqual(6.675720214844, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBytesPerSecondToMebibytesPerSecond_3() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toMebibytesPerSecond(9090.0)
+		XCTAssertEqual(8.668899536133, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBytesPerSecondToGibibytesPerSecond_1() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toGibibytesPerSecond(8.125e+6)
+		XCTAssertEqual(7.566995918751, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBytesPerSecondToGibibytesPerSecond_2() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toGibibytesPerSecond(5.555e+6)
+		XCTAssertEqual(5.173496901989, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBytesPerSecondToGibibytesPerSecond_3() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toGibibytesPerSecond(8.1e+6)
+		XCTAssertEqual(7.543712854385, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBytesPerSecondToTebibytesPerSecond_1() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toTebibytesPerSecond(9.876e+9)
+		XCTAssertEqual(8.982169674709, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBytesPerSecondToTebibytesPerSecond_2() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toTebibytesPerSecond(2.5e+9)
+		XCTAssertEqual(2.273736754432, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBytesPerSecondToTebibytesPerSecond_3() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toTebibytesPerSecond(1.2e+9)
+		XCTAssertEqual(1.091393642128, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBytesPerSecondToPebibytesPerSecond_1() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toPebibytesPerSecond(5.555e+12)
+		XCTAssertEqual(4.933831121434, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBytesPerSecondToPebibytesPerSecond_2() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toPebibytesPerSecond(1.7e+12)
+		XCTAssertEqual(1.50990331349, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKiloBytesPerSecondToPebibytesPerSecond_3() throws {
+		let result = DataTransferRate.KiloBytesPerSecond.toPebibytesPerSecond(1.1e+13)
+		XCTAssertEqual(9.769962616701, result, accuracy: 0.01)
 	}
 
 }
@@ -1001,6 +2810,21 @@ final class MebibitsPerSecondTests: XCTestCase {
 		XCTAssertEqual(1.049519718, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownMebibitsPerSecondToPetaBitsPerSecond_1() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toPetaBitsPerSecond(1.2e+9)
+		XCTAssertEqual(1.2582912, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsPerSecondToPetaBitsPerSecond_2() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toPetaBitsPerSecond(3.66e+9)
+		XCTAssertEqual(3.83778816, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsPerSecondToPetaBitsPerSecond_3() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toPetaBitsPerSecond(1.5e+9)
+		XCTAssertEqual(1.572864, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownMebibitsPerSecondToKiloBytesPerSecond_1() throws {
 		let result = DataTransferRate.MebibitsPerSecond.toKiloBytesPerSecond(4.0)
 		XCTAssertEqual(524.288, result, accuracy: 0.01)
@@ -1061,6 +2885,21 @@ final class MebibitsPerSecondTests: XCTestCase {
 		XCTAssertEqual(681574.4, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownMebibitsPerSecondToPetaBytesPerSecond_1() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toPetaBytesPerSecond(2.5e+10)
+		XCTAssertEqual(3.2768, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsPerSecondToPetaBytesPerSecond_2() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toPetaBytesPerSecond(9.09e+9)
+		XCTAssertEqual(1.19144448, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsPerSecondToPetaBytesPerSecond_3() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toPetaBytesPerSecond(9.876e+9)
+		XCTAssertEqual(1.294467072, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownMebibitsPerSecondToKibibitsPerSecond_1() throws {
 		let result = DataTransferRate.MebibitsPerSecond.toKibibitsPerSecond(5.0)
 		XCTAssertEqual(5120.0, result, accuracy: 0.01)
@@ -1074,6 +2913,429 @@ final class MebibitsPerSecondTests: XCTestCase {
 	func testConvertKnownMebibitsPerSecondToKibibitsPerSecond_3() throws {
 		let result = DataTransferRate.MebibitsPerSecond.toKibibitsPerSecond(505.0)
 		XCTAssertEqual(517120.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsPerSecondToGibibitsPerSecond_1() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toGibibitsPerSecond(3300.0)
+		XCTAssertEqual(3.22265625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsPerSecondToGibibitsPerSecond_2() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toGibibitsPerSecond(7000.0)
+		XCTAssertEqual(6.8359375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsPerSecondToGibibitsPerSecond_3() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toGibibitsPerSecond(1200.0)
+		XCTAssertEqual(1.171875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsPerSecondToTebibitsPerSecond_1() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toTebibitsPerSecond(1.2e+6)
+		XCTAssertEqual(1.144409179688, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsPerSecondToTebibitsPerSecond_2() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toTebibitsPerSecond(2.5e+6)
+		XCTAssertEqual(2.384185791016, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsPerSecondToTebibitsPerSecond_3() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toTebibitsPerSecond(1.999e+6)
+		XCTAssertEqual(1.906394958496, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsPerSecondToPebibitsPerSecond_1() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toPebibitsPerSecond(2.5e+9)
+		XCTAssertEqual(2.328306436539, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsPerSecondToPebibitsPerSecond_2() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toPebibitsPerSecond(9.09e+9)
+		XCTAssertEqual(8.465722203255, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsPerSecondToPebibitsPerSecond_3() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toPebibitsPerSecond(1.7e+9)
+		XCTAssertEqual(1.583248376846, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsPerSecondToKibibytesPerSecond_1() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toKibibytesPerSecond(3.3)
+		XCTAssertEqual(422.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsPerSecondToKibibytesPerSecond_2() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toKibibytesPerSecond(333.0)
+		XCTAssertEqual(42624.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsPerSecondToKibibytesPerSecond_3() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toKibibytesPerSecond(55.55)
+		XCTAssertEqual(7110.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsPerSecondToMebibytesPerSecond_1() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toMebibytesPerSecond(90.9)
+		XCTAssertEqual(11.3625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsPerSecondToMebibytesPerSecond_2() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toMebibytesPerSecond(123.4)
+		XCTAssertEqual(15.425, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsPerSecondToMebibytesPerSecond_3() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toMebibytesPerSecond(42.195)
+		XCTAssertEqual(5.274375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsPerSecondToGibibytesPerSecond_1() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toGibibytesPerSecond(25000.0)
+		XCTAssertEqual(3.0517578125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsPerSecondToGibibytesPerSecond_2() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toGibibytesPerSecond(42195.0)
+		XCTAssertEqual(5.150756835938, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsPerSecondToGibibytesPerSecond_3() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toGibibytesPerSecond(78900.0)
+		XCTAssertEqual(9.63134765625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsPerSecondToTebibytesPerSecond_1() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toTebibytesPerSecond(42195000.0)
+		XCTAssertEqual(5.030035972595, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsPerSecondToTebibytesPerSecond_2() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toTebibytesPerSecond(6.7e+7)
+		XCTAssertEqual(7.987022399902, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsPerSecondToTebibytesPerSecond_3() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toTebibytesPerSecond(5.08e+7)
+		XCTAssertEqual(6.05583190918, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsPerSecondToPebibytesPerSecond_1() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toPebibytesPerSecond(1.5e+10)
+		XCTAssertEqual(1.746229827404, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsPerSecondToPebibytesPerSecond_2() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toPebibytesPerSecond(2.5e+10)
+		XCTAssertEqual(2.910383045673, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibitsPerSecondToPebibytesPerSecond_3() throws {
+		let result = DataTransferRate.MebibitsPerSecond.toPebibytesPerSecond(4.5e+10)
+		XCTAssertEqual(5.238689482212, result, accuracy: 0.01)
+	}
+
+}
+
+final class MebibytesPerSecondTests: XCTestCase {
+	func testConvertKnownMebibytesPerSecondToBitsPerSecond_1() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toBitsPerSecond(0.081)
+		XCTAssertEqual(679477.248, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToBitsPerSecond_2() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toBitsPerSecond(0.0713)
+		XCTAssertEqual(598107.7504, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToBitsPerSecond_3() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toBitsPerSecond(0.025)
+		XCTAssertEqual(209715.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToKiloBitsPerSecond_1() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toKiloBitsPerSecond(12.34)
+		XCTAssertEqual(103515.42272, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToKiloBitsPerSecond_2() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toKiloBitsPerSecond(55.55)
+		XCTAssertEqual(465987.1744, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToKiloBitsPerSecond_3() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toKiloBitsPerSecond(8.1)
+		XCTAssertEqual(67947.7248, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToMegaBitsPerSecond_1() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toMegaBitsPerSecond(25.0)
+		XCTAssertEqual(209.7152, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToMegaBitsPerSecond_2() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toMegaBitsPerSecond(5.08)
+		XCTAssertEqual(42.61412864, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToMegaBitsPerSecond_3() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toMegaBitsPerSecond(36.6)
+		XCTAssertEqual(307.0230528, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToGigaBitsPerSecond_1() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toGigaBitsPerSecond(333.0)
+		XCTAssertEqual(2.793406464, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToGigaBitsPerSecond_2() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toGigaBitsPerSecond(987.6)
+		XCTAssertEqual(8.2845892608, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToGigaBitsPerSecond_3() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toGigaBitsPerSecond(150.0)
+		XCTAssertEqual(1.2582912, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToTeraBitsPerSecond_1() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toTeraBitsPerSecond(713000.0)
+		XCTAssertEqual(5.981077504, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToTeraBitsPerSecond_2() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toTeraBitsPerSecond(199900.0)
+		XCTAssertEqual(1.6768827392, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToTeraBitsPerSecond_3() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toTeraBitsPerSecond(450000.0)
+		XCTAssertEqual(3.7748736, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToPetaBitsPerSecond_1() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toPetaBitsPerSecond(8.125e+8)
+		XCTAssertEqual(6.815744, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToPetaBitsPerSecond_2() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toPetaBitsPerSecond(9.876e+8)
+		XCTAssertEqual(8.2845892608, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToPetaBitsPerSecond_3() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toPetaBitsPerSecond(7.13e+8)
+		XCTAssertEqual(5.981077504, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToKiloBytesPerSecond_1() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toKiloBytesPerSecond(98.76)
+		XCTAssertEqual(103557.36576, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToKiloBytesPerSecond_2() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toKiloBytesPerSecond(3.3)
+		XCTAssertEqual(3460.3008, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToKiloBytesPerSecond_3() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toKiloBytesPerSecond(42.195)
+		XCTAssertEqual(44244.66432, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToMegaBytesPerSecond_1() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toMegaBytesPerSecond(90.9)
+		XCTAssertEqual(95.3155584, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToMegaBytesPerSecond_2() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toMegaBytesPerSecond(36.6)
+		XCTAssertEqual(38.3778816, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToMegaBytesPerSecond_3() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toMegaBytesPerSecond(3.3)
+		XCTAssertEqual(3.4603008, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToGigaBytesPerSecond_1() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toGigaBytesPerSecond(3660.0)
+		XCTAssertEqual(3.83778816, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToGigaBytesPerSecond_2() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toGigaBytesPerSecond(3330.0)
+		XCTAssertEqual(3.49175808, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToGigaBytesPerSecond_3() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toGigaBytesPerSecond(1999.0)
+		XCTAssertEqual(2.096103424, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToTeraBytesPerSecond_1() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toTeraBytesPerSecond(6.4e+6)
+		XCTAssertEqual(6.7108864, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToTeraBytesPerSecond_2() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toTeraBytesPerSecond(7.0e+6)
+		XCTAssertEqual(7.340032, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToTeraBytesPerSecond_3() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toTeraBytesPerSecond(2.5e+6)
+		XCTAssertEqual(2.62144, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToPetaBytesPerSecond_1() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toPetaBytesPerSecond(1.999e+9)
+		XCTAssertEqual(2.096103424, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToPetaBytesPerSecond_2() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toPetaBytesPerSecond(4219500000.0)
+		XCTAssertEqual(4.424466432, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToPetaBytesPerSecond_3() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toPetaBytesPerSecond(2.5e+9)
+		XCTAssertEqual(2.62144, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToKibibitsPerSecond_1() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toKibibitsPerSecond(7.89)
+		XCTAssertEqual(64634.88, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToKibibitsPerSecond_2() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toKibibitsPerSecond(15.0)
+		XCTAssertEqual(122880.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToKibibitsPerSecond_3() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toKibibitsPerSecond(4.5)
+		XCTAssertEqual(36864.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToMebibitsPerSecond_1() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toMebibitsPerSecond(123.4)
+		XCTAssertEqual(987.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToMebibitsPerSecond_2() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toMebibitsPerSecond(17.0)
+		XCTAssertEqual(136.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToMebibitsPerSecond_3() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toMebibitsPerSecond(42.195)
+		XCTAssertEqual(337.56, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToGibibitsPerSecond_1() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toGibibitsPerSecond(810.0)
+		XCTAssertEqual(6.328125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToGibibitsPerSecond_2() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toGibibitsPerSecond(330.0)
+		XCTAssertEqual(2.578125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToGibibitsPerSecond_3() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toGibibitsPerSecond(789.0)
+		XCTAssertEqual(6.1640625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToTebibitsPerSecond_1() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toTebibitsPerSecond(508000.0)
+		XCTAssertEqual(3.875732421875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToTebibitsPerSecond_2() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toTebibitsPerSecond(789000.0)
+		XCTAssertEqual(6.019592285156, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToTebibitsPerSecond_3() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toTebibitsPerSecond(1.234e+6)
+		XCTAssertEqual(9.414672851563, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToPebibitsPerSecond_1() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toPebibitsPerSecond(1.2e+9)
+		XCTAssertEqual(8.940696716309, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToPebibitsPerSecond_2() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toPebibitsPerSecond(2.5e+8)
+		XCTAssertEqual(1.862645149231, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToPebibitsPerSecond_3() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toPebibitsPerSecond(4.5e+8)
+		XCTAssertEqual(3.352761268616, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToKibibytesPerSecond_1() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toKibibytesPerSecond(5.08)
+		XCTAssertEqual(5201.92, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToKibibytesPerSecond_2() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toKibibytesPerSecond(98.76)
+		XCTAssertEqual(101130.24, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToKibibytesPerSecond_3() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toKibibytesPerSecond(6.7)
+		XCTAssertEqual(6860.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToGibibytesPerSecond_1() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toGibibytesPerSecond(1700.0)
+		XCTAssertEqual(1.66015625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToGibibytesPerSecond_2() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toGibibytesPerSecond(4500.0)
+		XCTAssertEqual(4.39453125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToGibibytesPerSecond_3() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toGibibytesPerSecond(4219.5)
+		XCTAssertEqual(4.12060546875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToTebibytesPerSecond_1() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toTebibytesPerSecond(1.999e+6)
+		XCTAssertEqual(1.906394958496, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToTebibytesPerSecond_2() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toTebibytesPerSecond(7.13e+6)
+		XCTAssertEqual(6.799697875977, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToTebibytesPerSecond_3() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toTebibytesPerSecond(6.7e+6)
+		XCTAssertEqual(6.389617919922, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToPebibytesPerSecond_1() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toPebibytesPerSecond(1.234e+9)
+		XCTAssertEqual(1.149252057076, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToPebibytesPerSecond_2() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toPebibytesPerSecond(7.0e+9)
+		XCTAssertEqual(6.519258022308, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMebibytesPerSecondToPebibytesPerSecond_3() throws {
+		let result = DataTransferRate.MebibytesPerSecond.toPebibytesPerSecond(6.7e+9)
+		XCTAssertEqual(6.239861249924, result, accuracy: 0.01)
 	}
 
 }
@@ -1139,6 +3401,21 @@ final class MegaBitsPerSecondTests: XCTestCase {
 		XCTAssertEqual(0.080009, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownMegaBitsPerSecondToPetaBitsPerSecond_1() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toPetaBitsPerSecond(1.999e+9)
+		XCTAssertEqual(1.999, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBitsPerSecondToPetaBitsPerSecond_2() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toPetaBitsPerSecond(3.66e+9)
+		XCTAssertEqual(3.66, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBitsPerSecondToPetaBitsPerSecond_3() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toPetaBitsPerSecond(8.125e+9)
+		XCTAssertEqual(8.125, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownMegaBitsPerSecondToKiloBytesPerSecond_1() throws {
 		let result = DataTransferRate.MegaBitsPerSecond.toKiloBytesPerSecond(9.0)
 		XCTAssertEqual(1125.0, result, accuracy: 0.01)
@@ -1199,19 +3476,34 @@ final class MegaBitsPerSecondTests: XCTestCase {
 		XCTAssertEqual(1.126109625, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownMegaBitsPerSecondToKibibitsPerSecond_1() throws {
-		let result = DataTransferRate.MegaBitsPerSecond.toKibibitsPerSecond(12.0)
-		XCTAssertEqual(11718.756, result, accuracy: 0.01)
+	func testConvertKnownMegaBitsPerSecondToPetaBytesPerSecond_1() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toPetaBytesPerSecond(7.0e+10)
+		XCTAssertEqual(8.75, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownMegaBitsPerSecondToKibibitsPerSecond_2() throws {
+	func testConvertKnownMegaBitsPerSecondToPetaBytesPerSecond_2() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toPetaBytesPerSecond(1.1e+10)
+		XCTAssertEqual(1.375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBitsPerSecondToPetaBytesPerSecond_3() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toPetaBytesPerSecond(9.09e+9)
+		XCTAssertEqual(1.13625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBitsPerSecondToKibibitsPerSecond_1() throws {
 		let result = DataTransferRate.MegaBitsPerSecond.toKibibitsPerSecond(0.9)
 		XCTAssertEqual(878.906, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownMegaBitsPerSecondToKibibitsPerSecond_3() throws {
+	func testConvertKnownMegaBitsPerSecondToKibibitsPerSecond_2() throws {
 		let result = DataTransferRate.MegaBitsPerSecond.toKibibitsPerSecond(1.23)
 		XCTAssertEqual(1201.172, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBitsPerSecondToKibibitsPerSecond_3() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toKibibitsPerSecond(25.0)
+		XCTAssertEqual(24414.0625, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownMegaBitsPerSecondToMebibitsPerSecond_1() throws {
@@ -1229,6 +3521,126 @@ final class MegaBitsPerSecondTests: XCTestCase {
 		XCTAssertEqual(858.307, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownMegaBitsPerSecondToGibibitsPerSecond_1() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toGibibitsPerSecond(7000.0)
+		XCTAssertEqual(6.519258022308, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBitsPerSecondToGibibitsPerSecond_2() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toGibibitsPerSecond(1999.0)
+		XCTAssertEqual(1.861713826656, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBitsPerSecondToGibibitsPerSecond_3() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toGibibitsPerSecond(2500.0)
+		XCTAssertEqual(2.328306436539, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBitsPerSecondToTebibitsPerSecond_1() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toTebibitsPerSecond(3.3e+6)
+		XCTAssertEqual(3.001332515851, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBitsPerSecondToTebibitsPerSecond_2() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toTebibitsPerSecond(9.876e+6)
+		XCTAssertEqual(8.982169674709, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBitsPerSecondToTebibitsPerSecond_3() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toTebibitsPerSecond(2.5e+6)
+		XCTAssertEqual(2.273736754432, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBitsPerSecondToPebibitsPerSecond_1() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toPebibitsPerSecond(2.5e+9)
+		XCTAssertEqual(2.22044604925, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBitsPerSecondToPebibitsPerSecond_2() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toPebibitsPerSecond(5.555e+9)
+		XCTAssertEqual(4.933831121434, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBitsPerSecondToPebibitsPerSecond_3() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toPebibitsPerSecond(1.7e+9)
+		XCTAssertEqual(1.50990331349, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBitsPerSecondToKibibytesPerSecond_1() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toKibibytesPerSecond(812.5)
+		XCTAssertEqual(99182.12890625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBitsPerSecondToKibibytesPerSecond_2() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toKibibytesPerSecond(5.08)
+		XCTAssertEqual(620.1171875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBitsPerSecondToKibibytesPerSecond_3() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toKibibytesPerSecond(7.89)
+		XCTAssertEqual(963.134765625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBitsPerSecondToMebibytesPerSecond_1() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toMebibytesPerSecond(64.0)
+		XCTAssertEqual(7.62939453125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBitsPerSecondToMebibytesPerSecond_2() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toMebibytesPerSecond(42.195)
+		XCTAssertEqual(5.030035972595, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBitsPerSecondToMebibytesPerSecond_3() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toMebibytesPerSecond(25.0)
+		XCTAssertEqual(2.98023223877, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBitsPerSecondToGibibytesPerSecond_1() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toGibibytesPerSecond(67000.0)
+		XCTAssertEqual(7.799826562405, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBitsPerSecondToGibibytesPerSecond_2() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toGibibytesPerSecond(9090.0)
+		XCTAssertEqual(1.058215275407, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBitsPerSecondToGibibytesPerSecond_3() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toGibibytesPerSecond(81250.0)
+		XCTAssertEqual(9.458744898438, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBitsPerSecondToTebibytesPerSecond_1() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toTebibytesPerSecond(6.7e+7)
+		XCTAssertEqual(7.617018127348, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBitsPerSecondToTebibytesPerSecond_2() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toTebibytesPerSecond(9.09e+6)
+		XCTAssertEqual(1.033413354889, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBitsPerSecondToTebibytesPerSecond_3() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toTebibytesPerSecond(3.66e+7)
+		XCTAssertEqual(4.160938260611, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBitsPerSecondToPebibytesPerSecond_1() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toPebibytesPerSecond(1.1e+10)
+		XCTAssertEqual(1.221245327088, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBitsPerSecondToPebibytesPerSecond_2() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toPebibytesPerSecond(4.5e+10)
+		XCTAssertEqual(4.996003610813, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBitsPerSecondToPebibytesPerSecond_3() throws {
+		let result = DataTransferRate.MegaBitsPerSecond.toPebibytesPerSecond(2.5e+10)
+		XCTAssertEqual(2.775557561563, result, accuracy: 0.01)
+	}
+
 }
 
 final class MegaBytesPerSecondTests: XCTestCase {
@@ -1243,7 +3655,7 @@ final class MegaBytesPerSecondTests: XCTestCase {
 	}
 
 	func testConvertKnownMegaBytesPerSecondToBitsPerSecond_3() throws {
-		let result = DataTransferRate.MegaBytesPerSecond.toBitsPerSecond(3e-5)
+		let result = DataTransferRate.MegaBytesPerSecond.toBitsPerSecond(3.0e-5)
 		XCTAssertEqual(240.0, result, accuracy: 0.01)
 	}
 
@@ -1303,8 +3715,23 @@ final class MegaBytesPerSecondTests: XCTestCase {
 	}
 
 	func testConvertKnownMegaBytesPerSecondToTeraBitsPerSecond_3() throws {
-		let result = DataTransferRate.MegaBytesPerSecond.toTeraBitsPerSecond(9e12)
+		let result = DataTransferRate.MegaBytesPerSecond.toTeraBitsPerSecond(9.0e12)
 		XCTAssertEqual(72000000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToPetaBitsPerSecond_1() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toPetaBitsPerSecond(6.7e+8)
+		XCTAssertEqual(5.36, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToPetaBitsPerSecond_2() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toPetaBitsPerSecond(1.1e+9)
+		XCTAssertEqual(8.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToPetaBitsPerSecond_3() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toPetaBitsPerSecond(3.3e+8)
+		XCTAssertEqual(2.64, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownMegaBytesPerSecondToKiloBytesPerSecond_1() throws {
@@ -1333,7 +3760,7 @@ final class MegaBytesPerSecondTests: XCTestCase {
 	}
 
 	func testConvertKnownMegaBytesPerSecondToGigaBytesPerSecond_3() throws {
-		let result = DataTransferRate.MegaBytesPerSecond.toGigaBytesPerSecond(8e6)
+		let result = DataTransferRate.MegaBytesPerSecond.toGigaBytesPerSecond(8.0e6)
 		XCTAssertEqual(8000.0, result, accuracy: 0.01)
 	}
 
@@ -1350,6 +3777,21 @@ final class MegaBytesPerSecondTests: XCTestCase {
 	func testConvertKnownMegaBytesPerSecondToTeraBytesPerSecond_3() throws {
 		let result = DataTransferRate.MegaBytesPerSecond.toTeraBytesPerSecond(900800.0)
 		XCTAssertEqual(0.9008, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToPetaBytesPerSecond_1() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toPetaBytesPerSecond(3.3e+9)
+		XCTAssertEqual(3.3, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToPetaBytesPerSecond_2() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toPetaBytesPerSecond(7.0e+9)
+		XCTAssertEqual(7.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToPetaBytesPerSecond_3() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toPetaBytesPerSecond(1.1e+9)
+		XCTAssertEqual(1.1, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownMegaBytesPerSecondToKibibitsPerSecond_1() throws {
@@ -1380,6 +3822,1944 @@ final class MegaBytesPerSecondTests: XCTestCase {
 	func testConvertKnownMegaBytesPerSecondToMebibitsPerSecond_3() throws {
 		let result = DataTransferRate.MegaBytesPerSecond.toMebibitsPerSecond(80.1)
 		XCTAssertEqual(611.1145, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToGibibitsPerSecond_1() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toGibibitsPerSecond(508.0)
+		XCTAssertEqual(3.784894943237, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToGibibitsPerSecond_2() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toGibibitsPerSecond(150.0)
+		XCTAssertEqual(1.117587089539, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToGibibitsPerSecond_3() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toGibibitsPerSecond(713.0)
+		XCTAssertEqual(5.312263965607, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToTebibitsPerSecond_1() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toTebibitsPerSecond(508000.0)
+		XCTAssertEqual(3.696186468005, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToTebibitsPerSecond_2() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toTebibitsPerSecond(1.1e+6)
+		XCTAssertEqual(8.003553375602, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToTebibitsPerSecond_3() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toTebibitsPerSecond(713000.0)
+		XCTAssertEqual(5.187757778913, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToPebibitsPerSecond_1() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toPebibitsPerSecond(4.5e+8)
+		XCTAssertEqual(3.19744231092, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToPebibitsPerSecond_2() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toPebibitsPerSecond(6.4e+8)
+		XCTAssertEqual(4.547473508865, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToPebibitsPerSecond_3() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toPebibitsPerSecond(2.5e+8)
+		XCTAssertEqual(1.7763568394, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToKibibytesPerSecond_1() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toKibibytesPerSecond(5.08)
+		XCTAssertEqual(4960.9375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToKibibytesPerSecond_2() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toKibibytesPerSecond(150.0)
+		XCTAssertEqual(146484.375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToKibibytesPerSecond_3() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toKibibytesPerSecond(36.6)
+		XCTAssertEqual(35742.1875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToMebibytesPerSecond_1() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toMebibytesPerSecond(1.1)
+		XCTAssertEqual(1.049041748047, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToMebibytesPerSecond_2() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toMebibytesPerSecond(7.0)
+		XCTAssertEqual(6.675720214844, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToMebibytesPerSecond_3() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toMebibytesPerSecond(98.76)
+		XCTAssertEqual(94.18487548828, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToGibibytesPerSecond_1() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toGibibytesPerSecond(1999.0)
+		XCTAssertEqual(1.861713826656, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToGibibytesPerSecond_2() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toGibibytesPerSecond(3330.0)
+		XCTAssertEqual(3.10130417347, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToGibibytesPerSecond_3() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toGibibytesPerSecond(3300.0)
+		XCTAssertEqual(3.073364496231, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToTebibytesPerSecond_1() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toTebibytesPerSecond(7.13e+6)
+		XCTAssertEqual(6.484697223641, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToTebibytesPerSecond_2() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toTebibytesPerSecond(5.555e+6)
+		XCTAssertEqual(5.052243068349, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToTebibytesPerSecond_3() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toTebibytesPerSecond(5.08e+6)
+		XCTAssertEqual(4.620233085006, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToPebibytesPerSecond_1() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toPebibytesPerSecond(1.2e+9)
+		XCTAssertEqual(1.06581410364, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToPebibytesPerSecond_2() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toPebibytesPerSecond(1.999e+9)
+		XCTAssertEqual(1.775468660981, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMegaBytesPerSecondToPebibytesPerSecond_3() throws {
+		let result = DataTransferRate.MegaBytesPerSecond.toPebibytesPerSecond(8.1e+9)
+		XCTAssertEqual(7.194245199571, result, accuracy: 0.01)
+	}
+
+}
+
+final class PebibitsPerSecondTests: XCTestCase {
+	func testConvertKnownPebibitsPerSecondToBitsPerSecond_1() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toBitsPerSecond(8.125e-10)
+		XCTAssertEqual(914793.6743096, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToBitsPerSecond_2() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toBitsPerSecond(2.5e-10)
+		XCTAssertEqual(281474.9767107, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToBitsPerSecond_3() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toBitsPerSecond(1.1e-10)
+		XCTAssertEqual(123848.9897527, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToKiloBitsPerSecond_1() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toKiloBitsPerSecond(8.1e-7)
+		XCTAssertEqual(911978.9245425, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToKiloBitsPerSecond_2() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toKiloBitsPerSecond(1.1e-7)
+		XCTAssertEqual(123848.9897527, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToKiloBitsPerSecond_3() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toKiloBitsPerSecond(7.0e-7)
+		XCTAssertEqual(788129.9347898, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToMegaBitsPerSecond_1() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toMegaBitsPerSecond(0.00042195)
+		XCTAssertEqual(475073.4656922, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToMegaBitsPerSecond_2() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toMegaBitsPerSecond(0.000366)
+		XCTAssertEqual(412079.3659044, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToMegaBitsPerSecond_3() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toMegaBitsPerSecond(0.00025)
+		XCTAssertEqual(281474.9767107, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToGigaBitsPerSecond_1() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toGigaBitsPerSecond(0.25)
+		XCTAssertEqual(281474.9767107, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToGigaBitsPerSecond_2() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toGigaBitsPerSecond(0.42195)
+		XCTAssertEqual(475073.4656922, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToGigaBitsPerSecond_3() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toGigaBitsPerSecond(0.5555)
+		XCTAssertEqual(625437.3982511, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToTeraBitsPerSecond_1() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toTeraBitsPerSecond(333.0)
+		XCTAssertEqual(374924.6689786, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToTeraBitsPerSecond_2() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toTeraBitsPerSecond(64.0)
+		XCTAssertEqual(72057.59403793, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToTeraBitsPerSecond_3() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toTeraBitsPerSecond(812.5)
+		XCTAssertEqual(914793.6743096, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToPetaBitsPerSecond_1() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toPetaBitsPerSecond(3.3)
+		XCTAssertEqual(3.715469692581, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToPetaBitsPerSecond_2() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toPetaBitsPerSecond(6.7)
+		XCTAssertEqual(7.543529375846, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToPetaBitsPerSecond_3() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toPetaBitsPerSecond(36.6)
+		XCTAssertEqual(41.20793659044, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToKiloBytesPerSecond_1() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toKiloBytesPerSecond(0.0000064)
+		XCTAssertEqual(900719.9254741, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToKiloBytesPerSecond_2() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toKiloBytesPerSecond(0.0000017)
+		XCTAssertEqual(239253.7302041, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToKiloBytesPerSecond_3() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toKiloBytesPerSecond(8.125e-7)
+		XCTAssertEqual(114349.2092887, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToMegaBytesPerSecond_1() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toMegaBytesPerSecond(0.00366)
+		XCTAssertEqual(515099.2073805, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToMegaBytesPerSecond_2() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toMegaBytesPerSecond(0.001234)
+		XCTAssertEqual(173670.0606305, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToMegaBytesPerSecond_3() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toMegaBytesPerSecond(0.007)
+		XCTAssertEqual(985162.4184873, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToGigaBytesPerSecond_1() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toGigaBytesPerSecond(0.9876)
+		XCTAssertEqual(138992.3434997, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToGigaBytesPerSecond_2() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toGigaBytesPerSecond(6.4)
+		XCTAssertEqual(900719.9254741, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToGigaBytesPerSecond_3() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toGigaBytesPerSecond(4.5)
+		XCTAssertEqual(633318.697599, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToTeraBytesPerSecond_1() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toTeraBytesPerSecond(3.3)
+		XCTAssertEqual(464.4337115726, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToTeraBytesPerSecond_2() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toTeraBytesPerSecond(333.0)
+		XCTAssertEqual(46865.58362232, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToTeraBytesPerSecond_3() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toTeraBytesPerSecond(812.5)
+		XCTAssertEqual(114349.2092887, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToPetaBytesPerSecond_1() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toPetaBytesPerSecond(333.0)
+		XCTAssertEqual(46.86558362232, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToPetaBytesPerSecond_2() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toPetaBytesPerSecond(17.0)
+		XCTAssertEqual(2.392537302041, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToPetaBytesPerSecond_3() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toPetaBytesPerSecond(11.0)
+		XCTAssertEqual(1.548112371909, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToKibibitsPerSecond_1() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toKibibitsPerSecond(8.1e-7)
+		XCTAssertEqual(890604.4184986, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToKibibitsPerSecond_2() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toKibibitsPerSecond(7.0e-7)
+		XCTAssertEqual(769658.1394432, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToKibibitsPerSecond_3() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toKibibitsPerSecond(3.66e-7)
+		XCTAssertEqual(402421.255766, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToMebibitsPerSecond_1() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toMebibitsPerSecond(0.00012)
+		XCTAssertEqual(128849.01888, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToMebibitsPerSecond_2() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toMebibitsPerSecond(0.00009876)
+		XCTAssertEqual(106042.7425382, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToMebibitsPerSecond_3() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toMebibitsPerSecond(0.000333)
+		XCTAssertEqual(357556.027392, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToGibibitsPerSecond_1() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toGibibitsPerSecond(0.366)
+		XCTAssertEqual(383778.816, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToGibibitsPerSecond_2() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toGibibitsPerSecond(0.508)
+		XCTAssertEqual(532676.608, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToGibibitsPerSecond_3() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toGibibitsPerSecond(0.64)
+		XCTAssertEqual(671088.64, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToTebibitsPerSecond_1() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toTebibitsPerSecond(6.7)
+		XCTAssertEqual(6860.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToTebibitsPerSecond_2() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toTebibitsPerSecond(8.1)
+		XCTAssertEqual(8294.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToTebibitsPerSecond_3() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toTebibitsPerSecond(98.76)
+		XCTAssertEqual(101130.24, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToKibibytesPerSecond_1() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toKibibytesPerSecond(0.0000015)
+		XCTAssertEqual(206158.430208, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToKibibytesPerSecond_2() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toKibibytesPerSecond(0.000005555)
+		XCTAssertEqual(763473.386537, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToKibibytesPerSecond_3() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toKibibytesPerSecond(0.00000508)
+		XCTAssertEqual(698189.8836378, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToMebibytesPerSecond_1() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toMebibytesPerSecond(0.0045)
+		XCTAssertEqual(603979.776, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToMebibytesPerSecond_2() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toMebibytesPerSecond(0.0067)
+		XCTAssertEqual(899258.7776, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToMebibytesPerSecond_3() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toMebibytesPerSecond(0.0015)
+		XCTAssertEqual(201326.592, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToGibibytesPerSecond_1() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toGibibytesPerSecond(3.66)
+		XCTAssertEqual(479723.52, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToGibibytesPerSecond_2() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toGibibytesPerSecond(2.5)
+		XCTAssertEqual(327680.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToGibibytesPerSecond_3() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toGibibytesPerSecond(6.4)
+		XCTAssertEqual(838860.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToTebibytesPerSecond_1() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toTebibytesPerSecond(25.0)
+		XCTAssertEqual(3200.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToTebibytesPerSecond_2() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toTebibytesPerSecond(1.1)
+		XCTAssertEqual(140.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToTebibytesPerSecond_3() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toTebibytesPerSecond(42.195)
+		XCTAssertEqual(5400.96, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToPebibytesPerSecond_1() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toPebibytesPerSecond(42.195)
+		XCTAssertEqual(5.274375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToPebibytesPerSecond_2() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toPebibytesPerSecond(67.0)
+		XCTAssertEqual(8.375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibitsPerSecondToPebibytesPerSecond_3() throws {
+		let result = DataTransferRate.PebibitsPerSecond.toPebibytesPerSecond(812.5)
+		XCTAssertEqual(101.5625, result, accuracy: 0.01)
+	}
+
+}
+
+final class PebibytesPerSecondTests: XCTestCase {
+	func testConvertKnownPebibytesPerSecondToBitsPerSecond_1() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toBitsPerSecond(1.5e-11)
+		XCTAssertEqual(135107.9888211, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToBitsPerSecond_2() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toBitsPerSecond(1.1e-10)
+		XCTAssertEqual(990791.9180215, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToBitsPerSecond_3() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toBitsPerSecond(1.999e-11)
+		XCTAssertEqual(180053.9131023, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToKiloBitsPerSecond_1() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toKiloBitsPerSecond(6.7e-8)
+		XCTAssertEqual(603482.3500676, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToKiloBitsPerSecond_2() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toKiloBitsPerSecond(1.1e-7)
+		XCTAssertEqual(990791.9180215, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToKiloBitsPerSecond_3() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toKiloBitsPerSecond(5.555e-8)
+		XCTAssertEqual(500349.9186009, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToMegaBitsPerSecond_1() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toMegaBitsPerSecond(0.00001999)
+		XCTAssertEqual(180053.9131023, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToMegaBitsPerSecond_2() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toMegaBitsPerSecond(0.0000333)
+		XCTAssertEqual(299939.7351829, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToMegaBitsPerSecond_3() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toMegaBitsPerSecond(0.000067)
+		XCTAssertEqual(603482.3500676, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToGigaBitsPerSecond_1() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toGigaBitsPerSecond(0.015)
+		XCTAssertEqual(135107.9888211, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToGigaBitsPerSecond_2() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toGigaBitsPerSecond(0.025)
+		XCTAssertEqual(225179.9813685, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToGigaBitsPerSecond_3() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toGigaBitsPerSecond(0.08125)
+		XCTAssertEqual(731834.9394477, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToTeraBitsPerSecond_1() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toTeraBitsPerSecond(12.0)
+		XCTAssertEqual(108086.3910569, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToTeraBitsPerSecond_2() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toTeraBitsPerSecond(36.6)
+		XCTAssertEqual(329663.4927235, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToTeraBitsPerSecond_3() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toTeraBitsPerSecond(15.0)
+		XCTAssertEqual(135107.9888211, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToPetaBitsPerSecond_1() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toPetaBitsPerSecond(123.4)
+		XCTAssertEqual(1111.488388035, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToPetaBitsPerSecond_2() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toPetaBitsPerSecond(0.7)
+		XCTAssertEqual(6.305039478319, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToPetaBitsPerSecond_3() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toPetaBitsPerSecond(90.9)
+		XCTAssertEqual(818.754412256, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToKiloBytesPerSecond_1() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toKiloBytesPerSecond(4.2195e-7)
+		XCTAssertEqual(475073.4656922, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToKiloBytesPerSecond_2() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toKiloBytesPerSecond(8.1e-7)
+		XCTAssertEqual(911978.9245425, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToKiloBytesPerSecond_3() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toKiloBytesPerSecond(2.5e-7)
+		XCTAssertEqual(281474.9767107, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToMegaBytesPerSecond_1() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toMegaBytesPerSecond(0.00045)
+		XCTAssertEqual(506654.9580792, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToMegaBytesPerSecond_2() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toMegaBytesPerSecond(0.000789)
+		XCTAssertEqual(888335.0264988, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToMegaBytesPerSecond_3() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toMegaBytesPerSecond(0.00025)
+		XCTAssertEqual(281474.9767107, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToGigaBytesPerSecond_1() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toGigaBytesPerSecond(0.5555)
+		XCTAssertEqual(625437.3982511, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToGigaBytesPerSecond_2() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toGigaBytesPerSecond(0.12)
+		XCTAssertEqual(135107.9888211, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToGigaBytesPerSecond_3() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toGigaBytesPerSecond(0.81)
+		XCTAssertEqual(911978.9245425, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToTeraBytesPerSecond_1() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toTeraBytesPerSecond(25.0)
+		XCTAssertEqual(28147.49767107, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToTeraBytesPerSecond_2() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toTeraBytesPerSecond(2.5)
+		XCTAssertEqual(2814.749767107, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToTeraBytesPerSecond_3() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toTeraBytesPerSecond(150.0)
+		XCTAssertEqual(168884.9860264, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToPetaBytesPerSecond_1() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toPetaBytesPerSecond(7.0)
+		XCTAssertEqual(7.881299347898, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToPetaBytesPerSecond_2() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toPetaBytesPerSecond(5.08)
+		XCTAssertEqual(5.719571526761, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToPetaBytesPerSecond_3() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toPetaBytesPerSecond(7.89)
+		XCTAssertEqual(8.883350264988, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToKibibitsPerSecond_1() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toKibibitsPerSecond(8.1e-8)
+		XCTAssertEqual(712483.5347988, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToKibibitsPerSecond_2() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toKibibitsPerSecond(1.999e-8)
+		XCTAssertEqual(175833.8995139, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToKibibitsPerSecond_3() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toKibibitsPerSecond(1.7e-8)
+		XCTAssertEqual(149533.5813775, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToMebibitsPerSecond_1() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toMebibitsPerSecond(0.000025)
+		XCTAssertEqual(214748.3648, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToMebibitsPerSecond_2() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toMebibitsPerSecond(0.00011)
+		XCTAssertEqual(944892.80512, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToMebibitsPerSecond_3() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toMebibitsPerSecond(0.000081)
+		XCTAssertEqual(695784.701952, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToGibibitsPerSecond_1() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toGibibitsPerSecond(0.11)
+		XCTAssertEqual(922746.88, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToGibibitsPerSecond_2() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toGibibitsPerSecond(0.08125)
+		XCTAssertEqual(681574.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToGibibitsPerSecond_3() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toGibibitsPerSecond(0.07)
+		XCTAssertEqual(587202.56, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToTebibitsPerSecond_1() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toTebibitsPerSecond(3.3)
+		XCTAssertEqual(27033.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToTebibitsPerSecond_2() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toTebibitsPerSecond(2.5)
+		XCTAssertEqual(20480.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToTebibitsPerSecond_3() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toTebibitsPerSecond(25.0)
+		XCTAssertEqual(204800.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToPebibitsPerSecond_1() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toPebibitsPerSecond(55.55)
+		XCTAssertEqual(444.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToPebibitsPerSecond_2() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toPebibitsPerSecond(90.9)
+		XCTAssertEqual(727.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToPebibitsPerSecond_3() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toPebibitsPerSecond(7.89)
+		XCTAssertEqual(63.12, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToKibibytesPerSecond_1() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toKibibytesPerSecond(1.2e-7)
+		XCTAssertEqual(131941.3953331, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToKibibytesPerSecond_2() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toKibibytesPerSecond(5.08e-7)
+		XCTAssertEqual(558551.9069102, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToKibibytesPerSecond_3() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toKibibytesPerSecond(1.999e-7)
+		XCTAssertEqual(219792.3743924, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToMebibytesPerSecond_1() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toMebibytesPerSecond(0.00067)
+		XCTAssertEqual(719407.02208, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToMebibytesPerSecond_2() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toMebibytesPerSecond(0.00009876)
+		XCTAssertEqual(106042.7425382, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToMebibytesPerSecond_3() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toMebibytesPerSecond(0.0001999)
+		XCTAssertEqual(214640.9906176, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToGibibytesPerSecond_1() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toGibibytesPerSecond(0.909)
+		XCTAssertEqual(953155.584, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToGibibytesPerSecond_2() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toGibibytesPerSecond(0.67)
+		XCTAssertEqual(702545.92, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToGibibytesPerSecond_3() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toGibibytesPerSecond(0.11)
+		XCTAssertEqual(115343.36, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToTebibytesPerSecond_1() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toTebibytesPerSecond(2.5)
+		XCTAssertEqual(2560.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToTebibytesPerSecond_2() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toTebibytesPerSecond(150.0)
+		XCTAssertEqual(153600.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPebibytesPerSecondToTebibytesPerSecond_3() throws {
+		let result = DataTransferRate.PebibytesPerSecond.toTebibytesPerSecond(6.7)
+		XCTAssertEqual(6860.8, result, accuracy: 0.01)
+	}
+
+}
+
+final class PetaBitsPerSecondTests: XCTestCase {
+	func testConvertKnownPetaBitsPerSecondToBitsPerSecond_1() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toBitsPerSecond(7.89e-10)
+		XCTAssertEqual(789000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToBitsPerSecond_2() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toBitsPerSecond(4.2195e-10)
+		XCTAssertEqual(421950.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToBitsPerSecond_3() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toBitsPerSecond(3.66e-10)
+		XCTAssertEqual(366000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToKiloBitsPerSecond_1() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toKiloBitsPerSecond(1.234e-7)
+		XCTAssertEqual(123400.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToKiloBitsPerSecond_2() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toKiloBitsPerSecond(2.5e-7)
+		XCTAssertEqual(250000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToKiloBitsPerSecond_3() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toKiloBitsPerSecond(8.1e-7)
+		XCTAssertEqual(810000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToMegaBitsPerSecond_1() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toMegaBitsPerSecond(0.00045)
+		XCTAssertEqual(450000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToMegaBitsPerSecond_2() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toMegaBitsPerSecond(0.000713)
+		XCTAssertEqual(713000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToMegaBitsPerSecond_3() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toMegaBitsPerSecond(0.0009876)
+		XCTAssertEqual(987600.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToGigaBitsPerSecond_1() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toGigaBitsPerSecond(0.12)
+		XCTAssertEqual(120000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToGigaBitsPerSecond_2() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toGigaBitsPerSecond(0.25)
+		XCTAssertEqual(250000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToGigaBitsPerSecond_3() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toGigaBitsPerSecond(0.8125)
+		XCTAssertEqual(812500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToTeraBitsPerSecond_1() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toTeraBitsPerSecond(4.5)
+		XCTAssertEqual(4500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToTeraBitsPerSecond_2() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toTeraBitsPerSecond(98.76)
+		XCTAssertEqual(98760.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToTeraBitsPerSecond_3() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toTeraBitsPerSecond(25.0)
+		XCTAssertEqual(25000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToKiloBytesPerSecond_1() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toKiloBytesPerSecond(0.0000017)
+		XCTAssertEqual(212500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToKiloBytesPerSecond_2() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toKiloBytesPerSecond(0.0000067)
+		XCTAssertEqual(837500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToKiloBytesPerSecond_3() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toKiloBytesPerSecond(0.0000012)
+		XCTAssertEqual(150000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToMegaBytesPerSecond_1() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toMegaBytesPerSecond(0.0017)
+		XCTAssertEqual(212500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToMegaBytesPerSecond_2() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toMegaBytesPerSecond(0.00081)
+		XCTAssertEqual(101250.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToMegaBytesPerSecond_3() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toMegaBytesPerSecond(0.001234)
+		XCTAssertEqual(154250.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToGigaBytesPerSecond_1() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toGigaBytesPerSecond(7.89)
+		XCTAssertEqual(986250.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToGigaBytesPerSecond_2() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toGigaBytesPerSecond(0.909)
+		XCTAssertEqual(113625.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToGigaBytesPerSecond_3() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toGigaBytesPerSecond(0.7)
+		XCTAssertEqual(87500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToTeraBytesPerSecond_1() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toTeraBytesPerSecond(6.7)
+		XCTAssertEqual(837.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToTeraBytesPerSecond_2() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toTeraBytesPerSecond(812.5)
+		XCTAssertEqual(101562.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToTeraBytesPerSecond_3() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toTeraBytesPerSecond(150.0)
+		XCTAssertEqual(18750.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToPetaBytesPerSecond_1() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toPetaBytesPerSecond(36.6)
+		XCTAssertEqual(4.575, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToPetaBytesPerSecond_2() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toPetaBytesPerSecond(45.0)
+		XCTAssertEqual(5.625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToPetaBytesPerSecond_3() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toPetaBytesPerSecond(70.0)
+		XCTAssertEqual(8.75, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToKibibitsPerSecond_1() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toKibibitsPerSecond(1.999e-7)
+		XCTAssertEqual(195214.84375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToKibibitsPerSecond_2() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toKibibitsPerSecond(3.3e-7)
+		XCTAssertEqual(322265.625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToKibibitsPerSecond_3() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toKibibitsPerSecond(5.555e-7)
+		XCTAssertEqual(542480.46875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToMebibitsPerSecond_1() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toMebibitsPerSecond(0.00025)
+		XCTAssertEqual(238418.5791016, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToMebibitsPerSecond_2() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toMebibitsPerSecond(0.000789)
+		XCTAssertEqual(752449.0356445, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToMebibitsPerSecond_3() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toMebibitsPerSecond(0.0008125)
+		XCTAssertEqual(774860.3820801, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToGibibitsPerSecond_1() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toGibibitsPerSecond(0.1999)
+		XCTAssertEqual(186171.3826656, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToGibibitsPerSecond_2() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toGibibitsPerSecond(0.333)
+		XCTAssertEqual(310130.417347, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToGibibitsPerSecond_3() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toGibibitsPerSecond(0.713)
+		XCTAssertEqual(664032.9957008, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToTebibitsPerSecond_1() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toTebibitsPerSecond(8.1)
+		XCTAssertEqual(7366.907084361, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToTebibitsPerSecond_2() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toTebibitsPerSecond(5.08)
+		XCTAssertEqual(4620.233085006, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToTebibitsPerSecond_3() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toTebibitsPerSecond(0.7)
+		XCTAssertEqual(636.646291241, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToPebibitsPerSecond_1() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toPebibitsPerSecond(5.08)
+		XCTAssertEqual(4.511946372077, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToPebibitsPerSecond_2() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toPebibitsPerSecond(150.0)
+		XCTAssertEqual(133.226762955, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToPebibitsPerSecond_3() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toPebibitsPerSecond(7.89)
+		XCTAssertEqual(7.007727731434, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToKibibytesPerSecond_1() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toKibibytesPerSecond(9.876e-7)
+		XCTAssertEqual(120556.640625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToKibibytesPerSecond_2() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toKibibytesPerSecond(0.000008125)
+		XCTAssertEqual(991821.2890625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToKibibytesPerSecond_3() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toKibibytesPerSecond(0.0000015)
+		XCTAssertEqual(183105.46875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToMebibytesPerSecond_1() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toMebibytesPerSecond(0.0009876)
+		XCTAssertEqual(117731.0943604, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToMebibytesPerSecond_2() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toMebibytesPerSecond(0.0045)
+		XCTAssertEqual(536441.8029785, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToMebibytesPerSecond_3() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toMebibytesPerSecond(0.0042195)
+		XCTAssertEqual(503003.5972595, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToGibibytesPerSecond_1() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toGibibytesPerSecond(6.7)
+		XCTAssertEqual(779982.6562405, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToGibibytesPerSecond_2() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toGibibytesPerSecond(4.2195)
+		XCTAssertEqual(491214.4504488, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToGibibytesPerSecond_3() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toGibibytesPerSecond(3.33)
+		XCTAssertEqual(387663.0216837, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToTebibytesPerSecond_1() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toTebibytesPerSecond(5.08)
+		XCTAssertEqual(577.5291356258, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToTebibytesPerSecond_2() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toTebibytesPerSecond(1.1)
+		XCTAssertEqual(125.0555214938, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToTebibytesPerSecond_3() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toTebibytesPerSecond(812.5)
+		XCTAssertEqual(92370.55564881, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToPebibytesPerSecond_1() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toPebibytesPerSecond(90.9)
+		XCTAssertEqual(10.09192729384, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToPebibytesPerSecond_2() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toPebibytesPerSecond(81.0)
+		XCTAssertEqual(8.992806499464, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBitsPerSecondToPebibytesPerSecond_3() throws {
+		let result = DataTransferRate.PetaBitsPerSecond.toPebibytesPerSecond(11.0)
+		XCTAssertEqual(1.221245327088, result, accuracy: 0.01)
+	}
+
+}
+
+final class PetaBytesPerSecondTests: XCTestCase {
+	func testConvertKnownPetaBytesPerSecondToBitsPerSecond_1() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toBitsPerSecond(3.33e-11)
+		XCTAssertEqual(266400.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToBitsPerSecond_2() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toBitsPerSecond(4.2195e-11)
+		XCTAssertEqual(337560.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToBitsPerSecond_3() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toBitsPerSecond(2.5e-11)
+		XCTAssertEqual(200000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToKiloBitsPerSecond_1() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toKiloBitsPerSecond(3.33e-8)
+		XCTAssertEqual(266400.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToKiloBitsPerSecond_2() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toKiloBitsPerSecond(7.0e-8)
+		XCTAssertEqual(560000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToKiloBitsPerSecond_3() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toKiloBitsPerSecond(1.234e-7)
+		XCTAssertEqual(987200.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToMegaBitsPerSecond_1() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toMegaBitsPerSecond(0.0000333)
+		XCTAssertEqual(266400.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToMegaBitsPerSecond_2() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toMegaBitsPerSecond(0.00008125)
+		XCTAssertEqual(650000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToMegaBitsPerSecond_3() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toMegaBitsPerSecond(0.000025)
+		XCTAssertEqual(200000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToGigaBitsPerSecond_1() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toGigaBitsPerSecond(0.067)
+		XCTAssertEqual(536000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToGigaBitsPerSecond_2() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toGigaBitsPerSecond(0.01999)
+		XCTAssertEqual(159920.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToGigaBitsPerSecond_3() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toGigaBitsPerSecond(0.025)
+		XCTAssertEqual(200000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToTeraBitsPerSecond_1() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toTeraBitsPerSecond(64.0)
+		XCTAssertEqual(512000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToTeraBitsPerSecond_2() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toTeraBitsPerSecond(5.08)
+		XCTAssertEqual(40640.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToTeraBitsPerSecond_3() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toTeraBitsPerSecond(6.7)
+		XCTAssertEqual(53600.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToPetaBitsPerSecond_1() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toPetaBitsPerSecond(150.0)
+		XCTAssertEqual(1200.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToPetaBitsPerSecond_2() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toPetaBitsPerSecond(333.0)
+		XCTAssertEqual(2664.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToPetaBitsPerSecond_3() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toPetaBitsPerSecond(0.7)
+		XCTAssertEqual(5.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToKiloBytesPerSecond_1() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toKiloBytesPerSecond(7.13e-7)
+		XCTAssertEqual(713000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToKiloBytesPerSecond_2() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toKiloBytesPerSecond(5.08e-7)
+		XCTAssertEqual(508000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToKiloBytesPerSecond_3() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toKiloBytesPerSecond(7.89e-7)
+		XCTAssertEqual(789000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToMegaBytesPerSecond_1() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toMegaBytesPerSecond(0.00064)
+		XCTAssertEqual(640000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToMegaBytesPerSecond_2() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toMegaBytesPerSecond(0.00067)
+		XCTAssertEqual(670000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToMegaBytesPerSecond_3() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toMegaBytesPerSecond(0.000713)
+		XCTAssertEqual(713000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToGigaBytesPerSecond_1() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toGigaBytesPerSecond(0.333)
+		XCTAssertEqual(333000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToGigaBytesPerSecond_2() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toGigaBytesPerSecond(0.9876)
+		XCTAssertEqual(987600.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToGigaBytesPerSecond_3() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toGigaBytesPerSecond(0.45)
+		XCTAssertEqual(450000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToTeraBytesPerSecond_1() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toTeraBytesPerSecond(2.5)
+		XCTAssertEqual(2500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToTeraBytesPerSecond_2() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toTeraBytesPerSecond(25.0)
+		XCTAssertEqual(25000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToTeraBytesPerSecond_3() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toTeraBytesPerSecond(4.5)
+		XCTAssertEqual(4500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToKibibitsPerSecond_1() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toKibibitsPerSecond(6.4e-8)
+		XCTAssertEqual(500000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToKibibitsPerSecond_2() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toKibibitsPerSecond(8.1e-8)
+		XCTAssertEqual(632812.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToKibibitsPerSecond_3() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toKibibitsPerSecond(2.5e-8)
+		XCTAssertEqual(195312.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToMebibitsPerSecond_1() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toMebibitsPerSecond(0.0001234)
+		XCTAssertEqual(941467.2851563, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToMebibitsPerSecond_2() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toMebibitsPerSecond(0.000017)
+		XCTAssertEqual(129699.7070313, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToMebibitsPerSecond_3() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toMebibitsPerSecond(0.000015)
+		XCTAssertEqual(114440.9179688, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToGibibitsPerSecond_1() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toGibibitsPerSecond(0.064)
+		XCTAssertEqual(476837.1582031, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToGibibitsPerSecond_2() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toGibibitsPerSecond(0.01999)
+		XCTAssertEqual(148937.1061325, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToGibibitsPerSecond_3() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toGibibitsPerSecond(0.1234)
+		XCTAssertEqual(919401.6456604, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToTebibitsPerSecond_1() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toTebibitsPerSecond(4.5)
+		XCTAssertEqual(32741.80926383, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToTebibitsPerSecond_2() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toTebibitsPerSecond(25.0)
+		XCTAssertEqual(181898.9403546, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToTebibitsPerSecond_3() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toTebibitsPerSecond(1.1)
+		XCTAssertEqual(8003.553375602, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToPebibitsPerSecond_1() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toPebibitsPerSecond(812.5)
+		XCTAssertEqual(5773.159728051, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToPebibitsPerSecond_2() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toPebibitsPerSecond(2.5)
+		XCTAssertEqual(17.763568394, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToPebibitsPerSecond_3() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toPebibitsPerSecond(150.0)
+		XCTAssertEqual(1065.81410364, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToKibibytesPerSecond_1() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toKibibytesPerSecond(1.5e-7)
+		XCTAssertEqual(146484.375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToKibibytesPerSecond_2() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toKibibytesPerSecond(6.7e-7)
+		XCTAssertEqual(654296.875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToKibibytesPerSecond_3() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toKibibytesPerSecond(2.5e-7)
+		XCTAssertEqual(244140.625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToMebibytesPerSecond_1() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toMebibytesPerSecond(0.00064)
+		XCTAssertEqual(610351.5625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToMebibytesPerSecond_2() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toMebibytesPerSecond(0.000909)
+		XCTAssertEqual(866889.9536133, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToMebibytesPerSecond_3() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toMebibytesPerSecond(0.00011)
+		XCTAssertEqual(104904.1748047, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToGibibytesPerSecond_1() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toGibibytesPerSecond(0.81)
+		XCTAssertEqual(754371.2854385, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToGibibytesPerSecond_2() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toGibibytesPerSecond(0.5555)
+		XCTAssertEqual(517349.6901989, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToGibibytesPerSecond_3() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toGibibytesPerSecond(0.17)
+		XCTAssertEqual(158324.8376846, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToTebibytesPerSecond_1() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toTebibytesPerSecond(6.7)
+		XCTAssertEqual(6093.614501879, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToTebibytesPerSecond_2() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toTebibytesPerSecond(8.1)
+		XCTAssertEqual(7366.907084361, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToTebibytesPerSecond_3() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toTebibytesPerSecond(2.5)
+		XCTAssertEqual(2273.736754432, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToPebibytesPerSecond_1() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toPebibytesPerSecond(12.0)
+		XCTAssertEqual(10.6581410364, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToPebibytesPerSecond_2() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toPebibytesPerSecond(90.9)
+		XCTAssertEqual(80.73541835074, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPetaBytesPerSecondToPebibytesPerSecond_3() throws {
+		let result = DataTransferRate.PetaBytesPerSecond.toPebibytesPerSecond(8.1)
+		XCTAssertEqual(7.194245199571, result, accuracy: 0.01)
+	}
+
+}
+
+final class TebibitsPerSecondTests: XCTestCase {
+	func testConvertKnownTebibitsPerSecondToBitsPerSecond_1() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toBitsPerSecond(5.555e-7)
+		XCTAssertEqual(610778.7092296, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToBitsPerSecond_2() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toBitsPerSecond(2.5e-7)
+		XCTAssertEqual(274877.906944, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToBitsPerSecond_3() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toBitsPerSecond(3.66e-7)
+		XCTAssertEqual(402421.255766, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToKiloBitsPerSecond_1() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toKiloBitsPerSecond(0.0008125)
+		XCTAssertEqual(893353.197568, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToKiloBitsPerSecond_2() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toKiloBitsPerSecond(0.00067)
+		XCTAssertEqual(736672.7906099, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToKiloBitsPerSecond_3() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toKiloBitsPerSecond(0.0007)
+		XCTAssertEqual(769658.1394432, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToMegaBitsPerSecond_1() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toMegaBitsPerSecond(0.909)
+		XCTAssertEqual(999456.0696484, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToMegaBitsPerSecond_2() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toMegaBitsPerSecond(0.42195)
+		XCTAssertEqual(463938.9313401, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToMegaBitsPerSecond_3() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toMegaBitsPerSecond(0.1234)
+		XCTAssertEqual(135679.7348676, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToGigaBitsPerSecond_1() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toGigaBitsPerSecond(8.1)
+		XCTAssertEqual(8906.044184986, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToGigaBitsPerSecond_2() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toGigaBitsPerSecond(55.55)
+		XCTAssertEqual(61077.87092296, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToGigaBitsPerSecond_3() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toGigaBitsPerSecond(64.0)
+		XCTAssertEqual(70368.74417766, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToTeraBitsPerSecond_1() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toTeraBitsPerSecond(4.5)
+		XCTAssertEqual(4.947802324992, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToTeraBitsPerSecond_2() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toTeraBitsPerSecond(3.3)
+		XCTAssertEqual(3.628388371661, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToTeraBitsPerSecond_3() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toTeraBitsPerSecond(123.4)
+		XCTAssertEqual(135.6797348676, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToPetaBitsPerSecond_1() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toPetaBitsPerSecond(8100.0)
+		XCTAssertEqual(8.906044184986, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToPetaBitsPerSecond_2() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toPetaBitsPerSecond(9090.0)
+		XCTAssertEqual(9.994560696484, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToPetaBitsPerSecond_3() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toPetaBitsPerSecond(5555.0)
+		XCTAssertEqual(6.107787092296, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToKiloBytesPerSecond_1() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toKiloBytesPerSecond(0.0064)
+		XCTAssertEqual(879609.3022208, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToKiloBytesPerSecond_2() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toKiloBytesPerSecond(0.0011)
+		XCTAssertEqual(151182.8488192, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToKiloBytesPerSecond_3() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toKiloBytesPerSecond(0.0025)
+		XCTAssertEqual(343597.38368, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToMegaBytesPerSecond_1() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toMegaBytesPerSecond(3.33)
+		XCTAssertEqual(457671.7150618, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToMegaBytesPerSecond_2() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toMegaBytesPerSecond(0.9876)
+		XCTAssertEqual(135734.7104489, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToMegaBytesPerSecond_3() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toMegaBytesPerSecond(1.5)
+		XCTAssertEqual(206158.430208, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToGigaBytesPerSecond_1() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toGigaBytesPerSecond(19.99)
+		XCTAssertEqual(2747.404679905, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToGigaBytesPerSecond_2() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toGigaBytesPerSecond(42.195)
+		XCTAssertEqual(5799.236641751, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToGigaBytesPerSecond_3() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toGigaBytesPerSecond(2.5)
+		XCTAssertEqual(343.59738368, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToTeraBytesPerSecond_1() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toTeraBytesPerSecond(8.1)
+		XCTAssertEqual(1.113255523123, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToTeraBytesPerSecond_2() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toTeraBytesPerSecond(12.0)
+		XCTAssertEqual(1.649267441664, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToTeraBytesPerSecond_3() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toTeraBytesPerSecond(812.5)
+		XCTAssertEqual(111.669149696, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToPetaBytesPerSecond_1() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toPetaBytesPerSecond(55550.0)
+		XCTAssertEqual(7.63473386537, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToPetaBytesPerSecond_2() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toPetaBytesPerSecond(33000.0)
+		XCTAssertEqual(4.535485464576, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToPetaBytesPerSecond_3() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toPetaBytesPerSecond(42195.0)
+		XCTAssertEqual(5.799236641751, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToKibibitsPerSecond_1() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toKibibitsPerSecond(0.0001234)
+		XCTAssertEqual(132499.7410816, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToKibibitsPerSecond_2() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toKibibitsPerSecond(0.00015)
+		XCTAssertEqual(161061.2736, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToKibibitsPerSecond_3() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toKibibitsPerSecond(0.00025)
+		XCTAssertEqual(268435.456, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToMebibitsPerSecond_1() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toMebibitsPerSecond(0.11)
+		XCTAssertEqual(115343.36, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToMebibitsPerSecond_2() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toMebibitsPerSecond(0.45)
+		XCTAssertEqual(471859.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToMebibitsPerSecond_3() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toMebibitsPerSecond(0.67)
+		XCTAssertEqual(702545.92, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToGibibitsPerSecond_1() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toGibibitsPerSecond(6.7)
+		XCTAssertEqual(6860.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToGibibitsPerSecond_2() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toGibibitsPerSecond(333.0)
+		XCTAssertEqual(340992.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToGibibitsPerSecond_3() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toGibibitsPerSecond(0.7)
+		XCTAssertEqual(716.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToPebibitsPerSecond_1() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toPebibitsPerSecond(2500.0)
+		XCTAssertEqual(2.44140625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToPebibitsPerSecond_2() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toPebibitsPerSecond(8125.0)
+		XCTAssertEqual(7.9345703125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToPebibitsPerSecond_3() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toPebibitsPerSecond(7000.0)
+		XCTAssertEqual(6.8359375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToKibibytesPerSecond_1() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toKibibytesPerSecond(0.0033)
+		XCTAssertEqual(442918.5024, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToKibibytesPerSecond_2() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toKibibytesPerSecond(0.007)
+		XCTAssertEqual(939524.096, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToKibibytesPerSecond_3() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toKibibytesPerSecond(0.0067)
+		XCTAssertEqual(899258.7776, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToMebibytesPerSecond_1() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toMebibytesPerSecond(1.234)
+		XCTAssertEqual(161742.848, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToMebibytesPerSecond_2() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toMebibytesPerSecond(1.999)
+		XCTAssertEqual(262012.928, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToMebibytesPerSecond_3() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toMebibytesPerSecond(1.2)
+		XCTAssertEqual(157286.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToGibibytesPerSecond_1() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toGibibytesPerSecond(1.1)
+		XCTAssertEqual(140.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToGibibytesPerSecond_2() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toGibibytesPerSecond(90.9)
+		XCTAssertEqual(11635.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToGibibytesPerSecond_3() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toGibibytesPerSecond(71.3)
+		XCTAssertEqual(9126.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToTebibytesPerSecond_1() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toTebibytesPerSecond(17.0)
+		XCTAssertEqual(2.125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToTebibytesPerSecond_2() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toTebibytesPerSecond(36.6)
+		XCTAssertEqual(4.575, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToTebibytesPerSecond_3() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toTebibytesPerSecond(90.9)
+		XCTAssertEqual(11.3625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToPebibytesPerSecond_1() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toPebibytesPerSecond(55550.0)
+		XCTAssertEqual(6.781005859375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToPebibytesPerSecond_2() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toPebibytesPerSecond(67000.0)
+		XCTAssertEqual(8.1787109375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibitsPerSecondToPebibytesPerSecond_3() throws {
+		let result = DataTransferRate.TebibitsPerSecond.toPebibytesPerSecond(81000.0)
+		XCTAssertEqual(9.8876953125, result, accuracy: 0.01)
+	}
+
+}
+
+final class TebibytesPerSecondTests: XCTestCase {
+	func testConvertKnownTebibytesPerSecondToBitsPerSecond_1() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toBitsPerSecond(6.7e-8)
+		XCTAssertEqual(589338.2324879, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToBitsPerSecond_2() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toBitsPerSecond(1.7e-8)
+		XCTAssertEqual(149533.5813775, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToBitsPerSecond_3() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toBitsPerSecond(5.555e-8)
+		XCTAssertEqual(488622.9673837, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToKiloBitsPerSecond_1() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toKiloBitsPerSecond(0.000033)
+		XCTAssertEqual(290271.0697329, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToKiloBitsPerSecond_2() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toKiloBitsPerSecond(0.000081)
+		XCTAssertEqual(712483.5347988, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToKiloBitsPerSecond_3() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toKiloBitsPerSecond(0.000012)
+		XCTAssertEqual(105553.1162665, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToMegaBitsPerSecond_1() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toMegaBitsPerSecond(0.025)
+		XCTAssertEqual(219902.3255552, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToMegaBitsPerSecond_2() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toMegaBitsPerSecond(0.067)
+		XCTAssertEqual(589338.2324879, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToMegaBitsPerSecond_3() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toMegaBitsPerSecond(0.09876)
+		XCTAssertEqual(868702.1468733, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToGigaBitsPerSecond_1() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toGigaBitsPerSecond(15.0)
+		XCTAssertEqual(131941.3953331, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToGigaBitsPerSecond_2() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toGigaBitsPerSecond(19.99)
+		XCTAssertEqual(175833.8995139, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToGigaBitsPerSecond_3() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toGigaBitsPerSecond(4.5)
+		XCTAssertEqual(39582.41859994, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToTeraBitsPerSecond_1() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toTeraBitsPerSecond(5.08)
+		XCTAssertEqual(44.68415255282, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToTeraBitsPerSecond_2() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toTeraBitsPerSecond(25.0)
+		XCTAssertEqual(219.9023255552, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToTeraBitsPerSecond_3() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toTeraBitsPerSecond(7.89)
+		XCTAssertEqual(69.40117394522, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToPetaBitsPerSecond_1() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toPetaBitsPerSecond(987.6)
+		XCTAssertEqual(8.687021468733, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToPetaBitsPerSecond_2() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toPetaBitsPerSecond(670.0)
+		XCTAssertEqual(5.893382324879, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToPetaBitsPerSecond_3() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toPetaBitsPerSecond(120.0)
+		XCTAssertEqual(1.055531162665, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToKiloBytesPerSecond_1() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toKiloBytesPerSecond(0.00045)
+		XCTAssertEqual(494780.2324992, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToKiloBytesPerSecond_2() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toKiloBytesPerSecond(0.00011)
+		XCTAssertEqual(120946.2790554, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToKiloBytesPerSecond_3() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toKiloBytesPerSecond(0.00081)
+		XCTAssertEqual(890604.4184986, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToMegaBytesPerSecond_1() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toMegaBytesPerSecond(0.366)
+		XCTAssertEqual(402421.255766, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToMegaBytesPerSecond_2() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toMegaBytesPerSecond(0.81)
+		XCTAssertEqual(890604.4184986, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToMegaBytesPerSecond_3() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toMegaBytesPerSecond(0.45)
+		XCTAssertEqual(494780.2324992, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToGigaBytesPerSecond_1() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toGigaBytesPerSecond(90.9)
+		XCTAssertEqual(99945.60696484, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToGigaBytesPerSecond_2() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toGigaBytesPerSecond(8.1)
+		XCTAssertEqual(8906.044184986, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToGigaBytesPerSecond_3() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toGigaBytesPerSecond(150.0)
+		XCTAssertEqual(164926.7441664, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToTeraBytesPerSecond_1() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toTeraBytesPerSecond(2.5)
+		XCTAssertEqual(2.74877906944, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToTeraBytesPerSecond_2() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toTeraBytesPerSecond(71.3)
+		XCTAssertEqual(78.39517906043, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToTeraBytesPerSecond_3() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toTeraBytesPerSecond(7.0)
+		XCTAssertEqual(7.696581394432, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToPetaBytesPerSecond_1() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toPetaBytesPerSecond(1500.0)
+		XCTAssertEqual(1.649267441664, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToPetaBytesPerSecond_2() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toPetaBytesPerSecond(8100.0)
+		XCTAssertEqual(8.906044184986, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToPetaBytesPerSecond_3() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toPetaBytesPerSecond(2500.0)
+		XCTAssertEqual(2.74877906944, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToKibibitsPerSecond_1() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toKibibitsPerSecond(0.0000713)
+		XCTAssertEqual(612462.3364096, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToKibibitsPerSecond_2() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toKibibitsPerSecond(0.000045)
+		XCTAssertEqual(386547.05664, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToKibibitsPerSecond_3() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toKibibitsPerSecond(0.000025)
+		XCTAssertEqual(214748.3648, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToMebibitsPerSecond_1() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toMebibitsPerSecond(0.0333)
+		XCTAssertEqual(279340.6464, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToMebibitsPerSecond_2() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toMebibitsPerSecond(0.042195)
+		XCTAssertEqual(353957.31456, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToMebibitsPerSecond_3() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toMebibitsPerSecond(0.05555)
+		XCTAssertEqual(465987.1744, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToGibibitsPerSecond_1() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toGibibitsPerSecond(71.3)
+		XCTAssertEqual(584089.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToGibibitsPerSecond_2() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toGibibitsPerSecond(12.34)
+		XCTAssertEqual(101089.28, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToGibibitsPerSecond_3() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toGibibitsPerSecond(6.7)
+		XCTAssertEqual(54886.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToTebibitsPerSecond_1() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toTebibitsPerSecond(333.0)
+		XCTAssertEqual(2664.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToTebibitsPerSecond_2() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toTebibitsPerSecond(7.89)
+		XCTAssertEqual(63.12, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToTebibitsPerSecond_3() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toTebibitsPerSecond(0.7)
+		XCTAssertEqual(5.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToPebibitsPerSecond_1() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toPebibitsPerSecond(250.0)
+		XCTAssertEqual(1.953125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToPebibitsPerSecond_2() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toPebibitsPerSecond(330.0)
+		XCTAssertEqual(2.578125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToPebibitsPerSecond_3() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toPebibitsPerSecond(199.9)
+		XCTAssertEqual(1.56171875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToKibibytesPerSecond_1() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toKibibytesPerSecond(0.00067)
+		XCTAssertEqual(719407.02208, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToKibibytesPerSecond_2() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toKibibytesPerSecond(0.00015)
+		XCTAssertEqual(161061.2736, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToKibibytesPerSecond_3() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toKibibytesPerSecond(0.0007)
+		XCTAssertEqual(751619.2768, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToMebibytesPerSecond_1() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toMebibytesPerSecond(0.45)
+		XCTAssertEqual(471859.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToMebibytesPerSecond_2() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toMebibytesPerSecond(0.1999)
+		XCTAssertEqual(209610.3424, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToMebibytesPerSecond_3() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toMebibytesPerSecond(0.42195)
+		XCTAssertEqual(442446.6432, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToGibibytesPerSecond_1() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toGibibytesPerSecond(17.0)
+		XCTAssertEqual(17408.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToGibibytesPerSecond_2() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toGibibytesPerSecond(64.0)
+		XCTAssertEqual(65536.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToGibibytesPerSecond_3() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toGibibytesPerSecond(2.5)
+		XCTAssertEqual(2560.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToPebibytesPerSecond_1() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toPebibytesPerSecond(1999.0)
+		XCTAssertEqual(1.9521484375, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToPebibytesPerSecond_2() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toPebibytesPerSecond(1100.0)
+		XCTAssertEqual(1.07421875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTebibytesPerSecondToPebibytesPerSecond_3() throws {
+		let result = DataTransferRate.TebibytesPerSecond.toPebibytesPerSecond(3660.0)
+		XCTAssertEqual(3.57421875, result, accuracy: 0.01)
 	}
 
 }
@@ -1445,6 +5825,21 @@ final class TeraBitsPerSecondTests: XCTestCase {
 		XCTAssertEqual(8190.0, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownTeraBitsPerSecondToPetaBitsPerSecond_1() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toPetaBitsPerSecond(1999.0)
+		XCTAssertEqual(1.999, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBitsPerSecondToPetaBitsPerSecond_2() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toPetaBitsPerSecond(7890.0)
+		XCTAssertEqual(7.89, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBitsPerSecondToPetaBitsPerSecond_3() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toPetaBitsPerSecond(9876.0)
+		XCTAssertEqual(9.876, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownTeraBitsPerSecondToKiloBytesPerSecond_1() throws {
 		let result = DataTransferRate.TeraBitsPerSecond.toKiloBytesPerSecond(0.0009)
 		XCTAssertEqual(112500.0, result, accuracy: 0.01)
@@ -1505,6 +5900,21 @@ final class TeraBitsPerSecondTests: XCTestCase {
 		XCTAssertEqual(0.1, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownTeraBitsPerSecondToPetaBytesPerSecond_1() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toPetaBytesPerSecond(15000.0)
+		XCTAssertEqual(1.875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBitsPerSecondToPetaBytesPerSecond_2() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toPetaBytesPerSecond(17000.0)
+		XCTAssertEqual(2.125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBitsPerSecondToPetaBytesPerSecond_3() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toPetaBytesPerSecond(64000.0)
+		XCTAssertEqual(8.0, result, accuracy: 0.01)
+	}
+
 	func testConvertKnownTeraBitsPerSecondToKibibitsPerSecond_1() throws {
 		let result = DataTransferRate.TeraBitsPerSecond.toKibibitsPerSecond(0.0009)
 		XCTAssertEqual(878906.25, result, accuracy: 0.01)
@@ -1516,23 +5926,143 @@ final class TeraBitsPerSecondTests: XCTestCase {
 	}
 
 	func testConvertKnownTeraBitsPerSecondToKibibitsPerSecond_3() throws {
-		let result = DataTransferRate.TeraBitsPerSecond.toKibibitsPerSecond(12e-9)
+		let result = DataTransferRate.TeraBitsPerSecond.toKibibitsPerSecond(12.0e-9)
 		XCTAssertEqual(11.71875, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownTeraBitsPerSecondToMebibitsPerSecond_1() throws {
-		let result = DataTransferRate.TeraBitsPerSecond.toMebibitsPerSecond(0.9)
-		XCTAssertEqual(858306.59999, result, accuracy: 0.01)
-	}
-
-	func testConvertKnownTeraBitsPerSecondToMebibitsPerSecond_2() throws {
 		let result = DataTransferRate.TeraBitsPerSecond.toMebibitsPerSecond(4.6e-3)
 		XCTAssertEqual(4386.9, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownTeraBitsPerSecondToMebibitsPerSecond_3() throws {
+	func testConvertKnownTeraBitsPerSecondToMebibitsPerSecond_2() throws {
 		let result = DataTransferRate.TeraBitsPerSecond.toMebibitsPerSecond(0.00123)
 		XCTAssertEqual(1173.0194092, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBitsPerSecondToMebibitsPerSecond_3() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toMebibitsPerSecond(0.7)
+		XCTAssertEqual(667572.0214844, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBitsPerSecondToGibibitsPerSecond_1() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toGibibitsPerSecond(71.3)
+		XCTAssertEqual(66403.29957008, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBitsPerSecondToGibibitsPerSecond_2() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toGibibitsPerSecond(55.55)
+		XCTAssertEqual(51734.96901989, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBitsPerSecondToGibibitsPerSecond_3() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toGibibitsPerSecond(333.0)
+		XCTAssertEqual(310130.417347, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBitsPerSecondToTebibitsPerSecond_1() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toTebibitsPerSecond(7.89)
+		XCTAssertEqual(7.175913196988, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBitsPerSecondToTebibitsPerSecond_2() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toTebibitsPerSecond(25.0)
+		XCTAssertEqual(22.73736754432, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBitsPerSecondToTebibitsPerSecond_3() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toTebibitsPerSecond(333.0)
+		XCTAssertEqual(302.8617356904, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBitsPerSecondToPebibitsPerSecond_1() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toPebibitsPerSecond(5080.0)
+		XCTAssertEqual(4.511946372077, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBitsPerSecondToPebibitsPerSecond_2() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toPebibitsPerSecond(9876.0)
+		XCTAssertEqual(8.771650072958, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBitsPerSecondToPebibitsPerSecond_3() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toPebibitsPerSecond(1200.0)
+		XCTAssertEqual(1.06581410364, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBitsPerSecondToKibibytesPerSecond_1() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toKibibytesPerSecond(0.0081)
+		XCTAssertEqual(988769.53125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBitsPerSecondToKibibytesPerSecond_2() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toKibibytesPerSecond(0.007)
+		XCTAssertEqual(854492.1875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBitsPerSecondToKibibytesPerSecond_3() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toKibibytesPerSecond(0.0017)
+		XCTAssertEqual(207519.53125, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBitsPerSecondToMebibytesPerSecond_1() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toMebibytesPerSecond(0.9876)
+		XCTAssertEqual(117731.0943604, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBitsPerSecondToMebibytesPerSecond_2() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toMebibytesPerSecond(1.999)
+		XCTAssertEqual(238299.369812, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBitsPerSecondToMebibytesPerSecond_3() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toMebibytesPerSecond(0.7)
+		XCTAssertEqual(83446.50268555, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBitsPerSecondToGibibytesPerSecond_1() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toGibibytesPerSecond(90.9)
+		XCTAssertEqual(10582.15275407, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBitsPerSecondToGibibytesPerSecond_2() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toGibibytesPerSecond(150.0)
+		XCTAssertEqual(17462.29827404, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBitsPerSecondToGibibytesPerSecond_3() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toGibibytesPerSecond(7.89)
+		XCTAssertEqual(918.5168892145, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBitsPerSecondToTebibytesPerSecond_1() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toTebibytesPerSecond(33.0)
+		XCTAssertEqual(3.751665644813, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBitsPerSecondToTebibytesPerSecond_2() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toTebibytesPerSecond(98.76)
+		XCTAssertEqual(11.22771209339, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBitsPerSecondToTebibytesPerSecond_3() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toTebibytesPerSecond(17.0)
+		XCTAssertEqual(1.932676241267, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBitsPerSecondToPebibytesPerSecond_1() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toPebibytesPerSecond(81250.0)
+		XCTAssertEqual(9.020562075079, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBitsPerSecondToPebibytesPerSecond_2() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toPebibytesPerSecond(33000.0)
+		XCTAssertEqual(3.663735981263, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBitsPerSecondToPebibytesPerSecond_3() throws {
+		let result = DataTransferRate.TeraBitsPerSecond.toPebibytesPerSecond(17000.0)
+		XCTAssertEqual(1.887379141863, result, accuracy: 0.01)
 	}
 
 }
@@ -1589,7 +6119,7 @@ final class TeraBytesPerSecondTests: XCTestCase {
 	}
 
 	func testConvertKnownTeraBytesPerSecondToGigaBitsPerSecond_2() throws {
-		let result = DataTransferRate.TeraBytesPerSecond.toGigaBitsPerSecond(3e-7)
+		let result = DataTransferRate.TeraBytesPerSecond.toGigaBitsPerSecond(3.0e-7)
 		XCTAssertEqual(0.0024, result, accuracy: 0.01)
 	}
 
@@ -1611,6 +6141,21 @@ final class TeraBytesPerSecondTests: XCTestCase {
 	func testConvertKnownTeraBytesPerSecondToTeraBitsPerSecond_3() throws {
 		let result = DataTransferRate.TeraBytesPerSecond.toTeraBitsPerSecond(800.0)
 		XCTAssertEqual(6400.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToPetaBitsPerSecond_1() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toPetaBitsPerSecond(700.0)
+		XCTAssertEqual(5.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToPetaBitsPerSecond_2() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toPetaBitsPerSecond(1234.0)
+		XCTAssertEqual(9.872, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToPetaBitsPerSecond_3() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toPetaBitsPerSecond(199.9)
+		XCTAssertEqual(1.5992, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownTeraBytesPerSecondToKiloBytesPerSecond_1() throws {
@@ -1640,7 +6185,7 @@ final class TeraBytesPerSecondTests: XCTestCase {
 
 	func testConvertKnownTeraBytesPerSecondToMegaBytesPerSecond_3() throws {
 		let result = DataTransferRate.TeraBytesPerSecond.toMegaBytesPerSecond(2.0)
-		XCTAssertEqual(2e+6, result, accuracy: 0.01)
+		XCTAssertEqual(2.0e+6, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownTeraBytesPerSecondToGigaBytesPerSecond_1() throws {
@@ -1656,6 +6201,21 @@ final class TeraBytesPerSecondTests: XCTestCase {
 	func testConvertKnownTeraBytesPerSecondToGigaBytesPerSecond_3() throws {
 		let result = DataTransferRate.TeraBytesPerSecond.toGigaBytesPerSecond(0.0123)
 		XCTAssertEqual(12.3, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToPetaBytesPerSecond_1() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toPetaBytesPerSecond(4500.0)
+		XCTAssertEqual(4.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToPetaBytesPerSecond_2() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toPetaBytesPerSecond(1700.0)
+		XCTAssertEqual(1.7, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToPetaBytesPerSecond_3() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toPetaBytesPerSecond(8125.0)
+		XCTAssertEqual(8.125, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownTeraBytesPerSecondToKibibitsPerSecond_1() throws {
@@ -1674,18 +6234,138 @@ final class TeraBytesPerSecondTests: XCTestCase {
 	}
 
 	func testConvertKnownTeraBytesPerSecondToMebibitsPerSecond_1() throws {
-		let result = DataTransferRate.TeraBytesPerSecond.toMebibitsPerSecond(0.01)
-		XCTAssertEqual(76293.95, result, accuracy: 0.01)
-	}
-
-	func testConvertKnownTeraBytesPerSecondToMebibitsPerSecond_2() throws {
 		let result = DataTransferRate.TeraBytesPerSecond.toMebibitsPerSecond(0.008)
 		XCTAssertEqual(61035.156, result, accuracy: 0.01)
 	}
 
-	func testConvertKnownTeraBytesPerSecondToMebibitsPerSecond_3() throws {
+	func testConvertKnownTeraBytesPerSecondToMebibitsPerSecond_2() throws {
 		let result = DataTransferRate.TeraBytesPerSecond.toMebibitsPerSecond(2.0)
 		XCTAssertEqual(15258789.0625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToMebibitsPerSecond_3() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toMebibitsPerSecond(0.0508)
+		XCTAssertEqual(387573.2421875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToGibibitsPerSecond_1() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toGibibitsPerSecond(19.99)
+		XCTAssertEqual(148937.1061325, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToGibibitsPerSecond_2() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toGibibitsPerSecond(3.3)
+		XCTAssertEqual(24586.91596985, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToGibibitsPerSecond_3() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toGibibitsPerSecond(90.9)
+		XCTAssertEqual(677257.7762604, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToTebibitsPerSecond_1() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toTebibitsPerSecond(812.5)
+		XCTAssertEqual(5911.715561524, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToTebibitsPerSecond_2() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toTebibitsPerSecond(3.3)
+		XCTAssertEqual(24.01066012681, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToTebibitsPerSecond_3() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toTebibitsPerSecond(4.5)
+		XCTAssertEqual(32.74180926383, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToPebibitsPerSecond_1() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toPebibitsPerSecond(508.0)
+		XCTAssertEqual(3.609557097661, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToPebibitsPerSecond_2() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toPebibitsPerSecond(199.9)
+		XCTAssertEqual(1.420374928784, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToPebibitsPerSecond_3() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toPebibitsPerSecond(250.0)
+		XCTAssertEqual(1.7763568394, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToKibibytesPerSecond_1() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toKibibytesPerSecond(0.00064)
+		XCTAssertEqual(625000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToKibibytesPerSecond_2() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toKibibytesPerSecond(0.000366)
+		XCTAssertEqual(357421.875, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToKibibytesPerSecond_3() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toKibibytesPerSecond(0.00025)
+		XCTAssertEqual(244140.625, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToMebibytesPerSecond_1() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toMebibytesPerSecond(0.15)
+		XCTAssertEqual(143051.1474609, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToMebibytesPerSecond_2() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toMebibytesPerSecond(0.8125)
+		XCTAssertEqual(774860.3820801, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToMebibytesPerSecond_3() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toMebibytesPerSecond(0.25)
+		XCTAssertEqual(238418.5791016, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToGibibytesPerSecond_1() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toGibibytesPerSecond(7.89)
+		XCTAssertEqual(7348.135113716, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToGibibytesPerSecond_2() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toGibibytesPerSecond(25.0)
+		XCTAssertEqual(23283.06436539, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToGibibytesPerSecond_3() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toGibibytesPerSecond(0.7)
+		XCTAssertEqual(651.9258022308, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToTebibytesPerSecond_1() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toTebibytesPerSecond(19.99)
+		XCTAssertEqual(18.18079908844, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToTebibytesPerSecond_2() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toTebibytesPerSecond(55.55)
+		XCTAssertEqual(50.52243068349, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToTebibytesPerSecond_3() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toTebibytesPerSecond(25.0)
+		XCTAssertEqual(22.73736754432, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToPebibytesPerSecond_1() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toPebibytesPerSecond(3300.0)
+		XCTAssertEqual(2.93098878501, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToPebibytesPerSecond_2() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toPebibytesPerSecond(5555.0)
+		XCTAssertEqual(4.933831121434, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownTeraBytesPerSecondToPebibytesPerSecond_3() throws {
+		let result = DataTransferRate.TeraBytesPerSecond.toPebibytesPerSecond(8125.0)
+		XCTAssertEqual(7.216449660064, result, accuracy: 0.01)
 	}
 
 }

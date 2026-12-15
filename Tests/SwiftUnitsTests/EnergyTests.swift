@@ -212,7 +212,7 @@ final class CaloriesTests: XCTestCase {
 	}
 
 	func testConvertKnownCaloriesToUSTherms_2() throws {
-		let result = Energy.Calories.toUSTherms(12e6)
+		let result = Energy.Calories.toUSTherms(12.0e6)
 		XCTAssertEqual(0.475993657, result, accuracy: 0.01)
 	}
 
@@ -267,18 +267,18 @@ final class CaloriesTests: XCTestCase {
 	}
 
 	func testConvertKnownCaloriesToElectronvolts_1() throws {
-		let result = Energy.Calories.toElectronvolts(0.0000091)
-		XCTAssertEqual(237800626261534.66, result, accuracy: 0.01)
+		let result = Energy.Calories.toElectronvolts(7.89e-15)
+		XCTAssertEqual(206043.1996039, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownCaloriesToElectronvolts_2() throws {
-		let result = Energy.Calories.toElectronvolts(0.0008)
-		XCTAssertEqual(20905549561453600.0, result, accuracy: 0.01)
+		let result = Energy.Calories.toElectronvolts(4.5e-15)
+		XCTAssertEqual(117515.1328539, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownCaloriesToElectronvolts_3() throws {
-		let result = Energy.Calories.toElectronvolts(0.00123)
-		XCTAssertEqual(32142282450734908.0, result, accuracy: 0.01)
+		let result = Energy.Calories.toElectronvolts(1.999e-14)
+		XCTAssertEqual(522028.3346112, result, accuracy: 0.01)
 	}
 
 }
@@ -300,18 +300,18 @@ final class ElectronvoltsTests: XCTestCase {
 	}
 
 	func testConvertKnownElectronvoltsToKilocalories_1() throws {
-		let result = Energy.Electronvolts.toKilocalories(100200300400.0)
-		XCTAssertEqual(1.6053857310684e-11, result, accuracy: 0.01)
+		let result = Energy.Electronvolts.toKilocalories(1.5e+23)
+		XCTAssertEqual(5.743941087476, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownElectronvoltsToKilocalories_2() throws {
-		let result = Energy.Electronvolts.toKilocalories(123456789.0)
-		XCTAssertEqual(1.9779957413e-14, result, accuracy: 0.01)
+		let result = Energy.Electronvolts.toKilocalories(1.7e+23)
+		XCTAssertEqual(6.50979989914, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownElectronvoltsToKilocalories_3() throws {
-		let result = Energy.Electronvolts.toKilocalories(900800700600.0)
-		XCTAssertEqual(1.4432417722369e-10, result, accuracy: 0.01)
+		let result = Energy.Electronvolts.toKilocalories(9.09e+22)
+		XCTAssertEqual(3.480828299011, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownElectronvoltsToJoules_1() throws {
@@ -360,18 +360,18 @@ final class ElectronvoltsTests: XCTestCase {
 	}
 
 	func testConvertKnownElectronvoltsToUSTherms_1() throws {
-		let result = Energy.Electronvolts.toUSTherms(666333111999.0)
-		XCTAssertEqual(1.0118737258101e-10, result, accuracy: 0.01)
+		let result = Energy.Electronvolts.toUSTherms(2.5e+27)
+		XCTAssertEqual(3.79733257079, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownElectronvoltsToUSTherms_2() throws {
-		let result = Energy.Electronvolts.toUSTherms(999888777666555.0)
-		XCTAssertEqual(1.5184014791308327e-7, result, accuracy: 0.01)
+		let result = Energy.Electronvolts.toUSTherms(1.7e+27)
+		XCTAssertEqual(2.582186148137, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownElectronvoltsToUSTherms_3() throws {
-		let result = Energy.Electronvolts.toUSTherms(12345678901234.0)
-		XCTAssertEqual(1.874778227659974e-9, result, accuracy: 0.01)
+		let result = Energy.Electronvolts.toUSTherms(6.4e+27)
+		XCTAssertEqual(9.721171381223, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownElectronvoltsToWattHours_1() throws {
@@ -819,18 +819,18 @@ final class KilocaloriesTests: XCTestCase {
 	}
 
 	func testConvertKnownKilocaloriesToElectronvolts_1() throws {
-		let result = Energy.Kilocalories.toElectronvolts(0.0000000666)
-		XCTAssertEqual(1740388069688132.2, result, accuracy: 0.01)
+		let result = Energy.Kilocalories.toElectronvolts(8.1e-18)
+		XCTAssertEqual(211527.2391371, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownKilocaloriesToElectronvolts_2() throws {
-		let result = Energy.Kilocalories.toElectronvolts(0.000002)
-		XCTAssertEqual(52263905996640608.0, result, accuracy: 0.01)
+		let result = Energy.Kilocalories.toElectronvolts(3.33e-17)
+		XCTAssertEqual(869611.9831192, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownKilocaloriesToElectronvolts_3() throws {
-		let result = Energy.Kilocalories.toElectronvolts(0.000000999)
-		XCTAssertEqual(26105821045321988.0, result, accuracy: 0.01)
+		let result = Energy.Kilocalories.toElectronvolts(6.7e-18)
+		XCTAssertEqual(174966.9755825, result, accuracy: 0.01)
 	}
 
 }
@@ -1118,13 +1118,13 @@ final class USThermsTests: XCTestCase {
 	}
 
 	func testConvertKnownUSThermsToKilojoules_2() throws {
-		let result = Energy.USTherms.toKilojoules(3.0)
-		XCTAssertEqual(316440.12, result, accuracy: 0.01)
+		let result = Energy.USTherms.toKilojoules(4.2195)
+		XCTAssertEqual(445074.5478, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownUSThermsToKilojoules_3() throws {
-		let result = Energy.USTherms.toKilojoules(1.9)
-		XCTAssertEqual(200412.075, result, accuracy: 0.01)
+		let result = Energy.USTherms.toKilojoules(1.1)
+		XCTAssertEqual(116028.44, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownUSThermsToKilocalories_1() throws {
@@ -1218,33 +1218,33 @@ final class USThermsTests: XCTestCase {
 	}
 
 	func testConvertKnownUSThermsToFootPounds_1() throws {
-		let result = Energy.USTherms.toFootPounds(0.009)
-		XCTAssertEqual(700352.43389267, result, accuracy: 0.01)
+		let result = Energy.USTherms.toFootPounds(0.0081)
+		XCTAssertEqual(630166.6392981, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownUSThermsToFootPounds_2() throws {
-		let result = Energy.USTherms.toFootPounds(0.02)
-		XCTAssertEqual(1556338.74198, result, accuracy: 0.01)
+		let result = Energy.USTherms.toFootPounds(0.0025)
+		XCTAssertEqual(194495.8763266, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownUSThermsToFootPounds_3() throws {
-		let result = Energy.USTherms.toFootPounds(0.0003)
-		XCTAssertEqual(23345.081129, result, accuracy: 0.01)
+		let result = Energy.USTherms.toFootPounds(0.0015)
+		XCTAssertEqual(116697.5257959, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownUSThermsToElectronvolts_1() throws {
-		let result = Energy.USTherms.toElectronvolts(0.0000009)
-		XCTAssertEqual(592520940098199000000.0, result, accuracy: 0.01)
+		let result = Energy.USTherms.toElectronvolts(1.999e-22)
+		XCTAssertEqual(131605.5390682, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownUSThermsToElectronvolts_2() throws {
-		let result = Energy.USTherms.toElectronvolts(0.000000001339)
-		XCTAssertEqual(8.815394875460983E+17, result, accuracy: 0.01)
+		let result = Energy.USTherms.toElectronvolts(9.09e-22)
+		XCTAssertEqual(598446.398264, result, accuracy: 0.01)
 	}
 
 	func testConvertKnownUSThermsToElectronvolts_3() throws {
-		let result = Energy.USTherms.toElectronvolts(0.0000000000666)
-		XCTAssertEqual(43846549567266728.0, result, accuracy: 0.01)
+		let result = Energy.USTherms.toElectronvolts(1.1e-21)
+		XCTAssertEqual(724192.5611555, result, accuracy: 0.01)
 	}
 
 }

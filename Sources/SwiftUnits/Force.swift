@@ -19,6 +19,12 @@ public final class Force {
 		public static func toKilogramforce(_ value : Double) -> Double {
 			return value / 980665.0;
 		}
+		public static func toPoundsForce(_ value : Double) -> Double {
+			return value / 444822.16152605;
+		}
+		public static func toKilonewtons(_ value : Double) -> Double {
+			return value / 1.0e+8;
+		}
 	}
 
 	public final class Kilogramforce {
@@ -32,6 +38,32 @@ public final class Force {
 		}
 		public static func toPoundals(_ value : Double) -> Double {
 			return value * 70.93163528397;
+		}
+		public static func toPoundsForce(_ value : Double) -> Double {
+			return value / 0.45359237;
+		}
+		public static func toKilonewtons(_ value : Double) -> Double {
+			return value * 0.00980665;
+		}
+	}
+
+	public final class Kilonewtons {
+		@available(*, unavailable) private init() {}
+
+		public static func toNewtons(_ value : Double) -> Double {
+			return value * 1000.0;
+		}
+		public static func toDynes(_ value : Double) -> Double {
+			return value * 1.0e+8;
+		}
+		public static func toPoundals(_ value : Double) -> Double {
+			return value / 0.000138254954376;
+		}
+		public static func toKilogramforce(_ value : Double) -> Double {
+			return value / 0.00980665;
+		}
+		public static func toPoundsForce(_ value : Double) -> Double {
+			return value / 0.0044482216152605;
 		}
 	}
 
@@ -47,6 +79,12 @@ public final class Force {
 		public static func toKilogramforce(_ value : Double) -> Double {
 			return value / 9.80665;
 		}
+		public static func toPoundsForce(_ value : Double) -> Double {
+			return value / 4.4482216152605;
+		}
+		public static func toKilonewtons(_ value : Double) -> Double {
+			return value / 1000.0;
+		}
 	}
 
 	public final class Poundals {
@@ -60,6 +98,32 @@ public final class Force {
 		}
 		public static func toKilogramforce(_ value : Double) -> Double {
 			return value / 70.93163528397;
+		}
+		public static func toPoundsForce(_ value : Double) -> Double {
+			return value / 32.174048556430446;
+		}
+		public static func toKilonewtons(_ value : Double) -> Double {
+			return value * 0.000138254954376;
+		}
+	}
+
+	public final class PoundsForce {
+		@available(*, unavailable) private init() {}
+
+		public static func toNewtons(_ value : Double) -> Double {
+			return value * 4.4482216152605;
+		}
+		public static func toDynes(_ value : Double) -> Double {
+			return value * 444822.16152605;
+		}
+		public static func toPoundals(_ value : Double) -> Double {
+			return value * 32.174048556430446;
+		}
+		public static func toKilogramforce(_ value : Double) -> Double {
+			return value * 0.45359237;
+		}
+		public static func toKilonewtons(_ value : Double) -> Double {
+			return value * 0.0044482216152605;
 		}
 	}
 }

@@ -128,6 +128,36 @@ final class CentimetresTests: XCTestCase {
 		XCTAssertEqual(0.541036717, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownCentimetresToMicrometres_1() throws {
+		let result = Length.Centimetres.toMicrometres(64.0)
+		XCTAssertEqual(640000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCentimetresToMicrometres_2() throws {
+		let result = Length.Centimetres.toMicrometres(12.0)
+		XCTAssertEqual(120000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCentimetresToMicrometres_3() throws {
+		let result = Length.Centimetres.toMicrometres(55.55)
+		XCTAssertEqual(555500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCentimetresToNanometres_1() throws {
+		let result = Length.Centimetres.toNanometres(0.011)
+		XCTAssertEqual(110000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCentimetresToNanometres_2() throws {
+		let result = Length.Centimetres.toNanometres(0.0789)
+		XCTAssertEqual(789000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownCentimetresToNanometres_3() throws {
+		let result = Length.Centimetres.toNanometres(0.042195)
+		XCTAssertEqual(421950.0, result, accuracy: 0.01)
+	}
+
 }
 
 final class FeetTests: XCTestCase {
@@ -249,6 +279,36 @@ final class FeetTests: XCTestCase {
 	func testConvertKnownFeetToNauticalMiles_3() throws {
 		let result = Length.Feet.toNauticalMiles(1000.0)
 		XCTAssertEqual(0.164579, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownFeetToMicrometres_1() throws {
+		let result = Length.Feet.toMicrometres(0.713)
+		XCTAssertEqual(217322.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownFeetToMicrometres_2() throws {
+		let result = Length.Feet.toMicrometres(2.5)
+		XCTAssertEqual(762000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownFeetToMicrometres_3() throws {
+		let result = Length.Feet.toMicrometres(0.42195)
+		XCTAssertEqual(128610.36, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownFeetToNanometres_1() throws {
+		let result = Length.Feet.toNanometres(0.0009876)
+		XCTAssertEqual(301020.48, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownFeetToNanometres_2() throws {
+		let result = Length.Feet.toNanometres(0.00067)
+		XCTAssertEqual(204216.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownFeetToNanometres_3() throws {
+		let result = Length.Feet.toNanometres(0.0005555)
+		XCTAssertEqual(169316.4, result, accuracy: 0.01)
 	}
 
 }
@@ -374,6 +434,36 @@ final class InchesTests: XCTestCase {
 		XCTAssertEqual(1.37423326, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownInchesToMicrometres_1() throws {
+		let result = Length.Inches.toMicrometres(9.09)
+		XCTAssertEqual(230886.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesToMicrometres_2() throws {
+		let result = Length.Inches.toMicrometres(4.2195)
+		XCTAssertEqual(107175.3, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesToMicrometres_3() throws {
+		let result = Length.Inches.toMicrometres(17.0)
+		XCTAssertEqual(431800.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesToNanometres_1() throws {
+		let result = Length.Inches.toNanometres(0.00909)
+		XCTAssertEqual(230886.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesToNanometres_2() throws {
+		let result = Length.Inches.toNanometres(0.0081)
+		XCTAssertEqual(205740.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownInchesToNanometres_3() throws {
+		let result = Length.Inches.toNanometres(0.0042195)
+		XCTAssertEqual(107175.3, result, accuracy: 0.01)
+	}
+
 }
 
 final class KilometresTests: XCTestCase {
@@ -495,6 +585,36 @@ final class KilometresTests: XCTestCase {
 	func testConvertKnownKilometresToNauticalMiles_3() throws {
 		let result = Length.Kilometres.toNauticalMiles(99.9)
 		XCTAssertEqual(53.94168, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilometresToMicrometres_1() throws {
+		let result = Length.Kilometres.toMicrometres(0.00045)
+		XCTAssertEqual(450000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilometresToMicrometres_2() throws {
+		let result = Length.Kilometres.toMicrometres(0.000909)
+		XCTAssertEqual(909000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilometresToMicrometres_3() throws {
+		let result = Length.Kilometres.toMicrometres(0.0008125)
+		XCTAssertEqual(812500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilometresToNanometres_1() throws {
+		let result = Length.Kilometres.toNanometres(1.1e-7)
+		XCTAssertEqual(110000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilometresToNanometres_2() throws {
+		let result = Length.Kilometres.toNanometres(3.3e-7)
+		XCTAssertEqual(330000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilometresToNanometres_3() throws {
+		let result = Length.Kilometres.toNanometres(3.66e-7)
+		XCTAssertEqual(366000.0, result, accuracy: 0.01)
 	}
 
 }
@@ -620,6 +740,189 @@ final class MetresTests: XCTestCase {
 		XCTAssertEqual(66.6609071, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownMetresToMicrometres_1() throws {
+		let result = Length.Metres.toMicrometres(0.64)
+		XCTAssertEqual(640000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMetresToMicrometres_2() throws {
+		let result = Length.Metres.toMicrometres(0.5555)
+		XCTAssertEqual(555500.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMetresToMicrometres_3() throws {
+		let result = Length.Metres.toMicrometres(0.909)
+		XCTAssertEqual(909000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMetresToNanometres_1() throws {
+		let result = Length.Metres.toNanometres(0.00017)
+		XCTAssertEqual(170000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMetresToNanometres_2() throws {
+		let result = Length.Metres.toNanometres(0.00033)
+		XCTAssertEqual(330000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMetresToNanometres_3() throws {
+		let result = Length.Metres.toNanometres(0.00015)
+		XCTAssertEqual(150000.0, result, accuracy: 0.01)
+	}
+
+}
+
+final class MicrometresTests: XCTestCase {
+	func testConvertKnownMicrometresToMillimetres_1() throws {
+		let result = Length.Micrometres.toMillimetres(1200.0)
+		XCTAssertEqual(1.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrometresToMillimetres_2() throws {
+		let result = Length.Micrometres.toMillimetres(1100.0)
+		XCTAssertEqual(1.1, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrometresToMillimetres_3() throws {
+		let result = Length.Micrometres.toMillimetres(4500.0)
+		XCTAssertEqual(4.5, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrometresToCentimetres_1() throws {
+		let result = Length.Micrometres.toCentimetres(70000.0)
+		XCTAssertEqual(7.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrometresToCentimetres_2() throws {
+		let result = Length.Micrometres.toCentimetres(12000.0)
+		XCTAssertEqual(1.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrometresToCentimetres_3() throws {
+		let result = Length.Micrometres.toCentimetres(98760.0)
+		XCTAssertEqual(9.876, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrometresToMetres_1() throws {
+		let result = Length.Micrometres.toMetres(7.0e+6)
+		XCTAssertEqual(7.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrometresToMetres_2() throws {
+		let result = Length.Micrometres.toMetres(1.234e+6)
+		XCTAssertEqual(1.234, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrometresToMetres_3() throws {
+		let result = Length.Micrometres.toMetres(6.7e+6)
+		XCTAssertEqual(6.7, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrometresToKilometres_1() throws {
+		let result = Length.Micrometres.toKilometres(9.09e+9)
+		XCTAssertEqual(9.09, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrometresToKilometres_2() throws {
+		let result = Length.Micrometres.toKilometres(7.89e+9)
+		XCTAssertEqual(7.89, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrometresToKilometres_3() throws {
+		let result = Length.Micrometres.toKilometres(7.13e+9)
+		XCTAssertEqual(7.13, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrometresToInches_1() throws {
+		let result = Length.Micrometres.toInches(55550.0)
+		XCTAssertEqual(2.187007874016, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrometresToInches_2() throws {
+		let result = Length.Micrometres.toInches(170000.0)
+		XCTAssertEqual(6.692913385827, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrometresToInches_3() throws {
+		let result = Length.Micrometres.toInches(36600.0)
+		XCTAssertEqual(1.44094488189, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrometresToFeet_1() throws {
+		let result = Length.Micrometres.toFeet(421950.0)
+		XCTAssertEqual(1.384350393701, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrometresToFeet_2() throws {
+		let result = Length.Micrometres.toFeet(713000.0)
+		XCTAssertEqual(2.339238845144, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrometresToFeet_3() throws {
+		let result = Length.Micrometres.toFeet(987600.0)
+		XCTAssertEqual(3.240157480315, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrometresToYards_1() throws {
+		let result = Length.Micrometres.toYards(7.13e+6)
+		XCTAssertEqual(7.797462817148, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrometresToYards_2() throws {
+		let result = Length.Micrometres.toYards(8.125e+6)
+		XCTAssertEqual(8.885608048994, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrometresToYards_3() throws {
+		let result = Length.Micrometres.toYards(6.4e+6)
+		XCTAssertEqual(6.999125109361, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrometresToMiles_1() throws {
+		let result = Length.Micrometres.toMiles(3.3e+9)
+		XCTAssertEqual(2.050524934383, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrometresToMiles_2() throws {
+		let result = Length.Micrometres.toMiles(1.7e+9)
+		XCTAssertEqual(1.056331026803, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrometresToMiles_3() throws {
+		let result = Length.Micrometres.toMiles(4219500000.0)
+		XCTAssertEqual(2.621875745645, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrometresToNauticalMiles_1() throws {
+		let result = Length.Micrometres.toNauticalMiles(2.5e+9)
+		XCTAssertEqual(1.349892008639, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrometresToNauticalMiles_2() throws {
+		let result = Length.Micrometres.toNauticalMiles(6.4e+9)
+		XCTAssertEqual(3.455723542117, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrometresToNauticalMiles_3() throws {
+		let result = Length.Micrometres.toNauticalMiles(8.125e+9)
+		XCTAssertEqual(4.387149028078, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrometresToNanometres_1() throws {
+		let result = Length.Micrometres.toNanometres(8.1)
+		XCTAssertEqual(8100.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrometresToNanometres_2() throws {
+		let result = Length.Micrometres.toNanometres(7.89)
+		XCTAssertEqual(7890.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMicrometresToNanometres_3() throws {
+		let result = Length.Micrometres.toNanometres(6.7)
+		XCTAssertEqual(6700.0, result, accuracy: 0.01)
+	}
+
 }
 
 final class MilesTests: XCTestCase {
@@ -741,6 +1044,36 @@ final class MilesTests: XCTestCase {
 	func testConvertKnownMilesToNauticalMiles_3() throws {
 		let result = Length.Miles.toNauticalMiles(1.2)
 		XCTAssertEqual(1.04277, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMilesToMicrometres_1() throws {
+		let result = Length.Miles.toMicrometres(0.00008125)
+		XCTAssertEqual(130759.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMilesToMicrometres_2() throws {
+		let result = Length.Miles.toMicrometres(0.0000713)
+		XCTAssertEqual(114746.2272, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMilesToMicrometres_3() throws {
+		let result = Length.Miles.toMicrometres(0.00012)
+		XCTAssertEqual(193121.28, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMilesToNanometres_1() throws {
+		let result = Length.Miles.toNanometres(1.234e-7)
+		XCTAssertEqual(198593.0496, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMilesToNanometres_2() throws {
+		let result = Length.Miles.toNanometres(7.0e-8)
+		XCTAssertEqual(112654.08, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMilesToNanometres_3() throws {
+		let result = Length.Miles.toNanometres(5.08e-7)
+		XCTAssertEqual(817546.752, result, accuracy: 0.01)
 	}
 
 }
@@ -866,6 +1199,189 @@ final class MillimetresTests: XCTestCase {
 		XCTAssertEqual(0.5, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownMillimetresToMicrometres_1() throws {
+		let result = Length.Millimetres.toMicrometres(6.7)
+		XCTAssertEqual(6700.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresToMicrometres_2() throws {
+		let result = Length.Millimetres.toMicrometres(90.9)
+		XCTAssertEqual(90900.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresToMicrometres_3() throws {
+		let result = Length.Millimetres.toMicrometres(12.0)
+		XCTAssertEqual(12000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresToNanometres_1() throws {
+		let result = Length.Millimetres.toNanometres(0.713)
+		XCTAssertEqual(713000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresToNanometres_2() throws {
+		let result = Length.Millimetres.toNanometres(0.33)
+		XCTAssertEqual(330000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownMillimetresToNanometres_3() throws {
+		let result = Length.Millimetres.toNanometres(0.64)
+		XCTAssertEqual(640000.0, result, accuracy: 0.01)
+	}
+
+}
+
+final class NanometresTests: XCTestCase {
+	func testConvertKnownNanometresToMillimetres_1() throws {
+		let result = Length.Nanometres.toMillimetres(6.4e+6)
+		XCTAssertEqual(6.4, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanometresToMillimetres_2() throws {
+		let result = Length.Nanometres.toMillimetres(9.09e+6)
+		XCTAssertEqual(9.09, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanometresToMillimetres_3() throws {
+		let result = Length.Nanometres.toMillimetres(3.66e+6)
+		XCTAssertEqual(3.66, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanometresToCentimetres_1() throws {
+		let result = Length.Nanometres.toCentimetres(8.1e+7)
+		XCTAssertEqual(8.1, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanometresToCentimetres_2() throws {
+		let result = Length.Nanometres.toCentimetres(1.7e+7)
+		XCTAssertEqual(1.7, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanometresToCentimetres_3() throws {
+		let result = Length.Nanometres.toCentimetres(9.876e+7)
+		XCTAssertEqual(9.876, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanometresToMetres_1() throws {
+		let result = Length.Nanometres.toMetres(7.89e+9)
+		XCTAssertEqual(7.89, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanometresToMetres_2() throws {
+		let result = Length.Nanometres.toMetres(5.08e+9)
+		XCTAssertEqual(5.08, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanometresToMetres_3() throws {
+		let result = Length.Nanometres.toMetres(8.1e+9)
+		XCTAssertEqual(8.1, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanometresToKilometres_1() throws {
+		let result = Length.Nanometres.toKilometres(5.555e+12)
+		XCTAssertEqual(5.555, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanometresToKilometres_2() throws {
+		let result = Length.Nanometres.toKilometres(1.2e+12)
+		XCTAssertEqual(1.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanometresToKilometres_3() throws {
+		let result = Length.Nanometres.toKilometres(4219500000000.0)
+		XCTAssertEqual(4.2195, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanometresToInches_1() throws {
+		let result = Length.Nanometres.toInches(1.234e+8)
+		XCTAssertEqual(4.858267716535, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanometresToInches_2() throws {
+		let result = Length.Nanometres.toInches(1.7e+8)
+		XCTAssertEqual(6.692913385827, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanometresToInches_3() throws {
+		let result = Length.Nanometres.toInches(6.7e+7)
+		XCTAssertEqual(2.637795275591, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanometresToFeet_1() throws {
+		let result = Length.Nanometres.toFeet(1.2e+9)
+		XCTAssertEqual(3.937007874016, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanometresToFeet_2() throws {
+		let result = Length.Nanometres.toFeet(5.555e+8)
+		XCTAssertEqual(1.82250656168, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanometresToFeet_3() throws {
+		let result = Length.Nanometres.toFeet(2.5e+9)
+		XCTAssertEqual(8.202099737533, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanometresToYards_1() throws {
+		let result = Length.Nanometres.toYards(1.1e+9)
+		XCTAssertEqual(1.202974628171, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanometresToYards_2() throws {
+		let result = Length.Nanometres.toYards(4219500000.0)
+		XCTAssertEqual(4.614501312336, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanometresToYards_3() throws {
+		let result = Length.Nanometres.toYards(3.3e+9)
+		XCTAssertEqual(3.608923884514, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanometresToMiles_1() throws {
+		let result = Length.Nanometres.toMiles(9.09e+12)
+		XCTAssertEqual(5.648264137437, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanometresToMiles_2() throws {
+		let result = Length.Nanometres.toMiles(9.876e+12)
+		XCTAssertEqual(6.136661894536, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanometresToMiles_3() throws {
+		let result = Length.Nanometres.toMiles(8.1e+12)
+		XCTAssertEqual(5.033106657122, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanometresToNauticalMiles_1() throws {
+		let result = Length.Nanometres.toNauticalMiles(5.08e+12)
+		XCTAssertEqual(2.742980561555, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanometresToNauticalMiles_2() throws {
+		let result = Length.Nanometres.toNauticalMiles(7.0e+12)
+		XCTAssertEqual(3.77969762419, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanometresToNauticalMiles_3() throws {
+		let result = Length.Nanometres.toNauticalMiles(9.876e+12)
+		XCTAssertEqual(5.332613390929, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanometresToMicrometres_1() throws {
+		let result = Length.Nanometres.toMicrometres(8100.0)
+		XCTAssertEqual(8.1, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanometresToMicrometres_2() throws {
+		let result = Length.Nanometres.toMicrometres(7890.0)
+		XCTAssertEqual(7.89, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNanometresToMicrometres_3() throws {
+		let result = Length.Nanometres.toMicrometres(5555.0)
+		XCTAssertEqual(5.555, result, accuracy: 0.01)
+	}
+
 }
 
 final class NauticalMilesTests: XCTestCase {
@@ -989,6 +1505,36 @@ final class NauticalMilesTests: XCTestCase {
 		XCTAssertEqual(9.43639, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownNauticalMilesToMicrometres_1() throws {
+		let result = Length.NauticalMiles.toMicrometres(0.00025)
+		XCTAssertEqual(463000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNauticalMilesToMicrometres_2() throws {
+		let result = Length.NauticalMiles.toMicrometres(0.0001234)
+		XCTAssertEqual(228536.8, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNauticalMilesToMicrometres_3() throws {
+		let result = Length.NauticalMiles.toMicrometres(0.00012)
+		XCTAssertEqual(222240.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNauticalMilesToNanometres_1() throws {
+		let result = Length.NauticalMiles.toNanometres(1.5e-7)
+		XCTAssertEqual(277800.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNauticalMilesToNanometres_2() throws {
+		let result = Length.NauticalMiles.toNanometres(3.3e-7)
+		XCTAssertEqual(611160.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNauticalMilesToNanometres_3() throws {
+		let result = Length.NauticalMiles.toNanometres(8.125e-8)
+		XCTAssertEqual(150475.0, result, accuracy: 0.01)
+	}
+
 }
 
 final class YardsTests: XCTestCase {
@@ -1110,6 +1656,36 @@ final class YardsTests: XCTestCase {
 	func testConvertKnownYardsToNauticalMiles_3() throws {
 		let result = Length.Yards.toNauticalMiles(71928.0)
 		XCTAssertEqual(35.513479, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownYardsToMicrometres_1() throws {
+		let result = Length.Yards.toMicrometres(0.7)
+		XCTAssertEqual(640080.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownYardsToMicrometres_2() throws {
+		let result = Length.Yards.toMicrometres(0.713)
+		XCTAssertEqual(651967.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownYardsToMicrometres_3() throws {
+		let result = Length.Yards.toMicrometres(0.789)
+		XCTAssertEqual(721461.6, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownYardsToNanometres_1() throws {
+		let result = Length.Yards.toNanometres(0.00017)
+		XCTAssertEqual(155448.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownYardsToNanometres_2() throws {
+		let result = Length.Yards.toNanometres(0.00025)
+		XCTAssertEqual(228600.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownYardsToNanometres_3() throws {
+		let result = Length.Yards.toNanometres(0.000909)
+		XCTAssertEqual(831189.6, result, accuracy: 0.01)
 	}
 
 }

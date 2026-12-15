@@ -53,6 +53,36 @@ final class DynesTests: XCTestCase {
 		XCTAssertEqual(1007.12712394, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownDynesToPoundsForce_1() throws {
+		let result = Force.Dynes.toPoundsForce(812500.0)
+		XCTAssertEqual(1.826572662685, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDynesToPoundsForce_2() throws {
+		let result = Force.Dynes.toPoundsForce(4219500.0)
+		XCTAssertEqual(9.485813354092, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDynesToPoundsForce_3() throws {
+		let result = Force.Dynes.toPoundsForce(1.1e+6)
+		XCTAssertEqual(2.472898374097, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDynesToKilonewtons_1() throws {
+		let result = Force.Dynes.toKilonewtons(6.7e+8)
+		XCTAssertEqual(6.7, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDynesToKilonewtons_2() throws {
+		let result = Force.Dynes.toKilonewtons(1.234e+8)
+		XCTAssertEqual(1.234, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownDynesToKilonewtons_3() throws {
+		let result = Force.Dynes.toKilonewtons(3.66e+8)
+		XCTAssertEqual(3.66, result, accuracy: 0.01)
+	}
+
 }
 
 final class KilogramforceTests: XCTestCase {
@@ -99,6 +129,114 @@ final class KilogramforceTests: XCTestCase {
 	func testConvertKnownKilogramforceToPoundals_3() throws {
 		let result = Force.Kilogramforce.toPoundals(0.9)
 		XCTAssertEqual(63.8385, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilogramforceToPoundsForce_1() throws {
+		let result = Force.Kilogramforce.toPoundsForce(150.0)
+		XCTAssertEqual(330.6933932773, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilogramforceToPoundsForce_2() throws {
+		let result = Force.Kilogramforce.toPoundsForce(3.3)
+		XCTAssertEqual(7.275254652101, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilogramforceToPoundsForce_3() throws {
+		let result = Force.Kilogramforce.toPoundsForce(71.3)
+		XCTAssertEqual(157.1895929378, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilogramforceToKilonewtons_1() throws {
+		let result = Force.Kilogramforce.toKilonewtons(366.0)
+		XCTAssertEqual(3.5892339, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilogramforceToKilonewtons_2() throws {
+		let result = Force.Kilogramforce.toKilonewtons(987.6)
+		XCTAssertEqual(9.68504754, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilogramforceToKilonewtons_3() throws {
+		let result = Force.Kilogramforce.toKilonewtons(713.0)
+		XCTAssertEqual(6.99214145, result, accuracy: 0.01)
+	}
+
+}
+
+final class KilonewtonsTests: XCTestCase {
+	func testConvertKnownKilonewtonsToNewtons_1() throws {
+		let result = Force.Kilonewtons.toNewtons(25.0)
+		XCTAssertEqual(25000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilonewtonsToNewtons_2() throws {
+		let result = Force.Kilonewtons.toNewtons(12.0)
+		XCTAssertEqual(12000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilonewtonsToNewtons_3() throws {
+		let result = Force.Kilonewtons.toNewtons(150.0)
+		XCTAssertEqual(150000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilonewtonsToDynes_1() throws {
+		let result = Force.Kilonewtons.toDynes(0.001234)
+		XCTAssertEqual(123400.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilonewtonsToDynes_2() throws {
+		let result = Force.Kilonewtons.toDynes(0.00713)
+		XCTAssertEqual(713000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilonewtonsToDynes_3() throws {
+		let result = Force.Kilonewtons.toDynes(0.0025)
+		XCTAssertEqual(250000.0, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilonewtonsToPoundals_1() throws {
+		let result = Force.Kilonewtons.toPoundals(1.1)
+		XCTAssertEqual(7956.315236331, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilonewtonsToPoundals_2() throws {
+		let result = Force.Kilonewtons.toPoundals(123.4)
+		XCTAssertEqual(892553.9092393, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilonewtonsToPoundals_3() throws {
+		let result = Force.Kilonewtons.toPoundals(7.89)
+		XCTAssertEqual(57068.47928605, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilonewtonsToKilogramforce_1() throws {
+		let result = Force.Kilonewtons.toKilogramforce(6.7)
+		XCTAssertEqual(683.2098626952, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilonewtonsToKilogramforce_2() throws {
+		let result = Force.Kilonewtons.toKilogramforce(64.0)
+		XCTAssertEqual(6526.183763059, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilonewtonsToKilogramforce_3() throws {
+		let result = Force.Kilonewtons.toKilogramforce(4.5)
+		XCTAssertEqual(458.8722958401, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilonewtonsToPoundsForce_1() throws {
+		let result = Force.Kilonewtons.toPoundsForce(55.55)
+		XCTAssertEqual(12488.13678919, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilonewtonsToPoundsForce_2() throws {
+		let result = Force.Kilonewtons.toPoundsForce(2.5)
+		XCTAssertEqual(562.0223577493, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownKilonewtonsToPoundsForce_3() throws {
+		let result = Force.Kilonewtons.toPoundsForce(123.4)
+		XCTAssertEqual(27741.4235785, result, accuracy: 0.01)
 	}
 
 }
@@ -149,6 +287,36 @@ final class NewtonsTests: XCTestCase {
 		XCTAssertEqual(0.703604, result, accuracy: 0.01)
 	}
 
+	func testConvertKnownNewtonsToPoundsForce_1() throws {
+		let result = Force.Newtons.toPoundsForce(17.0)
+		XCTAssertEqual(3.821752032695, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNewtonsToPoundsForce_2() throws {
+		let result = Force.Newtons.toPoundsForce(8.1)
+		XCTAssertEqual(1.820952439108, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNewtonsToPoundsForce_3() throws {
+		let result = Force.Newtons.toPoundsForce(33.0)
+		XCTAssertEqual(7.41869512229, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNewtonsToKilonewtons_1() throws {
+		let result = Force.Newtons.toKilonewtons(1200.0)
+		XCTAssertEqual(1.2, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNewtonsToKilonewtons_2() throws {
+		let result = Force.Newtons.toKilonewtons(4219.5)
+		XCTAssertEqual(4.2195, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownNewtonsToKilonewtons_3() throws {
+		let result = Force.Newtons.toKilonewtons(5080.0)
+		XCTAssertEqual(5.08, result, accuracy: 0.01)
+	}
+
 }
 
 final class PoundalsTests: XCTestCase {
@@ -195,6 +363,114 @@ final class PoundalsTests: XCTestCase {
 	func testConvertKnownPoundalsToKilogramforce_3() throws {
 		let result = Force.Poundals.toKilogramforce(9.5)
 		XCTAssertEqual(0.133932, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPoundalsToPoundsForce_1() throws {
+		let result = Force.Poundals.toPoundsForce(36.6)
+		XCTAssertEqual(1.137562776279, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPoundalsToPoundsForce_2() throws {
+		let result = Force.Poundals.toPoundsForce(110.0)
+		XCTAssertEqual(3.418904518872, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPoundalsToPoundsForce_3() throws {
+		let result = Force.Poundals.toPoundsForce(45.0)
+		XCTAssertEqual(1.398642757721, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPoundalsToKilonewtons_1() throws {
+		let result = Force.Poundals.toKilonewtons(11000.0)
+		XCTAssertEqual(1.520804498136, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPoundalsToKilonewtons_2() throws {
+		let result = Force.Poundals.toKilonewtons(50800.0)
+		XCTAssertEqual(7.023351682301, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPoundalsToKilonewtons_3() throws {
+		let result = Force.Poundals.toKilonewtons(64000.0)
+		XCTAssertEqual(8.848317080064, result, accuracy: 0.01)
+	}
+
+}
+
+final class PoundsForceTests: XCTestCase {
+	func testConvertKnownPoundsForceToNewtons_1() throws {
+		let result = Force.PoundsForce.toNewtons(42.195)
+		XCTAssertEqual(187.6927110559, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPoundsForceToNewtons_2() throws {
+		let result = Force.PoundsForce.toNewtons(6.7)
+		XCTAssertEqual(29.80308482225, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPoundsForceToNewtons_3() throws {
+		let result = Force.PoundsForce.toNewtons(90.9)
+		XCTAssertEqual(404.3433448272, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPoundsForceToDynes_1() throws {
+		let result = Force.PoundsForce.toDynes(0.45)
+		XCTAssertEqual(200169.9726867, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPoundsForceToDynes_2() throws {
+		let result = Force.PoundsForce.toDynes(0.9876)
+		XCTAssertEqual(439306.3667231, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPoundsForceToDynes_3() throws {
+		let result = Force.PoundsForce.toDynes(1.7)
+		XCTAssertEqual(756197.6745943, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPoundsForceToPoundals_1() throws {
+		let result = Force.PoundsForce.toPoundals(333.0)
+		XCTAssertEqual(10713.95816929, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPoundsForceToPoundals_2() throws {
+		let result = Force.PoundsForce.toPoundals(42.195)
+		XCTAssertEqual(1357.583978839, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPoundsForceToPoundals_3() throws {
+		let result = Force.PoundsForce.toPoundals(36.6)
+		XCTAssertEqual(1177.570177165, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPoundsForceToKilogramforce_1() throws {
+		let result = Force.PoundsForce.toKilogramforce(3.3)
+		XCTAssertEqual(1.496854821, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPoundsForceToKilogramforce_2() throws {
+		let result = Force.PoundsForce.toKilogramforce(36.6)
+		XCTAssertEqual(16.601480742, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPoundsForceToKilogramforce_3() throws {
+		let result = Force.PoundsForce.toKilogramforce(7.89)
+		XCTAssertEqual(3.5788437993, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPoundsForceToKilonewtons_1() throws {
+		let result = Force.PoundsForce.toKilonewtons(713.0)
+		XCTAssertEqual(3.171582011681, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPoundsForceToKilonewtons_2() throws {
+		let result = Force.PoundsForce.toKilonewtons(1200.0)
+		XCTAssertEqual(5.337865938313, result, accuracy: 0.01)
+	}
+
+	func testConvertKnownPoundsForceToKilonewtons_3() throws {
+		let result = Force.PoundsForce.toKilonewtons(812.5)
+		XCTAssertEqual(3.614180062399, result, accuracy: 0.01)
 	}
 
 }
